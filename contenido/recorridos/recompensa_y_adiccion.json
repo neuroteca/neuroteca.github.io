@@ -10,7 +10,7 @@
   ],
   "nivel_detalle": "N3",
   "resumen": [
-    "Este recorrido sigue algo tan común como una panadería de camino a clase: por qué el olor te hace girar la cabeza antes de decidir nada, por qué el primer bocado inesperado se graba y por qué, un mes después, tomas esa calle aunque te hayas propuesto no gastar.[^4][^8][^7] Las piezas son unas neuronas de [[dopamina]] del [[mesencefalo]], el núcleo accumbens de los [[ganglios_basales]], el [[hipocampo]], la corteza prefrontal del [[lobulo_frontal|lóbulo frontal]] y la [[amigdala|amígdala]] extendida.[^7]",
+    "Este recorrido sigue algo tan común como una panadería de camino a clase: por qué el olor te hace girar la cabeza antes de decidir nada, por qué el primer bocado inesperado se graba y por qué, un mes después, tomas esa calle aunque te hayas propuesto no gastar.[^4][^8][^7] Las piezas son unas neuronas de [[dopamina]] del [[mesencefalo]], el núcleo accumbens de los [[ganglios_basales]], el [[hipocampo]], la [[corteza_prefrontal]] y la [[amigdala|amígdala]] extendida.[^7]",
     "Después cambiamos el pan por una sustancia y vemos qué piezas se alteran para que un hábito se convierta en adicción: el mismo circuito, otra intensidad y sin tope.[^7][^5] El caso de los enfermos de Parkinson que empezaron a apostar al tomar un fármaco que imita a la dopamina pone a prueba la idea de que la dopamina es «la molécula del placer».[^10][^8]"
   ],
   "escena": {
@@ -167,7 +167,7 @@
         "id": "prefrontal",
         "nombre": "C. prefrontal",
         "rol": "plan y freno",
-        "ficha": "lobulo_frontal",
+        "ficha": "corteza_prefrontal",
         "color": "violeta",
         "x": 215,
         "y": 60
