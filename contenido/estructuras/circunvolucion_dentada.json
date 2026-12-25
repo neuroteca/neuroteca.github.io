@@ -1,0 +1,45 @@
+{
+  "id": "circunvolucion_dentada",
+  "tipo": "estructura",
+  "nombre": "Circunvolución dentada",
+  "termino_latin": "Gyrus dentatus",
+  "sinonimos": [
+    "giro dentado",
+    "fascia dentada"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Lámina de corteza de tres capas, enrollada con el [[asta_de_amon]] como dos «C» encajadas, que forma el borde dentado de la formación del [[hipocampo]].[^1][^3] Sus neuronas principales son las células granulares.[^1]"
+  ],
+  "fisiologia": [
+    "Es la primera estación del circuito del hipocampo: recibe la vía perforante desde la [[corteza_entorrinal]] y sus células granulares envían fibras musgosas a las células piramidales de CA3.[^1] Con el resto de la formación del hipocampo es crítica para formar [[memoria|recuerdos]] nuevos de hechos y acontecimientos.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Recibe lo que llega de la corteza entorrinal y lo pasa a CA3: primera estación del circuito del hipocampo.[^1]",
+    "conexiones": "Recibe la vía perforante de la corteza entorrinal; envía fibras musgosas a CA3.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "término 5521 (gyrus dentatus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

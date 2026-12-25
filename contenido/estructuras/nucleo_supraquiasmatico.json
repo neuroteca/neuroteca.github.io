@@ -1,0 +1,60 @@
+{
+  "id": "nucleo_supraquiasmatico",
+  "tipo": "estructura",
+  "nombre": "Núcleo supraquiasmático",
+  "termino_latin": "Nucleus suprachiasmaticus",
+  "sinonimos": [
+    "NSQ",
+    "SCN",
+    "reloj biológico"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "[[nucleo|Núcleo]] pequeño de la región anterior del [[hipotalamo]], justo encima del quiasma óptico, al que debe el nombre.[^1][^4] Z-Anatomy no lo separa del hipotálamo: no tiene lámina.[^5]"
+  ],
+  "fisiologia": [
+    "Es el reloj maestro del cuerpo: coordina la temporización diaria y anual, y en él se sitúa el mecanismo del [[ritmo_circadiano]], el ciclo de unas 24 horas del que el sueño y la vigilia son el ejemplo más visible.[^1][^2] Los axones de neuronas sensibles a la luz de la retina le informan de cuánta luz hay, y con eso mantiene el reloj interno sincronizado con el exterior.[^2]",
+    "A través de él la luz frena la producción de melatonina en la [[glandula_pineal]]: la oscuridad la estimula y la luz la inhibe.[^2][^3] Con otros núcleos del hipotálamo, el [[talamo]] y el [[puente]] controla el paso entre el sueño y la vigilia; el puente importa sobre todo para el sueño REM.[^3] Cuando el ciclo interno y el entorno no coinciden, como tras un vuelo largo, aparece el desfase horario: cansancio, irritabilidad e insomnio.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Es el reloj de 24 horas: ajustado por la luz de la retina, marca cuándo dormir y cuándo liberar melatonina.[^1][^2]",
+    "si_falla": "Si el reloj y el entorno no coinciden, desfase horario: cansancio e insomnio.[^2]",
+    "conexiones": "Recibe de la retina; manda sobre la glándula pineal y sobre los núcleos hipotalámicos del sueño.[^2][^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.1 a 1.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §4.1 What Is Consciousness?",
+      "paginas": "apartados Biological Rhythms, Circadian Rhythms y Problems with Circadian Rhythms",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-1-what-is-consciousness"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §4.2 Sleep and Why We Sleep",
+      "paginas": "apartado What Is Sleep?; figura 4.6",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-2-sleep-and-why-we-sleep"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "término 5720 (nucleus suprachiasmaticus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

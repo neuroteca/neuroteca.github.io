@@ -9,7 +9,7 @@
   ],
   "nivel_detalle": "N2",
   "anatomia": [
-    "Conjunto de [[nucleo|núcleos]] situados en lo profundo del [[telencefalo]], bajo la [[corteza_cerebral]].[^1] En el telencéfalo son el [[nucleo_caudado|núcleo caudado]], el [[putamen]], el núcleo accumbens y el [[globo_palido]], que juntos forman el cuerpo estriado; funcionan con ellos el núcleo subtalámico, del [[subtalamo]], y la [[sustancia_negra]], del [[mesencefalo]].[^2][^4]",
+    "Conjunto de [[nucleo|núcleos]] situados en lo profundo del [[telencefalo]], bajo la [[corteza_cerebral]].[^1] En el telencéfalo son el [[nucleo_caudado|núcleo caudado]], el [[putamen]], el [[nucleo_accumbens]] y el [[globo_palido]], que juntos forman el cuerpo estriado; funcionan con ellos el núcleo subtalámico, del [[subtalamo]], y la [[sustancia_negra]], del [[mesencefalo]].[^2][^4]",
     "Caudado y putamen forman el estriado: el mismo tejido, separado por el brazo anterior de la [[capsula_interna]] y unido por puentes de células; putamen y globo pálido forman el núcleo lenticular.[^2][^1][^4] El globo pálido tiene un segmento externo y otro interno, y la sustancia negra una pars compacta, dopaminérgica, y una pars reticulata.[^1][^2]"
   ],
   "fisiologia": [
@@ -18,6 +18,12 @@
     "Dos vías internas compiten.[^1] En la directa, el estriado inhibe al pálido interno, el tálamo queda desinhibido y excita a la corteza: un «doble negativo».[^2][^1] En la indirecta, el estriado inhibe al pálido externo, este deja de frenar al núcleo subtalámico, que excita al pálido interno, y el tálamo queda más inhibido.[^2][^1] La [[dopamina]] de la pars compacta excita la vía directa por receptores D1 e inhibe la indirecta por receptores D2.[^2][^1]",
     "Otros bucles iguales pasan por la corteza prefrontal y la límbica y seleccionan programas cognitivos y emocionales; el estriado sostiene la [[memoria]] de destrezas y hábitos.[^2][^3] Su fallo produce enfermedades del movimiento: la pérdida de las neuronas dopaminérgicas causa la enfermedad de Parkinson, con lentitud, rigidez y temblor de reposo; la pérdida de las neuronas estriatales de la vía indirecta, la corea de Huntington.[^2]"
   ],
+  "vistazo": {
+    "que_hace": "No inician el movimiento: eligen y regulan los programas motores, cognitivos y emocionales de la corteza, y guardan los hábitos.[^2][^1][^3]",
+    "si_falla": "Enfermedad de Parkinson si falta la dopamina (lentitud, rigidez, temblor de reposo); corea de Huntington si se pierde la vía indirecta.[^2]",
+    "conexiones": "Toda su entrada llega de la corteza al estriado; su salida, por el pálido interno y la sustancia negra reticulada, inhibe al tálamo, que vuelve a la corteza.[^1][^2]",
+    "neurotransmisores": "La salida del pálido interno es gabaérgica; la dopamina de la sustancia negra excita la vía directa (D1) e inhibe la indirecta (D2).[^2][^1]"
+  },
   "fuentes": [
     {
       "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
@@ -54,7 +60,8 @@
       "partes": [
         "nucleo_caudado",
         "putamen",
-        "globo_palido"
+        "globo_palido",
+        "nucleo_accumbens"
       ]
     }
   ],
