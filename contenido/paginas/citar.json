@@ -1,0 +1,92 @@
+{
+  "id": "citar",
+  "menu": 3,
+  "es": {
+    "titulo": "Cómo citar Neuroteca",
+    "titulo_corto": "Cómo citar",
+    "descripcion": "Cómo citar el atlas, una versión con DOI o una ficha concreta, y qué pide la licencia al reutilizar el contenido.",
+    "secciones": [
+      {
+        "titulo": "El atlas",
+        "parrafos": [
+          "Alamilla Rodríguez, M. (2026). *Neuroteca: atlas vivo del sistema nervioso* [recurso educativo en línea]. https://neuroteca.github.io",
+          "Autor: Maximiliano Alamilla Rodríguez, [ORCID 0009-0000-7890-4569](https://orcid.org/0009-0000-7890-4569). Proyecto independiente de acceso libre, sin afiliación institucional."
+        ]
+      },
+      {
+        "titulo": "Una versión concreta, con DOI",
+        "parrafos": [
+          "Las fichas cambian con el tiempo. Para que una cita apunte a un estado fijo del atlas, cada versión etiquetada se deposita en [Zenodo](https://zenodo.org), que la conserva y le asigna un DOI. Zenodo da dos identificadores: un DOI de la versión, que apunta exactamente a ella, y un DOI de concepto, que apunta siempre a la versión más reciente. Para citar lo que leíste, usa el de la versión; para citar el proyecto en general, el de concepto.",
+          "**El primer DOI está en trámite**: se asignará con la versión `v0.2`, la primera que se deposita en Zenodo. En cuanto exista, esta página mostrará aquí ambos identificadores y la cita completa con ellos. Mientras tanto, cita el atlas con su dirección y la fecha de consulta.",
+          "Forma de la cita con versión: Alamilla Rodríguez, M. (año). *Neuroteca: atlas vivo del sistema nervioso* (versión X.Y) [recurso educativo en línea]. Zenodo. https://doi.org/…"
+        ]
+      },
+      {
+        "titulo": "Una ficha concreta",
+        "parrafos": [
+          "Cada ficha tiene una dirección estable por identificador, que no cambia aunque cambien el nombre visible, la jerarquía o el idioma. Cítala con su título, la dirección, la fecha de consulta y, porque importan para juzgar lo que leíste, su **nivel de detalle** y su **estado de revisión**, que la cabecera de la ficha muestra siempre.",
+          "Ejemplo: Alamilla Rodríguez, M. «Cerebelo». En: *Neuroteca: atlas vivo del sistema nervioso*. https://neuroteca.github.io/estructura/cerebelo/ (nivel N1, borrador; consultado el 25 de diciembre de 2026).",
+          "Una ficha en **borrador** está redactada con fuentes, pero sus afirmaciones aún no han sido verificadas una por una por el autor. Si la citas, dilo: el estado es parte de la cita. Las fuentes de cada afirmación están listadas al pie de la ficha; para un trabajo académico, lo más sólido es ir a la fuente original que la ficha señala y citarla directamente."
+        ]
+      },
+      {
+        "titulo": "Metadatos legibles por máquina",
+        "parrafos": [
+          "El repositorio lleva un archivo `CITATION.cff` con los metadatos de cita; GitHub lo lee y ofrece la cita en formato APA y BibTeX desde el botón «Cite this repository» de la [página del repositorio](https://github.com/neuroteca/neuroteca.github.io). Los metadatos que Zenodo usa al depositar cada versión están en `.zenodo.json`. Los dos archivos se actualizan juntos en cada versión."
+        ]
+      },
+      {
+        "titulo": "Qué pide la licencia",
+        "parrafos": [
+          "El contenido (fichas, modelos y diagramas) está bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es): puedes copiarlo, adaptarlo y redistribuirlo, también con fines comerciales, siempre que atribuyas la autoría, enlaces la licencia, indiques si hiciste cambios y publiques lo derivado bajo la misma licencia. Una atribución suficiente: «Neuroteca, Maximiliano Alamilla Rodríguez, CC BY-SA 4.0, https://neuroteca.github.io».",
+          "El mapa y las láminas derivan de mallas de [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) (CC BY-SA 4.0) y, a través de ellas, de [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) (© The Database Center for Life Science, CC BY-SA 2.1 Japón). Si reutilizas una imagen, conserva esa atribución junto a la de Neuroteca. El código del generador y de la aplicación es libre bajo licencia MIT.",
+          "Cómo se escribe y se revisa cada ficha, para saber qué estás citando: [Metodología](/metodologia/)."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "titulo": "How to cite Neuroteca",
+    "titulo_corto": "How to cite",
+    "descripcion": "How to cite the atlas, a version with a DOI or a specific entry, and what the licence asks when reusing the content.",
+    "secciones": [
+      {
+        "titulo": "The atlas",
+        "parrafos": [
+          "Alamilla Rodríguez, M. (2026). *Neuroteca: a living atlas of the nervous system* [online educational resource]. https://neuroteca.github.io",
+          "Author: Maximiliano Alamilla Rodríguez, [ORCID 0009-0000-7890-4569](https://orcid.org/0009-0000-7890-4569). Independent open-access project, with no institutional affiliation."
+        ]
+      },
+      {
+        "titulo": "A specific version, with a DOI",
+        "parrafos": [
+          "Entries change over time. So that a citation points to a fixed state of the atlas, every tagged version is deposited in [Zenodo](https://zenodo.org), which preserves it and assigns it a DOI. Zenodo gives two identifiers: a version DOI, which points exactly to that version, and a concept DOI, which always points to the latest version. To cite what you read, use the version DOI; to cite the project in general, the concept DOI.",
+          "**The first DOI is pending**: it will be assigned with version `v0.2`, the first to be deposited in Zenodo. As soon as it exists, this page will show both identifiers here and the full citation with them. Until then, cite the atlas by its address and the date you consulted it.",
+          "Form of the citation with a version: Alamilla Rodríguez, M. (year). *Neuroteca: a living atlas of the nervous system* (version X.Y) [online educational resource]. Zenodo. https://doi.org/…"
+        ]
+      },
+      {
+        "titulo": "A specific entry",
+        "parrafos": [
+          "Every entry has a stable address by identifier, which does not change when the visible name, the hierarchy or the language changes. Cite it with its title, the address, the date you consulted it and, because they matter for judging what you read, its **level of detail** and its **review status**, which the header of the entry always shows.",
+          "Example: Alamilla Rodríguez, M. “Cerebellum”. In: *Neuroteca: a living atlas of the nervous system*. https://neuroteca.github.io/en/estructura/cerebelo/ (level N1, draft; accessed 25 December 2026).",
+          "A **draft** entry is written with sources, but its statements have not yet been verified one by one by the author. If you cite it, say so: the status is part of the citation. The sources of every statement are listed at the foot of the entry; for academic work, the most solid course is to go to the original source the entry points to and cite it directly."
+        ]
+      },
+      {
+        "titulo": "Machine-readable metadata",
+        "parrafos": [
+          "The repository carries a `CITATION.cff` file with the citation metadata; GitHub reads it and offers the citation in APA and BibTeX format from the “Cite this repository” button on the [repository page](https://github.com/neuroteca/neuroteca.github.io). The metadata Zenodo uses when depositing each version are in `.zenodo.json`. The two files are updated together at every version."
+        ]
+      },
+      {
+        "titulo": "What the licence asks",
+        "parrafos": [
+          "The content (entries, models and diagrams) is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you may copy, adapt and redistribute it, including commercially, as long as you credit the author, link the licence, indicate whether you made changes and release derivatives under the same licence. A sufficient attribution: “Neuroteca, Maximiliano Alamilla Rodríguez, CC BY-SA 4.0, https://neuroteca.github.io”.",
+          "The map and the plates derive from [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) meshes (CC BY-SA 4.0) and, through them, from [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html) (© The Database Center for Life Science, CC BY-SA 2.1 Japan). If you reuse an image, keep that attribution alongside Neuroteca's. The code of the generator and the application is free under the MIT licence.",
+          "How every entry is written and reviewed, so you know what you are citing: [Methodology](/metodologia/)."
+        ]
+      }
+    ]
+  }
+}

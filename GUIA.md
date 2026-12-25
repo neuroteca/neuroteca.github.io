@@ -37,8 +37,8 @@ puede llevar además `vistazo`, un objeto opcional con alguna de las claves `que
 fuente no sostiene se omite; no se rellena.
 
 Marcado permitido en la prosa: `[[id]]` o `[[id|texto]]` para enlazar al glosario, `**negrita**`,
-`*cursiva*`, `[texto](https://…)` para un enlace externo (fuentes abiertas, ORCID), `` `código` ``
-y `[^n]` al final de una frase para decir en qué fuente de la ficha (la número *n*) se apoya.
+`*cursiva*`, `[texto](https://…)` para un enlace externo (fuentes abiertas, ORCID), `[texto](/ruta/)` para
+otra página del sitio, `` `código` `` y `[^n]` al final de una frase para decir en qué fuente de la ficha (la número *n*) se apoya.
 Nada más. **La construcción falla** si un enlace no tiene destino, una referencia apunta a una
 fuente que no existe o falta un campo.
 
@@ -88,6 +88,11 @@ piezas) y `colores` (un color por `id` de parte; el generador los convierte en v
 
 `contenido/paginas/<id>.json` con un bloque por idioma (`titulo`, `descripcion`, `secciones`).
 A diferencia de las fichas, una página suelta **debe** estar en todos los idiomas del sitio.
+Una página con `menu` (un entero: su orden) aparece en la cabecera de todo el sitio con el
+`titulo_corto` de cada idioma; hoy son «Acerca de», «Metodología» y «Cómo citar». En los
+párrafos de una página vale el mismo marcado que en las fichas más `[texto](/ruta/)`, que
+enlaza a otra página del sitio en el idioma actual (`/metodologia/`, `/estructura/cerebelo/`);
+la construcción falla si la ruta no existe.
 
 ## Cómo se trabaja
 
@@ -149,5 +154,7 @@ de resolverla en silencio. `_referencia/` es privado y nunca entra a git.
 
 Código `MIT` (`LICENSE`). Contenido, modelos y diagramas `CC BY-SA 4.0` (`LICENSE-CONTENIDO`),
 salvo los activos derivados de terceros, que llevan su propia licencia en sus metadatos. Cómo
-citar el proyecto: `CITATION.cff`. Los metadatos que Zenodo lee al depositar cada etiqueta están
-en `.zenodo.json`; las dos cosas se actualizan juntas en cada versión.
+citar el proyecto: `CITATION.cff` y la página `/citar/`. Los metadatos que Zenodo lee al depositar
+cada etiqueta están en `.zenodo.json`; las tres cosas se actualizan juntas en cada versión
+(`version` y `date-released` en `CITATION.cff`; el DOI, cuando exista, en los tres sitios).
+Cómo se trabaja, contado para el lector: página `/metodologia/`.
