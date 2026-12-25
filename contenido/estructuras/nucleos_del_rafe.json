@@ -1,0 +1,55 @@
+{
+  "id": "nucleos_del_rafe",
+  "tipo": "estructura",
+  "nombre": "Núcleos del rafe",
+  "termino_latin": "Nuclei raphes",
+  "sinonimos": [
+    "rafe",
+    "núcleo magno del rafe",
+    "núcleo dorsal del rafe"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Cadena de [[nucleo|núcleos]] de la línea media del [[tronco_encefalico]], dentro de la [[formacion_reticular]], desde el [[mesencefalo]] hasta el [[bulbo_raquideo]]; la TA2 los lista por niveles: del puente (mediano y posterior o dorsal) y del bulbo (pálido, oscuro y magno).[^3] Se agrupan en dos conjuntos: uno caudal, bulbar, que proyecta a la [[medula_espinal]], y uno rostral, mesencefálico y pontino, que da más del 80 % de la [[serotonina]] del prosencéfalo.[^1] Z-Anatomy no los modela: no tienen lámina.[^4]"
+  ],
+  "fisiologia": [
+    "El grupo rostral, con el núcleo dorsal del rafe, reparte serotonina por todo el prosencéfalo, en buena parte por transmisión de volumen, como las catecolaminas.[^1] Niveles bajos de serotonina se asocian a la depresión, y los inhibidores de su recaptación están entre los fármacos más eficaces contra ella; su falta se relaciona también con el insomnio.[^1]",
+    "El grupo caudal frena el dolor: el núcleo magno del rafe, en el bulbo rostral ventral, recibe de la [[sustancia_gris_periacueductal]] y baja por el funículo dorsolateral hasta el asta posterior, donde la serotonina inhibe la entrada dolorosa.[^2] Estimularlo produce analgesia que se bloquea con naloxona, y agotar la serotonina anula tanto esa analgesia como la de los opiáceos.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Reparten serotonina: los rostrales por todo el prosencéfalo (ánimo, sueño), el magno hacia la médula para frenar el dolor.[^1][^2]",
+    "si_falla": "Poca serotonina se asocia a depresión e insomnio; sin ella no hay analgesia por opiáceos ni por estimulación.[^1][^2]",
+    "conexiones": "Reciben de la sustancia gris periacueductal; envían a la corteza, el sistema límbico y el hipotálamo (rostrales) y al asta posterior de la médula (caudales).[^2][^1]",
+    "neurotransmisores": "Serotonina.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Waymire JC. Biogenic Amine Neurotransmitters. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 1, capítulo 12",
+      "edicion": "revisado el 28 de julio de 2020",
+      "paginas": "§12.5, 12.6, 12.8, 12.27 a 12.34",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter12.html"
+    },
+    {
+      "obra": "Dafny N. Pain Modulation and Mechanisms. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 8",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§8.1 a 8.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter08.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5955 a 5957 (nuclei raphes pontis, nucleus medianus raphes, nucleus posterior raphes) y 6035 a 6038 (nuclei raphes medullae oblongatae, pallidus, obscurus, magnus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

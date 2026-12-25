@@ -27,8 +27,8 @@
     "titulo": "Tres verbos para leer cualquier circuito",
     "intro": "Las piezas del circuito se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^8]",
     "verbos": [
-      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El glutamato acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio). Es lo que sueltan las fibras del dolor en la médula.[^8][^1]" },
-      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El GABA la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^8]" },
+      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El [[glutamato]] acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio). Es lo que sueltan las fibras del dolor en la médula.[^8][^1]" },
+      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El [[gaba|GABA]] la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^8]" },
       { "verbo": "modula", "titulo": "Cambia cuánto responde", "etiqueta": "opioides", "texto": "No decide por sí sola si la neurona dispara: sube o baja cuánto responde a lo demás. En este recorrido lo hacen los opioides propios del cerebro y las sustancias del tejido dañado, que suben o bajan el volumen de la misma señal.[^12][^1] Es la definición de trabajo de este recorrido, no un término de las fuentes." }
     ],
     "regla": {
@@ -48,14 +48,14 @@
       }
     },
     "nota": "El dolor no es solo una sensación: es «una experiencia desagradable con componentes físicos y psicológicos», y las dos partes tienen piezas distintas en este tren.[^7][^1]",
-    "fuera": "Serotonina, noradrenalina, sustancia P, prostaglandinas y otros mediadores participan en el circuito y aparecerán nombrados en su parada, pero todos se leen con los mismos tres verbos: no hace falta aprenderse la química para seguir el mecanismo."
+    "fuera": "[[serotonina|Serotonina]], [[noradrenalina]], sustancia P, prostaglandinas y otros mediadores participan en el circuito y aparecerán nombrados en su parada, pero todos se leen con los mismos tres verbos: no hace falta aprenderse la química para seguir el mecanismo."
   },
   "diagrama": {
     "ancho": 580,
     "alto": 420,
     "piezas": [
       { "id": "s1", "nombre": "Corteza S1", "rol": "dónde y cuánto", "ficha": "corteza_somatosensitiva_primaria", "color": "violeta", "x": 170, "y": 60 },
-      { "id": "cingulo", "nombre": "Cíngulo e ínsula", "rol": "lo desagradable", "ficha": "insula", "color": "teja", "x": 400, "y": 60 },
+      { "id": "cingulo", "nombre": "Cíngulo e ínsula", "rol": "lo desagradable", "ficha": "circunvolucion_cingulada", "color": "teja", "x": 400, "y": 60 },
       { "id": "tacto", "nombre": "Fibra del tacto", "rol": "frotarse", "color": "turquesa", "x": 100, "y": 210 },
       { "id": "talamo", "nombre": "Tálamo", "rol": "dos relevos", "ficha": "talamo", "color": "ocre", "x": 290, "y": 210 },
       { "id": "tronco", "nombre": "Tronco encefálico", "rol": "el freno de arriba", "ficha": "tronco_encefalico", "color": "verde", "x": 480, "y": 210 },
@@ -269,12 +269,12 @@
       "piezas": ["cingulo", "tronco"],
       "vias": ["cingulo_tronco", "tronco_asta"],
       "lineas": [
-        { "texto": "La corteza (cíngulo, [[corteza_prefrontal|prefrontal]]), la amígdala y el hipotálamo proyectan a la **sustancia gris periacueductal** del mesencéfalo.[^12]", "sinapsis": { "de": ["cingulo"], "a": ["tronco"], "verbo": "excita", "etiqueta": "enciende el freno" } },
+        { "texto": "La corteza (cíngulo, [[corteza_prefrontal|prefrontal]]), la amígdala y el hipotálamo proyectan a la **[[sustancia_gris_periacueductal|sustancia gris periacueductal]]** del [[mesencefalo|mesencéfalo]].[^12]", "sinapsis": { "de": ["cingulo"], "a": ["tronco"], "verbo": "excita", "etiqueta": "enciende el freno" } },
         { "texto": "La sustancia gris periacueductal actúa a través del **bulbo rostral ventromedial**, en el [[bulbo_raquideo|bulbo]], cuyas neuronas bajan por el cordón dorsolateral hasta el asta posterior y frenan allí la transmisión del dolor.[^12]", "sinapsis": { "de": ["tronco"], "a": ["asta"], "verbo": "inhibe", "etiqueta": "bulbo → asta · frena" } },
         "El circuito usa opioides propios del cerebro en sus tres pisos, mesencéfalo, bulbo y médula, y es donde actúa la morfina.[^12][^13]"
       ],
       "llano": "El cerebro puede bajar el volumen de la médula desde arriba: no borra la quemadura, decide cuánto de ella llega.",
-      "fuera": "Los neurotransmisores de la bajada (serotonina y noradrenalina) y la identidad exacta de las neuronas del bulbo; las fuentes abiertas de este recorrido no los detallan y el dibujo marca la vía solo como freno.[^12]",
+      "fuera": "Los neurotransmisores de la bajada ([[serotonina]] y [[noradrenalina]]) y la identidad exacta de las neuronas del bulbo; las fuentes abiertas de este recorrido no los detallan y el dibujo marca la vía solo como freno.[^12]",
       "pie": "Cíngulo → sustancia gris periacueductal → bulbo → asta posterior."
     },
     {
