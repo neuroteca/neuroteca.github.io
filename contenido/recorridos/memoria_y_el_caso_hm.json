@@ -10,7 +10,7 @@
   ],
   "nivel_detalle": "N3",
   "resumen": [
-    "Este recorrido sigue una tarde de estudio: por qué una definición que acabas de leer se te va en cuanto miras el teléfono, por qué se queda cuando la unes a algo tuyo, por qué la recuerdas mejor después de dormir y por qué, años después, conservas la idea pero no la noche en que la aprendiste.[^7][^13][^12] Las piezas son la [[corteza_cerebral|corteza]], la [[corteza_prefrontal]], la corteza entorrinal y el [[hipocampo]] del [[lobulo_temporal|lóbulo temporal]], la [[amigdala|amígdala]], los [[cuerpos_mamilares]] y, por otra vía, los [[ganglios_basales]] y el [[cerebelo]].[^5][^6]",
+    "Este recorrido sigue una tarde de estudio: por qué una definición que acabas de leer se te va en cuanto miras el teléfono, por qué se queda cuando la unes a algo tuyo, por qué la recuerdas mejor después de dormir y por qué, años después, conservas la idea pero no la noche en que la aprendiste.[^7][^13][^12] Las piezas son la [[corteza_cerebral|corteza]], la [[corteza_prefrontal]], la [[corteza_entorrinal]] y el [[hipocampo]] del [[lobulo_temporal|lóbulo temporal]], la [[amigdala|amígdala]], los [[cuerpos_mamilares]] y, por otra vía, los [[ganglios_basales]] y el [[cerebelo]].[^5][^6]",
     "El caso que lo pone a prueba es el de H.M., el paciente que en 1953 perdió los dos hipocampos en una operación contra la epilepsia y no volvió a formar un recuerdo nuevo de hechos, aunque conservó los antiguos, su inteligencia y la capacidad de aprender destrezas sin saber que las había practicado.[^1][^2] De él salió casi todo lo que el tren cuenta.[^2]"
   ],
   "escena": {
@@ -49,13 +49,13 @@
         "verbo": "excita",
         "titulo": "Empuja a la neurona a disparar",
         "etiqueta": "glutamato",
-        "texto": "El glutamato acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio. Casi todo este recorrido va por sinapsis de glutamato.[^15]"
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio. Casi todo este recorrido va por sinapsis de glutamato.[^15]"
       },
       {
         "verbo": "inhibe",
         "titulo": "La aleja de disparar",
         "etiqueta": "GABA",
-        "texto": "El GABA la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^15]"
+        "texto": "El [[gaba|GABA]] la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^15]"
       },
       {
         "verbo": "modula",
@@ -151,7 +151,7 @@
         "id": "entorrinal",
         "nombre": "C. entorrinal",
         "rol": "la puerta",
-        "ficha": "lobulo_temporal",
+        "ficha": "corteza_entorrinal",
         "color": "teja",
         "x": 370,
         "y": 130
@@ -402,7 +402,7 @@
       ],
       "lineas": [
         {
-          "texto": "Lo que la corteza procesó converge en la corteza entorrinal, en la cara medial del [[lobulo_temporal|lóbulo temporal]], y de ahí entra al hipocampo por la vía perforante, hasta las células granulares de la circunvolución dentada.[^6]",
+          "texto": "Lo que la corteza procesó converge en la [[corteza_entorrinal]], en la cara medial del [[lobulo_temporal|lóbulo temporal]], y de ahí entra al hipocampo por la vía perforante, hasta las células granulares de la [[circunvolucion_dentada|circunvolución dentada]].[^6]",
           "sinapsis": {
             "de": [
               "corteza"
@@ -415,7 +415,7 @@
           }
         },
         {
-          "texto": "Dentro, tres relevos: la circunvolución dentada envía fibras musgosas a las células piramidales de CA3, y estas, por las colaterales de Schaffer, a CA1; la salida pasa por el subículo al fórnix.[^6]",
+          "texto": "Dentro, tres relevos: la circunvolución dentada envía fibras musgosas a las células piramidales de CA3 ([[asta_de_amon|asta de Amón]]), y estas, por las colaterales de Schaffer, a CA1; la salida pasa por el [[subiculo|subículo]] al [[fornix|fórnix]].[^6]",
           "sinapsis": {
             "de": [
               "entorrinal"
@@ -535,7 +535,7 @@
         "ent_hip"
       ],
       "lineas": [
-        "En 1973, en conejos, unos trenes breves de estímulos a la vía perforante dejaron las respuestas de las células granulares de la circunvolución dentada potenciadas durante horas: la potenciación a largo plazo.[^10]",
+        "En 1973, en conejos, unos trenes breves de estímulos a la vía perforante dejaron las respuestas de las células granulares de la circunvolución dentada potenciadas durante horas: la [[potenciacion_a_largo_plazo|potenciación a largo plazo]].[^10]",
         "El mecanismo propuesto: el receptor NMDA del glutamato está tapado por magnesio; cuando la neurona ya está activa, el magnesio sale, entra calcio y este activa cinasas que ponen más receptores AMPA en la sinapsis; así la sinapsis queda más fuerte, sobre todo entre CA3 y CA1.[^5]",
         "Bloquear ese receptor con AP5 impide la potenciación en el hipocampo y, en ratas, impide aprender dónde está una plataforma oculta, pero no distinguir dos estímulos visuales: la potenciación sostiene algunas formas de aprendizaje, no todas.[^11]"
       ],
@@ -656,7 +656,7 @@
         "mam_ent"
       ],
       "lineas": [
-        "La salida del hipocampo viaja por el fórnix; su rama poscomisural llega a los [[cuerpos_mamilares]] del [[hipotalamo]] y al núcleo anterior del [[talamo]], que proyecta a la corteza cingulada, y esta vuelve a la entorrinal: el circuito de Papez, que se propuso para la emoción y hoy se entiende sobre todo como parte del sistema de memoria.[^6]",
+        "La salida del hipocampo viaja por el fórnix; su rama poscomisural llega a los [[cuerpos_mamilares]] del [[hipotalamo]] y al núcleo anterior del [[talamo]], que proyecta a la [[circunvolucion_cingulada|corteza cingulada]], y esta vuelve a la entorrinal: el [[circuito_de_papez|circuito de Papez]], que se propuso para la emoción y hoy se entiende sobre todo como parte del sistema de memoria.[^6]",
         "En el síndrome de Korsakoff, por alcoholismo y falta de tiamina, los cuerpos mamilares se destruyen y los pacientes tienen una dificultad profunda para formar recuerdos nuevos: el bucle importa, no solo el hipocampo.[^6]"
       ],
       "nuevas": [
@@ -671,7 +671,7 @@
           "texto": "el bucle se cierra"
         }
       ],
-      "fuera": "La corteza cingulada, que cierra el bucle entre el tálamo anterior y la entorrinal, no tiene ficha propia y no se dibuja: la flecha del tálamo a la entorrinal la resume.[^6]",
+      "fuera": "La [[circunvolucion_cingulada|corteza cingulada]], que cierra el bucle entre el tálamo anterior y la entorrinal, no se dibuja: la flecha del tálamo a la entorrinal la resume.[^6]",
       "pie": "La salida del hipocampo da una vuelta y regresa."
     },
     {
@@ -873,7 +873,7 @@
     "titulo": "El hombre que vivía en el presente",
     "subtitulo": "el paciente H.M.",
     "parrafos": [
-      "En 1953, para tratar unas crisis epilépticas que ningún fármaco controlaba, un cirujano le extirpó a H.M., de 27 años, los dos lóbulos temporales mediales en una operación que él mismo calificó de francamente experimental: la formación del hipocampo, la mayor parte de la amígdala y la corteza entorrinal, en unos 8 cm desde la punta del lóbulo según el informe quirúrgico.[^1] Las resonancias posteriores midieron algo más de 5 cm, con la parte posterior de la circunvolución parahipocampal conservada, y el estudio de su cerebro tras morir, en 2014, encontró tejido del hipocampo conservado por detrás de la lesión, casi nada de corteza entorrinal y una pequeña lesión frontal izquierda.[^2][^4]",
+      "En 1953, para tratar unas crisis epilépticas que ningún fármaco controlaba, un cirujano le extirpó a H.M., de 27 años, los dos lóbulos temporales mediales en una operación que él mismo calificó de francamente experimental: la formación del hipocampo, la mayor parte de la amígdala y la corteza entorrinal, en unos 8 cm desde la punta del lóbulo según el informe quirúrgico.[^1] Las resonancias posteriores midieron algo más de 5 cm, con la parte posterior de la [[circunvolucion_parahipocampal|circunvolución parahipocampal]] conservada, y el estudio de su cerebro tras morir, en 2014, encontró tejido del hipocampo conservado por detrás de la lesión, casi nada de corteza entorrinal y una pequeña lesión frontal izquierda.[^2][^4]",
       "Desde la operación no pudo recordar lo que le ocurría: no reconocía a quien había conocido el día anterior y releía la misma revista como nueva.[^1][^9] Tenía además amnesia retrógrada parcial, de unos tres años antes de la operación en los primeros informes y de hasta once años en los estudios posteriores; sus recuerdos de infancia, su inteligencia y su personalidad estaban intactos.[^1][^3]",
       "Retenía un número de tres cifras durante minutos mientras lo repetía y lo perdía al distraerse.[^1] Aprendió a dibujar mirando un espejo: mejoró a lo largo de tres días sin recordar haber practicado nunca, y con los años mostró aprendizaje perceptivo y priming, pero casi ninguna palabra ni nombre nuevos.[^2][^3]",
       "En la misma serie de pacientes, la pérdida de memoria apareció solo cuando la extirpación bilateral incluía el hipocampo; quitar solo el uncus y la amígdala no la produjo.[^1]"
