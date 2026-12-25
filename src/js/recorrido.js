@@ -169,6 +169,8 @@
     k = Math.max(0, Math.min(paradas.length - 1, k));
     actual = k;
     var p = paradas[k], d = datos(p);
+    // Aviso a quien escuche (el modo prueba de sitio.js): qué parada se muestra. No cambia la URL.
+    try { document.dispatchEvent(new CustomEvent('neuroteca:parada', { detail: { id: p.id } })); } catch (e) { /* navegador sin CustomEvent: nada */ }
     paradas.forEach(function (x, i) { x.classList.toggle('actual', i === k); });
     Array.prototype.forEach.call(linea, function (li, i) { li.classList.toggle('actual', i === k); li.classList.toggle('hecha', i < k); });
     if (num) { num.textContent = p.querySelector('.tipo') ? p.querySelector('.tipo').textContent.split('·').pop().trim() : ''; }
