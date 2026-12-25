@@ -6,5 +6,860 @@
     "reward system",
     "mesolimbic circuit",
     "addiction"
+  ],
+  "resumen": [
+    "This tour follows something as ordinary as a bakery on the way to class: why the smell makes you turn your head before you decide anything, why the first unexpected bite gets recorded and why, a month later, you take that street even though you had resolved not to spend.[^4][^8][^7] The pieces are some [[dopamina|dopamine]] neurons of the [[area_tegmental_ventral|ventral tegmental area]], the [[nucleo_accumbens|nucleus accumbens]] of the [[ganglios_basales|basal ganglia]], the [[hipocampo|hippocampus]], the [[corteza_prefrontal|prefrontal cortex]] and the extended [[amigdala|amygdala]].[^7]",
+    "Then we swap the bread for a substance and see which pieces are altered so that a habit becomes an addiction: the same circuit, another intensity and no ceiling.[^7][^5] The case of the Parkinson's patients who started gambling when they took a drug that mimics dopamine puts to the test the idea that dopamine is “the pleasure molecule”.[^10][^8]"
+  ],
+  "escena": {
+    "titulo": "The bakery on the corner",
+    "texto": "You walk past a bakery and the smell makes you turn your head before you decide anything. You buy a bread roll and the first bite is better than you expected. The next day, from the corner, the smell already makes you salivate and change course. A week later you have no money on you: you walk past and feel a strange emptiness, almost irritation. After a month you take that street even if it is out of your way, even though you had resolved not to spend.",
+    "pregunta": "What came first on the first day: the taste of the bread or the craving for bread? And what changed so that, the next day, the smell was enough?",
+    "momentos": [
+      {
+        "texto": "The first bite is better than you expected.",
+        "pista": "something better than predicted"
+      },
+      {
+        "texto": "The next day, the smell from the corner already makes you change course.",
+        "pista": "the signal moves forward"
+      },
+      {
+        "texto": "The bread tastes the same, but you seek it more.",
+        "pista": "wanting and liking are not the same"
+      },
+      {
+        "texto": "With no money, you walk past and feel an emptiness.",
+        "pista": "the predicted that does not come"
+      },
+      {
+        "texto": "After a month you take that street without thinking, although you resolved not to.",
+        "pista": "the habit and the brake"
+      }
+    ],
+    "nota": "Five moments. Swap the bread for a cigarette, a drink or a bet: the pieces are the same; what changes is the intensity and the ceiling, and that is what we will see in the second half of the train."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the map talk to each other with substances released at the [[sinapsis|synapse]]; three actions are enough for this tour, and each will always have the same drawing.[^11]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold: excitatory postsynaptic potential.[^11]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold: inhibitory postsynaptic potential; if several signals arrive at once, they add up.[^11]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "dopamine",
+        "texto": "It does not decide on its own whether the neuron fires: it turns up or down the gain with which it responds to everything else. Dopamine will do that throughout the tour. This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule that avoids confusion",
+      "texto": "Exciting and inhibiting speak of the *next neuron*, not of the craving. To know what happens to the craving you have to read the chain to the end. **Exciting a brake brakes. Inhibiting a brake accelerates.** In this tour the rule explains how an opioid, which only knows how to inhibit, manages to fire dopamine.",
+      "mecanismo": {
+        "ancho": 330,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "Opioid",
+            "x": 34,
+            "y": 35
+          },
+          {
+            "id": "f",
+            "nombre": "Brake",
+            "sub": "GABA interneuron",
+            "letrero": "the brake falls silent",
+            "x": 158,
+            "y": 35,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Dopamine",
+            "sub": "rises",
+            "letrero": "the output is released",
+            "x": 282,
+            "y": 35,
+            "color": "ocre"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "inhibe",
+            "etiqueta": "silences"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "was braking"
+          }
+        ]
+      }
+    },
+    "nota": "Dopamine appears in the table of [[neurotransmisor|neurotransmitters]] linked to mood, sleep and learning, with pleasure as a possible effect; in this tour we will see that “pleasure” is precisely the word to watch most carefully.[^3][^8]",
+    "fuera": "The body's own opioids (endorphins) and the endocannabinoids, which give the liking in the hedonic hotspots of the accumbens; [[serotonina|serotonin]] and [[noradrenalina|noradrenaline]], which stimulants also alter; and the plasticity of [[glutamato|glutamate]] in the prefrontal cortex, which the source names as part of the loss of control.[^8][^2][^7] We name them and do not draw them because the central mechanism can be followed with dopamine alone."
+  },
+  "diagrama": {
+    "piezas": {
+      "clave": {
+        "nombre": "Cue",
+        "rol": "smell, place, time"
+      },
+      "sustancia": {
+        "nombre": "Substance",
+        "rol": "cocaine, opioid…"
+      },
+      "atv": {
+        "nombre": "Ventral tegmentum",
+        "rol": "dopamine (VTA)"
+      },
+      "accumbens": {
+        "nombre": "N. accumbens",
+        "rol": "the wanting"
+      },
+      "hipocampo": {
+        "nombre": "Hippocampus",
+        "rol": "where and when"
+      },
+      "prefrontal": {
+        "nombre": "Prefrontal c.",
+        "rol": "plan and brake"
+      },
+      "estriado_dorsal": {
+        "nombre": "Dorsal striatum",
+        "rol": "the habit"
+      },
+      "amigdala_ext": {
+        "nombre": "Ext. amygdala",
+        "rol": "the distress"
+      }
+    },
+    "vias": {
+      "clave_atv": "the learnt cue",
+      "atv_acc": "dopamine",
+      "sust_atv": "to a brake",
+      "sust_acc": "dopamine without ceiling",
+      "hip_acc": "context",
+      "pfc_acc": "plan and brake",
+      "acc_dorsal": "with repetition",
+      "amig_acc": "distress"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "something better than expected",
+      "lineas": [
+        "**A reinforcer.** In operant conditioning, reinforcing means that a consequence increases the behaviour that produced it; positive reinforcement (adding something pleasant) is the most effective way of teaching a new behaviour.[^1] The bread is the case we are going to follow.[^1]",
+        "**A primary or a learnt reinforcer.** Food, water, sleep and contact reinforce from birth; money, praise or a token only reinforce once they have been associated with a primary reinforcer.[^1]",
+        "**A substance.** It comes in later, through another door: one that passes through neither the senses nor satiety.[^7]"
+      ],
+      "letreros": [
+        {
+          "pieza": "clave",
+          "texto": "smells of bread"
+        }
+      ],
+      "pie": "Everything starts with something better than predicted. Today: freshly baked bread."
+    },
+    {
+      "id": "atv",
+      "titulo": "Ventral tegmental area",
+      "rol": "makes dopamine",
+      "lineas": [
+        "A group of [[dopamina|dopamine]] neurons in the tegmentum of the [[mesencefalo|midbrain]], next to the [[sustancia_negra|substantia nigra]]; in the monkeys of the classic experiments, these neurons fire when a reward arrives that was not expected, for example a drop of juice.[^4]",
+        "Its signal is brief, a pulse: it does not say “this is tasty”, it says “this was better than predicted”.[^4]"
+      ],
+      "letreros": [
+        {
+          "pieza": "atv",
+          "texto": "better than predicted!"
+        }
+      ],
+      "pie": "The pulse of dopamine marks the surprise, not the taste."
+    },
+    {
+      "id": "via_dopamina",
+      "titulo": "Dopamine climbs to the accumbens",
+      "rol": "the mesolimbic path",
+      "lineas": [
+        {
+          "texto": "The axons of the ventral tegmental area release dopamine in the [[nucleo_accumbens|nucleus accumbens]], the ventral part of the striatum; all the drugs that people take for pleasure raise dopamine there, more than in the dorsal striatum.[^5]",
+          "sinapsis": {
+            "de": [
+              "atv"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamine · modulates"
+          }
+        },
+        "Dopamine neither excites nor inhibits the accumbens as glutamate would: it changes how much it responds to everything else that reaches it, and that is what we draw as modulating.[^11]",
+        "That stimulating this path is in itself a reward was learnt in 1954: rats with an electrode in the brain pressed a lever again and again to give themselves the current.[^9]"
+      ],
+      "llano": "Dopamine is a volume knob, not a button: it turns up the gain of the accumbens just when something turned out better than expected.",
+      "pie": "Ventral tegmental area → accumbens: the path of dopamine."
+    },
+    {
+      "id": "accumbens",
+      "titulo": "Nucleus accumbens",
+      "rol": "the wanting",
+      "lineas": [
+        "Wanting and liking are two distinct and separable brain processes: in rats, changing dopamine changes how much they seek a reward without changing the facial expressions of liking when they taste it.[^8]"
+      ],
+      "estado": [
+        {
+          "id": "r1",
+          "texto": "It receives a pulse of dopamine from the ventral tegmental area when something turns out better than expected.[^4]"
+        },
+        {
+          "id": "r2",
+          "texto": "With that dopamine, the bread becomes something worth seeking: this is the “wanting”, incentive salience.[^8]"
+        },
+        {
+          "id": "r3",
+          "texto": "The taste of the bite, the “liking”, is given by small hedonic hotspots of the accumbens itself and the ventral pallidum with opioid signals; dopamine alone does not increase liking.[^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "accumbens",
+          "texto": "worth seeking"
+        }
+      ],
+      "fuera": "The neighbouring nuclei that read the output of the accumbens (ventral pallidum, thalamus) and return it to the cortex: the loop exists, but the tour can be followed with the dopamine input and the output to habit.[^7]",
+      "pie": "First the base on its own: the accumbens with the first bite."
+    },
+    {
+      "id": "via_clave",
+      "titulo": "The cue learns to announce",
+      "rol": "the signal moves forward",
+      "lineas": [
+        {
+          "texto": "After a few repetitions, the dopamine neurons no longer fire at the juice: they fire at the light that announces it.[^4]",
+          "sinapsis": {
+            "de": [
+              "clave"
+            ],
+            "a": [
+              "atv"
+            ],
+            "verbo": "excita",
+            "etiqueta": "the cue · excites · after learning"
+          }
+        },
+        "The same happens in people: the dopamine cells come to fire at the signals that predict the reward more than at the reward; in addiction, the cues linked to use fire fast spikes that produce craving.[^7]"
+      ],
+      "llano": "Dopamine moves from the reward to what announces it. That is why the smell from the corner makes you change course before you decide anything: the pulse has already sounded.",
+      "fuera": "How the cue reaches the ventral tegmental area (cortex, amygdala, hippocampus): the open sources of this tour do not detail that input, so the arrow goes direct.[^7]",
+      "pie": "Cue → ventral tegmental area: the learnt signal.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "p",
+            "nombre": "Bread",
+            "sub": "the reward",
+            "x": 80,
+            "y": 35,
+            "color": "gris"
+          },
+          {
+            "id": "c",
+            "nombre": "Smell",
+            "sub": "the cue",
+            "letrero": "now it announces",
+            "x": 80,
+            "y": 118,
+            "color": "gris"
+          },
+          {
+            "id": "d",
+            "nombre": "Ventral tegmental area",
+            "sub": "dopamine",
+            "letrero": "the pulse moved to the smell",
+            "x": 330,
+            "y": 76,
+            "color": "ocre"
+          },
+          {
+            "id": "n",
+            "nombre": "Accumbens",
+            "sub": "wanting",
+            "letrero": "you turn your head",
+            "x": 530,
+            "y": 76,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "p",
+            "a": "d",
+            "verbo": "excita",
+            "etiqueta": "before learning",
+            "silenciosa": true
+          },
+          {
+            "de": "c",
+            "a": "d",
+            "verbo": "excita",
+            "etiqueta": "afterwards"
+          },
+          {
+            "de": "d",
+            "a": "n",
+            "verbo": "modula",
+            "etiqueta": "dopamine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atv_error",
+      "titulo": "Ventral tegmental area, again",
+      "rol": "the prediction error",
+      "lineas": [
+        "If the reward arrives when it was already expected, the dopamine neurons do not respond; if the expected reward does not arrive, their activity **drops** just at the moment it should have arrived.[^4]",
+        "That is why they are said to encode a prediction error: the difference between the reward received and the reward predicted, positive or negative.[^4]"
+      ],
+      "efecto": [
+        {
+          "id": "r1",
+          "texto": "Now the pulse comes with the smell, which announces the bread; the bread itself, already predicted, does not fire it.[^4]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "r4",
+          "texto": "If the predicted does not come (no money, walking past), dopamine falls below its level: the emptiness of the scene.[^4]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "atv",
+          "texto": "predicted: silence · absent: drops"
+        }
+      ],
+      "llano": "Dopamine is not pleasure: it is the notice that something turned out better (or worse) than predicted. When you already predict it, it falls silent; when it is missing, it protests.",
+      "pie": "We recover the state of the base and modify it on top."
+    },
+    {
+      "id": "hipocampo",
+      "titulo": "Hippocampus",
+      "rol": "where and when",
+      "lineas": [
+        "It stores the context of the scene: that corner, that time, on the way to class; it is the piece for recognition and spatial memory.[^12]",
+        "In addiction, the cues that are learnt are not just the smell: they are the places and people linked to use, and those learnt responses can persist long after quitting.[^7]"
+      ],
+      "nuevas": [
+        {
+          "id": "r5",
+          "texto": "With the context from the hippocampus, the whole street becomes a cue: not even the smell is needed.[^12][^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "this corner, this time"
+        }
+      ],
+      "pie": "The hippocampus does not give craving: it gives it a place and a date. How it does so is in the tour on memory."
+    },
+    {
+      "id": "prefrontal",
+      "titulo": "Prefrontal cortex",
+      "rol": "the plan and the brake",
+      "lineas": [
+        "It is the part of the [[lobulo_frontal|frontal lobe]] that weighs up, decides, assigns importance to things and watches for errors; with it you can say “not today, there's an exam tomorrow”.[^7]",
+        "The stimulants used in attention deficit act on the prefrontal cortex and the basal ganglia, regions linked to impulse control.[^2]"
+      ],
+      "nuevas": [
+        {
+          "id": "r6",
+          "texto": "The prefrontal cortex can brake the seeking: the wanting is still there, but it is not in charge.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "not today"
+        }
+      ],
+      "pie": "End of the first lap: the complete circuit, with brake."
+    },
+    {
+      "id": "via_sustancia",
+      "titulo": "Where substances come in",
+      "rol": "each through its own door, all to the same place",
+      "lineas": [
+        {
+          "texto": "**Cocaine and amphetamines.** Cocaine blocks the reuptake of dopamine at the synapse; amphetamines also stimulate its release: dopamine stays longer and in greater amounts in the accumbens.[^2]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamine · not taken back up · rises"
+          }
+        },
+        {
+          "texto": "**Opioids.** They do not touch the dopamine neurons: they act on neighbouring [[gaba|GABA]] interneurons of the ventral tegmental area, hyperpolarise them and so remove the brake those interneurons exerted on dopamine. Inhibiting a brake accelerates.[^6]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "atv"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "mu receptor · silences the GABA brake"
+          }
+        },
+        "**Alcohol and sedatives** act as [[gaba|GABA]] agonists; **nicotine**, on acetylcholine receptors, which in the central nervous system take part in arousal and reward.[^2] Through different doors, all drugs of abuse raise dopamine in the accumbens; substances with an aversive effect lower it.[^5]"
+      ],
+      "llano": "An opioid only knows how to inhibit and yet it fires dopamine: because what it inhibits is the brake. Cocaine does not touch the brake: it leaves dopamine in the synapse longer.",
+      "fuera": "What each substance does outside this circuit (opioids remove pain, alcohol depresses the whole nervous system) stays in each one's entry; here we follow only the door to dopamine.[^2]",
+      "pie": "Different doors, same outcome: more dopamine in the accumbens.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "o",
+            "nombre": "Opioid",
+            "sub": "morphine, heroin",
+            "x": 80,
+            "y": 35,
+            "color": "teja"
+          },
+          {
+            "id": "g",
+            "nombre": "GABA interneuron",
+            "sub": "the local brake",
+            "letrero": "falls silent",
+            "x": 300,
+            "y": 35,
+            "color": "inhibe"
+          },
+          {
+            "id": "d",
+            "nombre": "Dopamine neuron",
+            "sub": "ventral tegmental area",
+            "letrero": "no brake: fires",
+            "x": 300,
+            "y": 118,
+            "color": "ocre"
+          },
+          {
+            "id": "n",
+            "nombre": "Accumbens",
+            "sub": "",
+            "letrero": "dopamine up",
+            "x": 530,
+            "y": 118,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "o",
+            "a": "g",
+            "verbo": "inhibe",
+            "etiqueta": "mu receptor"
+          },
+          {
+            "de": "g",
+            "a": "d",
+            "verbo": "inhibe",
+            "etiqueta": "was braking"
+          },
+          {
+            "de": "d",
+            "a": "n",
+            "verbo": "modula",
+            "etiqueta": "dopamine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "accumbens_sin_tope",
+      "titulo": "Nucleus accumbens, again",
+      "rol": "no ceiling",
+      "lineas": [
+        "With a natural reward, the dopamine cells stop firing when the reward is repeated and already predicted: the bread of day fifteen surprises nobody.[^7]",
+        "A drug skips that satiety: it raises dopamine directly every time, with no ceiling, and that is why compulsive use appears with drugs far more than with natural rewards.[^7]",
+        "With repeated use, the wanting becomes sensitised: it grows more intense and is fired by the cues, without the liking increasing, and sometimes decreasing.[^8]"
+      ],
+      "efecto": [
+        {
+          "id": "r1",
+          "texto": "With the substance, the pulse of dopamine always comes, even when already predicted: it does not sate.[^7]"
+        },
+        {
+          "id": "r2",
+          "texto": "The wanting is sensitised: stronger, fired by the cues, and separate from the liking, which does not grow.[^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "accumbens",
+          "texto": "I want more, even though I don't like it as much"
+        }
+      ],
+      "llano": "Someone with an addiction wants the substance more and more and enjoys it less and less. It is not a contradiction: they are two different pieces, and the drug only inflates one.",
+      "pie": "Same accumbens, another intensity: the base changes from within."
+    },
+    {
+      "id": "estriado_dorsal",
+      "titulo": "Dorsal striatum",
+      "rol": "the habit",
+      "lineas": [
+        "With repetition, control of the behaviour shifts from the accumbens to the dorsal striatum ([[nucleo_caudado|caudate]] and [[putamen]]): the seeking becomes automatic, a habit fired by the cue, with no need for a plan.[^7]",
+        "Reinforcement schedules feed it: when the reward comes after an unpredictable number of attempts (variable ratio), the behaviour is high, steady and the most resistant to extinction; the source gives this as one reason gambling is so hooking.[^1]"
+      ],
+      "nuevas": [
+        {
+          "id": "r7",
+          "texto": "Repeated, control passes to the dorsal striatum: automatic, no plan, fired by the cue.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "estriado_dorsal",
+          "texto": "without thinking"
+        }
+      ],
+      "fuera": "How control passes from the ventral to the dorsal striatum (the loops with the dopamine of the substantia nigra) is not in the open sources of this tour; the arrow “with repetition” is the teaching reading of the shift the source describes.[^7]",
+      "pie": "A new piece: the habit, which no longer needs the brake to fail."
+    },
+    {
+      "id": "amigdala_ext",
+      "titulo": "Extended amygdala",
+      "rol": "the distress",
+      "lineas": [
+        "With repeated exposure, the stress circuits of the extended [[amigdala|amygdala]], in the basal forebrain, adapt: their stress transmitters (corticotropin-releasing factor, dynorphin) become hyperactive and produce distress when the substance is missing.[^7]",
+        "Withdrawal symptoms are usually the opposite of the drug's effect: agitation after a sedative, for example.[^2]",
+        "Removing something unpleasant also reinforces (negative reinforcement): now the substance is sought to relieve the distress, not for the liking.[^1][^7]"
+      ],
+      "nuevas": [
+        {
+          "id": "r8",
+          "texto": "Without the substance, distress (CRF, dynorphin): now it is also sought to get rid of it.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala_ext",
+          "texto": "without it, I feel bad"
+        }
+      ],
+      "llano": "At first one uses to feel good; later, to stop feeling bad. The second reason comes from a piece that was not in the circuit at the start.",
+      "pie": "It is added to the circuit; it changes why the substance is sought."
+    },
+    {
+      "id": "prefrontal_gastado",
+      "titulo": "Prefrontal cortex, again",
+      "rol": "the worn brake",
+      "lineas": [
+        "In addiction, the dopamine signal in the prefrontal cortex drops, and with it self-regulation, decision-making, flexibility and error monitoring; that explains how someone can sincerely want to quit and not manage it.[^7]",
+        "Contrary to what was thought, in people with addiction the drug produces a **smaller** rise in dopamine than in others: the response is blunted, also for rewards that are not the drug.[^7]"
+      ],
+      "efecto": [
+        {
+          "id": "r6",
+          "texto": "The prefrontal brake fails: less dopamine in the prefrontal cortex, worse control; they want to stop and cannot.[^7]"
+        },
+        {
+          "id": "r3",
+          "texto": "Everything else (food, company, achievements) produces less: the dopamine response is blunted; the liking did not grow.[^7][^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "I want to stop… and can't"
+        }
+      ],
+      "llano": "The accelerator became sensitive to the cue, the liking faded, the distress pushes and the brake lost its strength. All four together are addiction.",
+      "pie": "Last structure: the state of the base, with the brake worn."
+    },
+    {
+      "id": "via_ciclo",
+      "titulo": "The three-stage cycle",
+      "rol": "a loop that repeats",
+      "lineas": [
+        {
+          "texto": "**Binge and intoxication.** The use and the rise of dopamine in the accumbens and the dorsal striatum.[^7]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamine · no ceiling"
+          }
+        },
+        {
+          "texto": "**Withdrawal and negative affect.** The distress of the extended amygdala when the substance is missing.[^7]",
+          "sinapsis": {
+            "de": [
+              "amigdala_ext"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "CRF, dynorphin · distress"
+          }
+        },
+        {
+          "texto": "**Preoccupation and anticipation.** The craving, with a prefrontal cortex that no longer brakes; the source calls these three stages a heuristic division, useful for teaching, not three compartments.[^7]",
+          "sinapsis": {
+            "de": [
+              "prefrontal"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "weakened brake"
+          }
+        }
+      ],
+      "llano": "Using, feeling bad without using, thinking about using: three stages, three pieces, and the loop starts again.",
+      "pie": "Three stages on the same diagram: accumbens, extended amygdala, prefrontal."
+    }
+  ],
+  "caso": {
+    "titulo": "The drug that made people gamble",
+    "subtitulo": "Parkinson's patients on dopamine agonists",
+    "parrafos": [
+      "In Parkinson's disease [[dopamina|dopamine]] neurons of the [[sustancia_negra|substantia nigra]] die, and one of the treatments is dopamine agonists: drugs that mimic dopamine at its receptors.[^3][^10]",
+      "In 2010, 3,090 Parkinson's patients were studied at 46 centres in the United States and Canada: 13.6 % had some impulse control disorder (pathological gambling 5 %, compulsive buying 5.7 %, compulsive sexual behaviour 3.5 %, binge eating 4.3 %).[^10] Among those taking a dopamine agonist, 17.1 %; among those not, 6.9 %: between two and three and a half times the odds.[^10]"
+    ],
+    "pregunta": "If you give someone a drug that mimics dopamine, what do you predict from what you have seen on the train: that they will enjoy things more, or that they will seek them more?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "What appeared was not more pleasure: it was more compulsive seeking, of bets, purchases, sex or food.[^10] The incentive sensitisation theory uses precisely this case: inflating the dopamine signal inflates the wanting, not the liking, and extends it to behaviours without a substance such as gambling or shopping.[^8]",
+        "It is the same lesson as cocaine and bread, seen from a pill: dopamine is not the pleasure molecule, it is the “worth going for it” molecule.[^8][^4]"
+      ]
+    }
+  },
+  "si_falla": {
+    "titulo": "Substance use disorder",
+    "subtitulo": "when the circuit no longer sates or brakes",
+    "parrafos": [
+      "A person with a use disorder keeps using the substance despite serious adverse consequences, and often uses more than they intended; the criteria are in the DSM-5.[^2]",
+      "Tolerance is needing more and more for the effect that smaller doses once gave, which can lead to overdose; withdrawal is the set of symptoms on stopping use, usually the opposite of the drug's effect.[^2] Physical dependence is changes in body functions; psychological dependence is an emotional need for the drug, craving, which the DSM-5 added to its criteria.[^2]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Needs more for the same effect (tolerance)",
+        "pieza": "accumbens",
+        "etiqueta": "blunted dopamine response"
+      },
+      {
+        "texto": "Distress, agitation or sadness on quitting",
+        "pieza": "amigdala_ext",
+        "etiqueta": "hyperactive CRF and dynorphin"
+      },
+      {
+        "texto": "Craving is fired by certain places and people, years later",
+        "pieza": "hipocampo",
+        "etiqueta": "learnt cues and context"
+      },
+      {
+        "texto": "Truly wants to quit and cannot",
+        "pieza": "prefrontal",
+        "etiqueta": "brake with little dopamine"
+      },
+      {
+        "texto": "Uses automatically, without deciding to",
+        "pieza": "estriado_dorsal",
+        "etiqueta": "habit"
+      },
+      {
+        "texto": "Nothing else interests them any more",
+        "pieza": "accumbens",
+        "etiqueta": "less response to natural rewards"
+      }
+    ],
+    "nota": "Criteria and definitions taken from OpenStax Psychology 2e §4.5; the assignment of each symptom to a piece follows the three stages of Volkow, Koob and McLellan 2016 and is this tour's teaching reading, not a statement of the sources about each patient.",
+    "fuera": "The treatments: the source says that current drugs are limited and that an effective one would have to reverse the hyperreactivity to cues without cancelling normal motivation; what works is another class.[^8] Also vulnerability: genetics, sex, stress and route of use change who becomes sensitised, and we do not explain them here.[^8]"
+  },
+  "vuelta": {
+    "titulo": "The same five moments, now with names",
+    "texto": "This is what is worth taking away: dopamine is not pleasure, it is the “better than predicted” notice that moves to whatever announces it. Addiction is not wanting something you like a lot: it is an inflated wanting with no ceiling, a faded liking, a new distress and a worn brake, on the same pieces as the bakery.",
+    "pregunta": "Someone who has not used for months walks through the neighbourhood where they used to and feels an enormous craving, although they no longer remember the substance as something pleasant. Which pieces explain each part of that sentence?",
+    "momentos": [
+      {
+        "texto": "The first bite is better than you expected.",
+        "pieza": "atv",
+        "etiqueta": "ventral tegmental area → accumbens: pulse of dopamine"
+      },
+      {
+        "texto": "The next day, the smell from the corner already makes you change course.",
+        "pieza": "clave",
+        "etiqueta": "dopamine moved to the cue; hippocampus: the corner"
+      },
+      {
+        "texto": "The bread tastes the same, but you seek it more.",
+        "pieza": "accumbens",
+        "etiqueta": "wanting (dopamine) ≠ liking (opioids)"
+      },
+      {
+        "texto": "With no money, you walk past and feel an emptiness.",
+        "pieza": "atv",
+        "etiqueta": "negative prediction error"
+      },
+      {
+        "texto": "After a month you take that street without thinking, although you resolved not to.",
+        "pieza": "estriado_dorsal",
+        "etiqueta": "habit (dorsal striatum) versus brake (prefrontal)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "“Dopamine is the pleasure molecule.” What does the tour say?",
+      "pieza": "accumbens",
+      "opciones": [
+        {
+          "texto": "It is true: more dopamine, more liking.",
+          "correcta": false,
+          "porque": "Changing dopamine in rats changes how much they seek the reward, not the expressions of liking; liking depends on hedonic hotspots with opioid signals.[^8]"
+        },
+        {
+          "texto": "It is imprecise: dopamine marks “better than predicted” and gives the wanting; the liking comes from other signals.",
+          "correcta": true,
+          "porque": "Dopamine neurons encode the prediction error, and wanting and liking are separable processes.[^4][^8]"
+        },
+        {
+          "texto": "It is false: dopamine is only for movement.",
+          "correcta": false,
+          "porque": "It takes part in movement (hence Parkinson's), but also in mood, sleep, learning and reward.[^3]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "An opioid inhibits neurons of the ventral tegmental area. How then does it manage to raise dopamine?",
+      "pieza": "atv",
+      "opciones": [
+        {
+          "texto": "Because the neurons it inhibits are GABA interneurons that were braking the dopamine ones: inhibiting a brake accelerates.",
+          "correcta": true,
+          "porque": "Opioids hyperpolarise local GABA interneurons through mu receptors and so disinhibit the dopamine neurons.[^6]"
+        },
+        {
+          "texto": "Because it blocks the reuptake of dopamine, like cocaine.",
+          "correcta": false,
+          "porque": "That is what cocaine does; opioids act on opioid receptors, not on the dopamine transporter.[^2][^6]"
+        },
+        {
+          "texto": "It does not raise it: opioids only remove pain.",
+          "correcta": false,
+          "porque": "Opiates raise dopamine in the accumbens, like the other drugs of abuse.[^5]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Why does the smell of the bakery make you turn your head before you decide anything?",
+      "pieza": "clave",
+      "opciones": [
+        {
+          "texto": "Because the smell itself is a primary reinforcer.",
+          "correcta": false,
+          "porque": "The primary reinforcer is the bread; the smell is a cue that became associated with it, like a secondary reinforcer.[^1]"
+        },
+        {
+          "texto": "Because, after learning, the pulse of dopamine fires at the cue that announces the reward, not at the reward.",
+          "correcta": true,
+          "porque": "It is the shift of the prediction error to the stimulus that predicts the reward; in people, cues fire fast spikes of dopamine.[^4][^7]"
+        },
+        {
+          "texto": "Because the prefrontal cortex decided to buy before you realised.",
+          "correcta": false,
+          "porque": "The prefrontal cortex is the plan and the brake; the automatic turn comes from the cue acting on dopamine and, with repetition, the habit of the dorsal striatum.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "A slot machine pays out after an unpredictable number of plays. What reinforcement schedule is it and what behaviour does it produce?",
+      "pieza": "estriado_dorsal",
+      "opciones": [
+        {
+          "texto": "Fixed interval: low response with pauses after each reward.",
+          "correcta": false,
+          "porque": "Fixed interval is the least productive and the quickest to extinguish; it is not the one slot machines use.[^1]"
+        },
+        {
+          "texto": "Variable ratio: high, steady response, the most resistant to extinction.",
+          "correcta": true,
+          "porque": "The source gives it as one of the reasons gambling is so hooking and so hard to quit.[^1]"
+        },
+        {
+          "texto": "Continuous reinforcement: every play pays.",
+          "correcta": false,
+          "porque": "Continuous is the fastest for learning something new, but it also extinguishes soon when it stops paying.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "A person with an addiction says they no longer enjoy the substance and still use it. Which two pieces explain it best?",
+      "pieza": "amigdala_ext",
+      "opciones": [
+        {
+          "texto": "A wanting sensitised by the cues and a distress of the extended amygdala that use relieves.",
+          "correcta": true,
+          "porque": "The wanting inflates without the liking growing, and withdrawal adds a negative reinforcement: using to stop feeling bad.[^8][^7]"
+        },
+        {
+          "texto": "An ever greater liking and a hippocampus that remembers it.",
+          "correcta": false,
+          "porque": "The liking does not increase and sometimes decreases; what grows is the wanting.[^8]"
+        },
+        {
+          "texto": "A prefrontal cortex that has decided to carry on.",
+          "correcta": false,
+          "porque": "On the contrary: the prefrontal cortex wants to stop, but with less dopamine it brakes worse.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "A friend tells you that addiction is “lack of willpower”. Using the train, explain to them what four changes occur in the circuit and why “willpower” is only one of the pieces.",
+      "respuesta": "One possible answer: (1) dopamine rises with no ceiling and the wanting becomes sensitised and fired by the cues;[^7][^8] (2) the liking does not grow and the response to other rewards is blunted;[^8][^7] (3) the extended amygdala produces distress when the substance is missing, and using relieves it;[^7] (4) the prefrontal cortex, with less dopamine, brakes worse, so the wish to stop is sincere and still not enough.[^7] “Willpower” is the fourth piece, and it is the one that addiction itself weakens.[^7]"
+    }
   ]
 }

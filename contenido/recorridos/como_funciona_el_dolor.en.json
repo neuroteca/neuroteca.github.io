@@ -6,5 +6,818 @@
     "nociception",
     "pain pathways",
     "pain modulation"
+  ],
+  "resumen": [
+    "A small burn serves to follow the pain circuit from end to end: the free ending that detects the damage, the first [[sinapsis|synapse]] in the posterior horn of the [[medula_espinal|spinal cord]], the reflex that pulls the hand away before it hurts, the bundle that crosses and climbs to the [[talamo|thalamus]], and the two cortices that turn it into “where and how much” and into “how unpleasant”.[^1][^2][^7] The train stops at each piece and shows, with the same drawing as always, who excites, who brakes and who modulates whom.[^8]",
+    "The second half shows what makes pain something other than a cable: the spinal cord turns its own volume up and down. Rubbing turns it down from the skin, the brainstem turns it down from above with the brain's own opioids, and a burn leaves it high for a while.[^10][^12][^2] It is written for students with no previous training; each structure links to its entry in the atlas.[^7]"
+  ],
+  "escena": {
+    "titulo": "The handle of the frying pan",
+    "texto": "You go to take the frying pan off the heat and grab the handle where you shouldn't. Your hand opens and pulls back on its own; only then comes a sharp stab and, half a second later, a dull burning that spreads. You know exactly where you burnt yourself, and it is unbearable. You rub your finger and put it under cold water: it helps. A while later the area is red and even the brush of your sleeve hurts. If at that moment the fire alarm goes off, for a good while you forget about your finger.",
+    "pregunta": "Which came first: pulling your hand away or feeling the pain? And why does rubbing help?",
+    "momentos": [
+      {
+        "texto": "The hand pulls back before it hurts.",
+        "pista": "pulls back before hurting"
+      },
+      {
+        "texto": "A sharp, precise stab; half a second later, a dull burning that spreads.",
+        "pista": "two pains, two timings"
+      },
+      {
+        "texto": "You know exactly where, and it is unbearable.",
+        "pista": "where and how much it bothers"
+      },
+      {
+        "texto": "Rubbing and cold water help.",
+        "pista": "rubbing helps"
+      },
+      {
+        "texto": "After a while, the area is red and even the brush of your sleeve hurts.",
+        "pista": "even a brush hurts"
+      },
+      {
+        "texto": "With the fire alarm, the pain disappears for a while.",
+        "pista": "the alarm switches the pain off"
+      }
+    ],
+    "nota": "Six moments. The train goes through them in order and at the end we return to them with the name of each piece."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the circuit talk to each other with substances released at the [[sinapsis|synapse]]; three actions are enough for this tour, and each will always have the same drawing.[^8]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold (excitatory postsynaptic potential). It is what the pain fibres release in the spinal cord.[^8][^1]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold (inhibitory postsynaptic potential); if several signals arrive at once, they add up.[^8]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "opioids",
+        "texto": "It does not decide on its own whether the neuron fires: it turns up or down how much it responds to everything else. In this tour that is done by the brain's own opioids and by the substances of damaged tissue, which turn the volume of the same signal up or down.[^12][^1] This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule that avoids confusion",
+      "texto": "Exciting and inhibiting say what happens to the *next neuron*, not to the pain. To know what happens to the pain you have to read the chain to the end. **Exciting a brake brakes.** Rubbing excites fibres, and yet it helps: because what they excite is a brake.[^10]",
+      "mecanismo": {
+        "ancho": 460,
+        "alto": 96,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "Touch",
+            "sub": "thick fibre",
+            "x": 60,
+            "y": 40,
+            "color": "turquesa"
+          },
+          {
+            "id": "f",
+            "nombre": "Brake",
+            "sub": "interneuron",
+            "letrero": "the brake switches on",
+            "x": 230,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Output",
+            "sub": "less pain",
+            "letrero": "the output drops",
+            "x": 400,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "excita",
+            "etiqueta": "switches on"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "brakes"
+          }
+        ]
+      }
+    },
+    "nota": "Pain is not just a sensation: it is “an unpleasant experience with physical and psychological components”, and the two parts have different pieces on this train.[^7][^1]",
+    "fuera": "[[serotonina|Serotonin]], [[noradrenalina|noradrenaline]], substance P, prostaglandins and other mediators take part in the circuit and will be named at their stop, but all of them are read with the same three verbs: you do not need to learn the chemistry to follow the mechanism."
+  },
+  "diagrama": {
+    "piezas": {
+      "s1": {
+        "nombre": "S1 cortex",
+        "rol": "where and how much"
+      },
+      "cingulo": {
+        "nombre": "Cingulate and insula",
+        "rol": "the unpleasantness"
+      },
+      "tacto": {
+        "nombre": "Touch fibre",
+        "rol": "rubbing"
+      },
+      "talamo": {
+        "nombre": "Thalamus",
+        "rol": "two relays"
+      },
+      "tronco": {
+        "nombre": "Brainstem",
+        "rol": "the brake from above"
+      },
+      "piel": {
+        "nombre": "Nociceptor",
+        "rol": "free ending"
+      },
+      "asta": {
+        "nombre": "Posterior horn",
+        "rol": "the gate"
+      },
+      "musculo": {
+        "nombre": "Muscle",
+        "rol": "pulls the hand away"
+      }
+    },
+    "vias": {
+      "piel_asta": "Aδ and C",
+      "asta_musculo": "withdrawal",
+      "asta_talamo": "spinothalamic",
+      "asta_tronco": "to the reticular formation",
+      "talamo_s1": "VPL",
+      "talamo_cingulo": "intralaminar",
+      "tacto_asta": "gate",
+      "cingulo_tronco": "switches on the brake",
+      "tronco_asta": "descending brake"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "three entrance doors",
+      "lineas": [
+        "**By tissue damage.** Heat, strong pressure or the substances released by injured tissue activate the free endings: this is inflammatory pain, the one that warns of an injury.[^4][^7] This is the case we are going to follow: the handle of the frying pan.",
+        "**From the nerve itself.** A damaged nerve fires on its own and sends exaggerated signals without any new wound: this is neuropathic pain.[^2][^7]",
+        "**With no signal from the periphery.** Phantom limb pain is pain without nociceptors; it can arise in the stump, in hyperactive spinal neurons, in the thalamus or in the cortex.[^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "piel",
+          "texto": "it burns!"
+        }
+      ],
+      "pie": "Everything starts with a damage signal. Today: a handle above 45 degrees."
+    },
+    {
+      "id": "nociceptor",
+      "titulo": "Nociceptor",
+      "rol": "the free ending",
+      "lineas": [
+        "Pain and temperature are picked up by free nerve endings, with no organ of their own: there are some in the skin, the cornea, the joints and the viscera.[^4]",
+        "They are also a chemical sense: damaged tissue releases substances that open channels in the ending. The capsaicin of chilli uses the same channel as heat; that is why it burns, and why, once saturated, it works as a topical analgesic.[^4]",
+        "The skin starts to hurt at around 45 degrees, just where tissue proteins start to break down: pain warns at the threshold of damage.[^1]",
+        "Two fibres carry the signal. The **Aδ** fibres, thin but myelinated (5–40 m/s), give the first pain, sharp and well localised. The **C** fibres, unmyelinated (0.5–2 m/s), give the second pain, dull and diffuse. A single prick produces two pains.[^1]",
+        "The wound releases prostaglandins, histamine, substance P and CGRP, which excite and sensitise the ending: its threshold drops and everything hurts more (hyperalgesia). Aspirin helps because it blocks the making of prostaglandins.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "piel",
+          "texto": "Aδ: now! · C: in a moment"
+        }
+      ],
+      "fuera": "The full list of mediators of the “inflammatory soup” and the specific channels of each fibre; to follow the tour it is enough to know that they lower the threshold of the same ending.[^1]",
+      "pie": "A new structure: the detector, with two speeds."
+    },
+    {
+      "id": "via_asta",
+      "titulo": "From the finger to the spinal cord",
+      "rol": "the signal comes in",
+      "lineas": [
+        {
+          "texto": "The Aδ and C fibres enter through the posterior root of the [[nervio_espinal|spinal nerve]], with their cell body in the root [[ganglio|ganglion]], and synapse in laminae I and II of the posterior horn.[^1][^2]",
+          "sinapsis": {
+            "de": [
+              "piel"
+            ],
+            "a": [
+              "asta"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        },
+        {
+          "texto": "They release glutamate, and the C fibres also substance P and CGRP, which excite the neurons of the horn and prolong their response.[^1]",
+          "sinapsis": {
+            "de": [
+              "piel"
+            ],
+            "a": [
+              "asta"
+            ],
+            "verbo": "excita",
+            "etiqueta": "substance P · excites and prolongs"
+          }
+        },
+        "Each root collects a strip of skin, the [[dermatoma|dermatome]]: that is why a doctor can tell at which level of the cord a signal came in from where it hurts.[^6]"
+      ],
+      "pie": "Nociceptor → posterior horn: the first synapse of pain."
+    },
+    {
+      "id": "asta",
+      "titulo": "Posterior horn",
+      "rol": "the gate",
+      "estado": [
+        {
+          "id": "d1",
+          "texto": "It receives the discharge of the Aδ and C fibres: glutamate and substance P.[^1]"
+        },
+        {
+          "id": "d2",
+          "texto": "Its projection neurons fire towards the thalamus and the brainstem: the message goes up. Lamina I sends mostly pain-specific neurons; lamina II, wide-range neurons that also hear touch and warmth.[^2][^1]"
+        },
+        {
+          "id": "d3",
+          "texto": "Its interneurons trigger the withdrawal: the hand pulls away before the message reaches the cortex.[^9]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "asta",
+          "texto": "here it is decided how much gets through"
+        }
+      ],
+      "pie": "First on its own: the base with what reached it. Everything that comes later will change how much it lets through."
+    },
+    {
+      "id": "via_retirada",
+      "titulo": "The withdrawal",
+      "rol": "the shortest path",
+      "lineas": [
+        {
+          "texto": "The pain fibres excite interneurons that excite the [[motoneurona|motor neurons]] of the arm flexors and, at the same time, others that brake those of the extensors: the arm draws in.[^9]",
+          "sinapsis": {
+            "de": [
+              "asta"
+            ],
+            "a": [
+              "musculo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "interneuron → motor neuron · excites"
+          }
+        },
+        "Another branch crosses the midline and excites the extensors of the other side so that you do not lose your balance: the crossed extension.[^9]",
+        "All of it happens inside the [[medula_espinal|spinal cord]], without waiting for the brain. It is a [[reflejo|reflex]]: that is why the hand pulls away before it hurts.[^9][^5]"
+      ],
+      "llano": "Pain and withdrawal leave from the same first synapse, but the withdrawal has the shortest path: two or three links and it is already at the muscle.",
+      "fuera": "The stretch reflex and the adjustment of posture, which take part in holding the arm while it draws in; here we follow only the withdrawal.[^9]",
+      "pie": "Posterior horn → motor neuron → muscle: the first moment of the scene."
+    },
+    {
+      "id": "via_sube",
+      "titulo": "Upwards: it crosses and climbs",
+      "rol": "two pathways, a new one and an old one",
+      "lineas": [
+        {
+          "texto": "The axons of the projection neurons cross to the other side through the anterior white commissure, at the same level where the signal came in, and climb through the anterolateral quadrant: this is the spinothalamic tract.[^2][^5]",
+          "sinapsis": {
+            "de": [
+              "asta"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "spinothalamic · excites"
+          }
+        },
+        {
+          "texto": "The **new pathway**, from lamina I, goes straight to the lateral thalamus (ventral posterolateral nucleus). The **old pathway**, from the deeper laminae, gives off branches to the [[formacion_reticular|reticular formation]] and to the periaqueductal grey of the [[mesencefalo|midbrain]], and ends in the intralaminar nuclei of the thalamus; some of its fibres do not cross.[^2]",
+          "sinapsis": {
+            "de": [
+              "asta"
+            ],
+            "a": [
+              "tronco"
+            ],
+            "verbo": "excita",
+            "etiqueta": "branches to the brainstem · excites"
+          }
+        },
+        "That is why a hemisection of the cord removes pain and temperature on the **opposite** side and fine touch on the **same** side: touch climbs without crossing and only crosses in the medulla.[^6][^3]"
+      ],
+      "llano": "The right finger hurts in the left hemisphere: the signal crossed as soon as it entered the spinal cord, not in the brain.",
+      "fuera": "The trigeminal pathway, which carries pain from the face to the same thalamus through its own brainstem nucleus; and the oldest multisynaptic pathway (archispinothalamic), which the source describes separately and which feeds visceral and emotional reactions.[^5][^2]",
+      "pie": "Posterior horn → thalamus and brainstem: the message climbs by two paths."
+    },
+    {
+      "id": "talamo",
+      "titulo": "Thalamus",
+      "rol": "two relays",
+      "lineas": [
+        "Compulsory relay: almost all sensory information passes through it before the cortex.[^5]",
+        "The **ventral posterolateral nucleus** receives the new pathway, ordered by body parts, and sends it to the somatosensory cortex: from here will come the “where” and the “how much”.[^2][^3]",
+        "The **intralaminar nuclei** receive the old pathway, with no fine map, and project widely, also to the cingulate and the insula: from here will come the diffuse alarm, the unpleasantness.[^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "talamo",
+          "texto": "distributes it: where / how much it bothers"
+        }
+      ],
+      "pie": "The thalamus does not decide: it distributes, and this time it splits in two."
+    },
+    {
+      "id": "via_corteza",
+      "titulo": "From the thalamus to the cortex",
+      "rol": "two destinations",
+      "lineas": [
+        {
+          "texto": "From the ventral posterolateral nucleus to the postcentral gyrus, the [[corteza_somatosensitiva_primaria|primary somatosensory cortex]] (S1).[^2][^5]",
+          "sinapsis": {
+            "de": [
+              "talamo"
+            ],
+            "a": [
+              "s1"
+            ],
+            "verbo": "excita",
+            "etiqueta": "VPL → S1 · excites"
+          }
+        },
+        {
+          "texto": "From the intralaminar nuclei to the anterior cingulate and the insula, as well as to a second somatosensory area.[^2]",
+          "sinapsis": {
+            "de": [
+              "talamo"
+            ],
+            "a": [
+              "cingulo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "intralaminar → cingulate, insula · excites"
+          }
+        }
+      ],
+      "fuera": "The sources do not name the [[neurotransmisor|neurotransmitter]] of these connections; the drawing marks them only as excitatory.[^2]",
+      "pie": "One signal, two cortices: the one that measures and the one that suffers."
+    },
+    {
+      "id": "s1",
+      "titulo": "Somatosensory cortex",
+      "rol": "where and how much",
+      "lineas": [
+        "In the postcentral gyrus of the [[lobulo_parietal|parietal lobe]] the body is drawn as a [[homunculo|homunculus]]: the fingers take up a lot of space, which is why you know exactly which fingertip got burnt.[^5]",
+        "It gives the sensory-discriminative part of pain: where, how much and of what kind.[^2][^1]",
+        "Awareness of pain begins here: it is where the stimulus is processed and perceived.[^5]"
+      ],
+      "letreros": [
+        {
+          "pieza": "s1",
+          "texto": "right index finger, the tip"
+        }
+      ],
+      "pie": "A new structure: the map."
+    },
+    {
+      "id": "cingulo",
+      "titulo": "Anterior cingulate and insula",
+      "rol": "the unpleasantness",
+      "lineas": [
+        "Pain is at once a sensation and an emotion: “an unpleasant experience with physical and psychological components”.[^7][^1]",
+        "The two can be separated. With hypnotic suggestion that changes how much a hot stimulus *bothers* without changing how much it *hurts*, the activity of the anterior cingulate changes and that of S1 does not.[^16]",
+        "The [[insula]] receives from the intralaminar nuclei and takes part in nociception and in the body's response to pain.[^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "cingulo",
+          "texto": "unbearable!"
+        }
+      ],
+      "llano": "S1 says “the tip of the index finger, a lot”; the cingulate says “this is horrible”. They are two pieces, and that is why they can be changed separately.",
+      "fuera": "The [[amigdala|amygdala]] and the [[hipotalamo|hypothalamus]] also receive from the old pathway and produce the fear of pain and the autonomic response (pulse, sweating, goosebumps); they take part, but they belong to the tour on fear.[^2]",
+      "pie": "Third moment of the scene: where, and how unbearable."
+    },
+    {
+      "id": "tacto",
+      "titulo": "Rubbing: the touch fibre",
+      "rol": "the gate from below",
+      "lineas": [
+        "Rubbing the finger activates thick touch fibres (Aβ), which enter through the same root and climb through the posterior column; but first they give off branches in the posterior horn.[^3][^10]",
+        "Melzack and Wall (1965) proposed that there is a **gate** in the posterior horn: the thick fibres close it and the thin ones open it. The activity of the thick fibres brakes the transmission of pain through interneurons.[^10]",
+        "The same model already foresaw that the brain can close the gate from above. That is the next stop.[^10]"
+      ],
+      "efecto": [
+        {
+          "id": "d2",
+          "texto": "It fires less: the touch fibres switch on interneurons that brake the projection neuron. Same burn, less message.[^10]"
+        }
+      ],
+      "llano": "Exciting a brake brakes: touch does not remove the burn; it turns down the volume of the neuron that transmits it.",
+      "fuera": "The exact interneuron circuit that the 1965 theory proposed has kept being revised; this tour keeps what still stands and can be checked: in the spinal cord, touch brakes pain.[^10]",
+      "pie": "First change in the base: the gate closes from the skin.",
+      "mecanismo": {
+        "ancho": 520,
+        "alto": 190,
+        "nodos": [
+          {
+            "id": "ab",
+            "nombre": "Aβ fibre",
+            "sub": "touch: rubbing",
+            "x": 70,
+            "y": 40,
+            "color": "turquesa"
+          },
+          {
+            "id": "c",
+            "nombre": "C fibre",
+            "sub": "pain",
+            "x": 70,
+            "y": 130,
+            "color": "gris"
+          },
+          {
+            "id": "in",
+            "nombre": "Interneuron",
+            "sub": "the brake",
+            "letrero": "switches on",
+            "x": 260,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "pr",
+            "nombre": "Projection",
+            "sub": "climbs to the thalamus",
+            "letrero": "fires less",
+            "x": 440,
+            "y": 85,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "ab",
+            "a": "in",
+            "verbo": "excita",
+            "etiqueta": "excites"
+          },
+          {
+            "de": "c",
+            "a": "pr",
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites",
+            "silenciosa": true
+          },
+          {
+            "de": "in",
+            "a": "pr",
+            "verbo": "inhibe",
+            "etiqueta": "brakes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "via_freno",
+      "titulo": "The brake from above",
+      "rol": "from the cortex to the brainstem, and from the brainstem to the cord",
+      "lineas": [
+        {
+          "texto": "The cortex (cingulate, [[corteza_prefrontal|prefrontal]]), the amygdala and the hypothalamus project to the **[[sustancia_gris_periacueductal|periaqueductal grey]]** of the [[mesencefalo|midbrain]].[^12]",
+          "sinapsis": {
+            "de": [
+              "cingulo"
+            ],
+            "a": [
+              "tronco"
+            ],
+            "verbo": "excita",
+            "etiqueta": "switches on the brake"
+          }
+        },
+        {
+          "texto": "The periaqueductal grey acts through the **rostral ventromedial medulla**, in the [[bulbo_raquideo|medulla]], whose neurons go down the dorsolateral funiculus to the posterior horn and brake the transmission of pain there.[^12]",
+          "sinapsis": {
+            "de": [
+              "tronco"
+            ],
+            "a": [
+              "asta"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "medulla → horn · brakes"
+          }
+        },
+        "The circuit uses the brain's own opioids on its three floors, midbrain, medulla and spinal cord, and it is where morphine acts.[^12][^13]"
+      ],
+      "llano": "The brain can turn down the volume of the spinal cord from above: it does not erase the burn, it decides how much of it gets through.",
+      "fuera": "The neurotransmitters of the descent ([[serotonina|serotonin]] and [[noradrenalina|noradrenaline]]) and the exact identity of the medullary neurons; the open sources of this tour do not detail them and the drawing marks the pathway only as a brake.[^12]",
+      "pie": "Cingulate → periaqueductal grey → medulla → posterior horn."
+    },
+    {
+      "id": "tronco",
+      "titulo": "Brainstem",
+      "rol": "the brake from above",
+      "lineas": [
+        "Stimulating the periaqueductal grey with electrodes in people with chronic pain relieves the pain, and naloxone, which blocks opioid receptors, reverses it: the brake runs on the body's own opioids.[^11]",
+        "Those own opioids are the enkephalins and their relatives: brain peptides with opiate action, identified in 1975.[^13]",
+        "**When it switches on.** With fear and stress: Beecher described seriously wounded soldiers in the Second World War who did not ask for painkillers, when civilians with similar wounds did.[^15] With the expectation of relief: the analgesia of a placebo disappears if naloxone is given, so it uses this same brake.[^14]",
+        "That is why pain depends on the state: the same burn hurts differently according to what the brain expects and fears.[^12]"
+      ],
+      "efecto": [
+        {
+          "id": "d2",
+          "texto": "Braked from above: with the periaqueductal grey active, the same input produces much less output. With the fire alarm, the finger stops hurting for a while.[^11][^12]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "tronco",
+          "texto": "not now: there's a fire"
+        }
+      ],
+      "llano": "A placebo does not fool the finger: it switches on a real brake, with real opioids, that turns down the volume in the spinal cord.",
+      "fuera": "The rostral ventromedial medulla can also *turn up* the volume of pain (its “on” cells); the same centre brakes or facilitates according to the state. Here we follow only the brake.[^12]",
+      "pie": "Second change in the base: the gate closes from above."
+    },
+    {
+      "id": "asta_otra_vez",
+      "titulo": "Posterior horn, again",
+      "rol": "learns to hurt",
+      "lineas": [
+        "If the C fibres keep discharging, glutamate acts on NMDA receptors of the horn neuron and makes it hyperexcitable: this is **central sensitisation**, also called “wind-up”.[^2]",
+        "Woolf (1983) showed that part of the hypersensitivity that follows an injury arises in the spinal cord, not in the skin: the projection neuron responds more to the same input.[^17]",
+        "Result: stimuli that did not hurt before now hurt (allodynia); the brush of the sleeve passes through a gate that was left too far open.[^1][^2]",
+        "Added to this is the peripheral sensitisation of the second stop: the red, hot skin around the burn has a low threshold.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "d2",
+          "texto": "It fires more with the same input: even the brush of the sleeve hurts (allodynia).[^2][^17]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "d4",
+          "texto": "And it receives more from the skin: the red area around has a low threshold (hyperalgesia).[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "asta",
+          "texto": "volume high for hours"
+        }
+      ],
+      "llano": "The spinal cord is not a cable: it turns its own volume up or down. After a burn it stays high for a while, and that is why things hurt that should not.",
+      "fuera": "The long-term changes of chronic pain (fibromyalgia, established neuropathic pain), which the source describes separately; this tour stays within the hours that follow the burn.[^2]",
+      "pie": "Last stop: the complete state of the posterior horn, with its two brakes and its volume high."
+    }
+  ],
+  "caso": {
+    "titulo": "Families who feel no pain",
+    "subtitulo": "northern Pakistan, 2006",
+    "parrafos": [
+      "Three related families from northern Pakistan had members who had never felt pain and who were otherwise healthy.[^18]",
+      "The trait was inherited recessively and was mapped to the gene *SCN9A*, which encodes the sodium channel Nav1.7, very abundant in nociceptive neurons. Each affected person had a mutation that truncates the channel; in the laboratory, the mutated channels conducted no current.[^18]",
+      "People with congenital insensitivity to pain distinguish temperature and pressure, but do not experience pain; they suffer serious injuries from childhood, such as repeatedly biting themselves, and have shorter lives.[^7]"
+    ],
+    "pregunta": "Which piece of the train is missing in these families? Why do they feel touch and temperature, and what does that say about where the fault lies?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "The fault is in the first piece. Without Nav1.7, the free ending cannot fire; all the rest of the train, horn, thalamus, cortices and brakes, is intact but never receives the signal. Touch travels through other fibres with other channels, and that is why it is preserved.[^18][^7]",
+        "The authors concluded that *SCN9A* is essential and irreplaceable for feeling pain in humans, and proposed it as a target for new analgesics: blocking a single channel in the periphery, without touching the brain.[^18]",
+        "And the case shows what pain is for: those who do not feel it do not protect themselves. Pain is an alarm system, not a defect.[^7]"
+      ]
+    },
+    "apagar": [
+      "piel"
+    ]
+  },
+  "si_falla": {
+    "titulo": "When the system does not settle back",
+    "subtitulo": "neuropathic, referred and phantom pain",
+    "parrafos": [
+      "**Neuropathic pain.** A damaged nerve fires on its own and keeps the fibres and the horn neurons active; the signals that reach the brain are exaggerated.[^2][^7]",
+      "**Referred pain.** The fibres from the viscera and those from the skin converge on the same neurons of the posterior horn, and the brain attributes the signal to the skin: that is why a heart attack is felt in the left chest, shoulder and arm.[^2]",
+      "**Phantom pain.** Pain with no signal from nociceptors: it can arise in the stump (neuromas), in hyperactive spinal neurons, in thalamic neurons that fire in bursts or in the somatosensory cortex.[^2]",
+      "**What does help** is understood with the same train: aspirin acts at the first stop, morphine on the three floors of the brake from above, rubbing or electrical stimulation at the gate from below.[^1][^12][^10]"
+    ],
+    "sintomas": [
+      {
+        "texto": "The brush of clothing hurts",
+        "pieza": "asta",
+        "etiqueta": "central sensitisation"
+      },
+      {
+        "texto": "The skin around the wound is red and hurts more",
+        "pieza": "piel",
+        "etiqueta": "peripheral sensitisation"
+      },
+      {
+        "texto": "A foot that is no longer there hurts",
+        "pieza": "talamo",
+        "etiqueta": "phantom: thalamus in bursts"
+      },
+      {
+        "texto": "A heart attack is felt in the left arm",
+        "pieza": "asta",
+        "etiqueta": "viscera–skin convergence"
+      },
+      {
+        "texto": "After a spinal hemisection, pain is lost on the opposite side",
+        "pieza": "asta",
+        "etiqueta": "crossing on entry"
+      },
+      {
+        "texto": "Morphine relieves, and naloxone undoes it",
+        "pieza": "tronco",
+        "etiqueta": "opioids in the brake from above"
+      },
+      {
+        "texto": "A placebo really relieves",
+        "pieza": "tronco",
+        "etiqueta": "expectation → descending brake"
+      }
+    ],
+    "nota": "Symptoms taken from Neuroscience Online (chapters 6 and 7 of section 2), OpenStax §16.4 and the articles cited; their assignment to pieces is this tour's teaching reading.[^1][^2][^6][^11][^14]",
+    "fuera": "The treatments (anti-inflammatories, opioids, anticonvulsants, stimulation) beyond what the circuit illustrates, and long-standing chronic pain, which needs its own tour.[^2][^7]"
+  },
+  "vuelta": {
+    "titulo": "The same six moments, now with names",
+    "texto": "Pain is not a cable from the finger to the brain. It is a gate in the spinal cord with two brakes, one from the skin and one from above, and a volume that goes up and down. Understanding pain is knowing whose hand is on that volume at each moment.",
+    "pregunta": "A person with chronic pain says it hurts less when they are with friends and more when they are alone and frightened. Which pieces of the train explain the difference, with nothing changing in the wound?",
+    "momentos": [
+      {
+        "texto": "The hand pulls back before it hurts.",
+        "pieza": "asta",
+        "etiqueta": "posterior horn → interneurons → motor neuron (reflex)"
+      },
+      {
+        "texto": "A sharp stab and then a dull burning.",
+        "pieza": "piel",
+        "etiqueta": "Aδ (fast) and C (slow) fibres"
+      },
+      {
+        "texto": "You know exactly where, and it is unbearable.",
+        "pieza": "s1",
+        "etiqueta": "VPL → S1 (where) · intralaminar → cingulate (how horrible)"
+      },
+      {
+        "texto": "Rubbing helps.",
+        "pieza": "tacto",
+        "etiqueta": "Aβ → interneuron → brakes the projection (gate)"
+      },
+      {
+        "texto": "Even the brush of the sleeve hurts.",
+        "pieza": "asta",
+        "etiqueta": "central (NMDA) and peripheral sensitisation"
+      },
+      {
+        "texto": "With the fire alarm, the pain disappears for a while.",
+        "pieza": "tronco",
+        "etiqueta": "cingulate → periaqueductal grey → medulla → horn (opioids)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "Why does the hand pull away from the pan before you feel pain?",
+      "pieza": "asta",
+      "opciones": [
+        {
+          "texto": "Because the withdrawal closes in the spinal cord, with two or three links, while the pain message is still climbing to the thalamus and the cortex.",
+          "correcta": true,
+          "porque": "It is the flexor reflex: pain fibres → interneurons → motor neurons, without passing through the brain.[^9]"
+        },
+        {
+          "texto": "Because the motor cortex receives the signal before the somatosensory cortex.",
+          "correcta": false,
+          "porque": "The cortex plays no part in the withdrawal; by the time it finds out, the hand has already moved.[^9]"
+        },
+        {
+          "texto": "Because C fibres are the fastest in the body.",
+          "correcta": false,
+          "porque": "C fibres are the slowest (0.5–2 m/s); they give the second pain, the dull burning.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "A sharp stab and, half a second later, a dull burning. Why two pains?",
+      "pieza": "piel",
+      "opciones": [
+        {
+          "texto": "Because two fibres carry the signal at different speeds: the Aδ, myelinated, arrive first; the C, unmyelinated, later.",
+          "correcta": true,
+          "porque": "Aδ: 5–40 m/s, sharp, localised pain. C: 0.5–2 m/s, dull, diffuse pain.[^1]"
+        },
+        {
+          "texto": "Because the thalamus holds the signal for half a second before passing it to the cortex.",
+          "correcta": false,
+          "porque": "The thalamus distributes the signal, it does not hold it; the lag already comes from the periphery.[^1][^2]"
+        },
+        {
+          "texto": "Because the second pain is the withdrawal reflex reaching awareness.",
+          "correcta": false,
+          "porque": "The reflex is motor and is not felt; the dull burning is the arrival of the C fibres.[^9][^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "An injury cuts the right half of the spinal cord at the level of the navel. In the left leg, what is lost?",
+      "pieza": "asta",
+      "opciones": [
+        {
+          "texto": "Pain and temperature, because those fibres crossed to the right side as soon as they entered; fine touch is preserved because it climbs without crossing.",
+          "correcta": true,
+          "porque": "The spinothalamic tract crosses at the level of entry; the posterior column crosses in the medulla.[^6][^5]"
+        },
+        {
+          "texto": "Fine touch and proprioception, because they cross on entry.",
+          "correcta": false,
+          "porque": "The other way round: fine touch climbs on the same side and is lost in the right leg.[^6]"
+        },
+        {
+          "texto": "Nothing: a hemisection only affects the injured side.",
+          "correcta": false,
+          "porque": "The hemisection separates the two systems: pain on the opposite side, fine touch on the same side.[^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Rubbing the finger helps. What is the explanation the train uses?",
+      "pieza": "tacto",
+      "opciones": [
+        {
+          "texto": "The thick touch fibres excite interneurons of the posterior horn that brake the neuron that transmits the pain.",
+          "correcta": true,
+          "porque": "It is Melzack and Wall's gate: exciting a brake brakes.[^10]"
+        },
+        {
+          "texto": "Touch distracts the cortex, which stops paying attention to the pain.",
+          "correcta": false,
+          "porque": "Attention can act through the descending brake, but the gate of rubbing is in the spinal cord, not in the cortex.[^10][^12]"
+        },
+        {
+          "texto": "Rubbing cools the skin and the nociceptors stop firing.",
+          "correcta": false,
+          "porque": "Cold can help on its own, but rubbing without cooling also helps: the mechanism is spinal.[^10]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "The analgesia of a placebo disappears if naloxone is injected. What does that tell us?",
+      "pieza": "tronco",
+      "opciones": [
+        {
+          "texto": "That the relief from the placebo is real and uses the descending brake with the body's own opioids, the same one naloxone blocks.",
+          "correcta": true,
+          "porque": "Levine, Gordon and Fields (1978) showed it in dental pain; stimulation of the periaqueductal grey is also reversed by naloxone.[^14][^11]"
+        },
+        {
+          "texto": "That the placebo never relieved anything and the patients were lying.",
+          "correcta": false,
+          "porque": "If it were made up, naloxone would change nothing; that it cancels it proves a chemical mechanism.[^14]"
+        },
+        {
+          "texto": "That naloxone is a more powerful analgesic than the placebo.",
+          "correcta": false,
+          "porque": "Naloxone blocks opioids; it takes analgesia away, it does not give it.[^14]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "With hypnosis a hot stimulus can be made to bother less without hurting less, or the other way round. What does that say about S1 and the anterior cingulate, and which piece of the thalamus feeds each one?",
+      "respuesta": "That intensity and unpleasantness are two components with different pieces: changing the unpleasantness changed the activity of the anterior cingulate and not that of S1.[^16] S1 receives the new pathway through the ventral posterolateral nucleus, with a map of the body; the cingulate and the insula receive the old pathway through the intralaminar nuclei, with no fine map.[^2] That is why one can suffer less without feeling less, and it is what many therapies for chronic pain aim for.[^7]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "The families without Nav1.7 feel no pain but do feel touch and temperature. Why might an analgesic that blocks that channel be better than morphine, and what could it not do?",
+      "respuesta": "Nav1.7 is essential for the nociceptive ending to fire, and it is abundant in those neurons and not in those of touch; blocking it would switch off the first stop without touching the brain, and therefore without the sedation or the dependence of opioids, which act on the brake from above.[^18][^12] But it would not work for pain that arises higher up: central neuropathic pain, the phantom pain of the thalamus or already established central sensitisation, because there the signal does not come from the ending.[^2]"
+    }
   ]
 }
