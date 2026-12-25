@@ -1,0 +1,1458 @@
+{
+  "id": "miedo",
+  "tipo": "recorrido",
+  "nombre": "Cómo funciona el miedo",
+  "termino_latin": "",
+  "sinonimos": [
+    "Circuito del miedo",
+    "Respuesta de miedo"
+  ],
+  "nivel_detalle": "N3",
+  "resumen": [
+    "Un recorrido por el circuito del miedo en el orden en que el cuerpo lo vive: primero el susto, después la explicación, luego el aprendizaje y por último el freno; y qué pasa cuando el freno falla.[^1][^2] La [[amigdala|amígdala]] está en medio de todo: recibe de los sentidos y manda sobre el cuerpo.[^1]",
+    "Está pensado para quien no tiene formación previa en neurociencia. Cada parada enlaza a la ficha de su estructura, y cada afirmación lleva su fuente, abierta y verificable, en la lista final.[^1][^2]"
+  ],
+  "escena": {
+    "titulo": "Once de la noche, una calle vacía",
+    "texto": "Vas caminando a casa. No hay nadie. De pronto, detrás de ti, algo se mueve entre las bolsas de basura.",
+    "pregunta": "Antes de leer la lista, reconstruye lo que te pasó, en orden. ¿Qué ocurrió primero: el sobresalto, o saber qué era lo que se movió?",
+    "momentos": [
+      {
+        "texto": "Te sobresaltas y te quedas quieto un instante.",
+        "pista": "antes de saber qué fue"
+      },
+      {
+        "texto": "Giras la cabeza. Era un gato.",
+        "pista": "ahora sí sabes qué fue"
+      },
+      {
+        "texto": "El corazón sigue acelerado un minuto después, aunque ya pasó el peligro.",
+        "pista": "el cuerpo va por su cuenta"
+      },
+      {
+        "texto": "Al día siguiente, sin pensarlo, tomas otra calle.",
+        "pista": "algo quedó aprendido"
+      },
+      {
+        "texto": "Con el tiempo vuelves a pasar por ahí y no sientes nada.",
+        "pista": "el miedo se apagó"
+      }
+    ],
+    "nota": "Cinco momentos. Vamos a recorrer el circuito como un tren, parada por parada, en este orden."
+  },
+  "fundamentos": {
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Las piezas del diagrama se hablan con sustancias químicas liberadas en la [[sinapsis]], los [[neurotransmisor|neurotransmisores]].[^10] Para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo en las paradas que siguen.",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Empuja a la neurona a disparar",
+        "etiqueta": "glutamato",
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^10]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "La aleja de disparar",
+        "etiqueta": "GABA",
+        "texto": "El [[gaba|GABA]] la aleja del umbral (potencial postsináptico inhibitorio). Si varias señales llegan a la vez, se suman.[^10]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Cambia cuánto responde",
+        "etiqueta": "noradrenalina",
+        "texto": "No decide por sí sola si B dispara: sube o baja la ganancia con la que B responde a lo demás. La [[noradrenalina]] hará eso en el recorrido. Es la definición de trabajo de este recorrido, no un término de las fuentes."
+      }
+    ],
+    "regla": {
+      "titulo": "La regla que evita confusiones",
+      "texto": "Excitar e inhibir dicen qué le pasa a la *neurona siguiente*, no al miedo. Para saber qué le pasa al miedo hay que leer la cadena hasta el final. Pisar el pedal del freno es una acción, igual que pisar el acelerador; lo que cambia es a qué está conectado el pedal. **Excitar a un freno, frena. Inhibir a un freno, acelera.**",
+      "mecanismo": {
+        "ancho": 360,
+        "alto": 120,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "x": 30,
+            "y": 40
+          },
+          {
+            "id": "f",
+            "nombre": "Freno",
+            "sub": "neurona GABA",
+            "letrero": "se enciende el freno",
+            "x": 170,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Salida",
+            "sub": "menos miedo",
+            "letrero": "la salida se apaga",
+            "x": 305,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "excita",
+            "etiqueta": "enciende"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "frena"
+          }
+        ]
+      }
+    },
+    "nota": "Una sustancia no es «buena» ni «mala»: el GABA que frena a la amígdala y el glutamato que la enciende son los mismos de todo el cerebro. Lo que importa es quién habla con quién.[^11]",
+    "fuera": "[[dopamina|Dopamina]], serotonina y acetilcolina también actúan sobre las piezas de este circuito, pero no hacen falta para seguir el mecanismo del recorrido. La acetilcolina volverá a aparecer en el camino hacia el cuerpo."
+  },
+  "diagrama": {
+    "ancho": 520,
+    "alto": 400,
+    "piezas": [
+      {
+        "id": "estimulo",
+        "nombre": "Estímulo",
+        "rol": "ruido, sombra",
+        "color": "gris",
+        "x": 52,
+        "y": 200,
+        "ancho": 84
+      },
+      {
+        "id": "talamo",
+        "nombre": "Tálamo",
+        "rol": "centralita",
+        "ficha": "talamo",
+        "color": "ocre",
+        "x": 190,
+        "y": 200,
+        "ancho": 112
+      },
+      {
+        "id": "corteza",
+        "nombre": "Corteza sensorial",
+        "rol": "«es un gato»",
+        "ficha": "corteza_cerebral",
+        "color": "azul",
+        "x": 190,
+        "y": 92,
+        "ancho": 118
+      },
+      {
+        "id": "amigdala",
+        "nombre": "Amígdala",
+        "rol": "la alarma",
+        "ficha": "amigdala",
+        "color": "carmin",
+        "x": 355,
+        "y": 200,
+        "ancho": 102,
+        "principal": true
+      },
+      {
+        "id": "hipocampo",
+        "nombre": "Hipocampo",
+        "rol": "dónde, cuándo",
+        "ficha": "hipocampo",
+        "color": "verde",
+        "x": 471,
+        "y": 200,
+        "ancho": 88
+      },
+      {
+        "id": "prefrontal",
+        "nombre": "C. prefrontal",
+        "rol": "el freno",
+        "ficha": "corteza_prefrontal",
+        "color": "violeta",
+        "x": 451,
+        "y": 38,
+        "ancho": 110
+      },
+      {
+        "id": "hipotalamo",
+        "nombre": "Hipotálamo",
+        "rol": "simpático",
+        "ficha": "hipotalamo",
+        "color": "turquesa",
+        "x": 372,
+        "y": 300,
+        "ancho": 92
+      },
+      {
+        "id": "tronco",
+        "nombre": "Tronco",
+        "rol": "pulso, quietud",
+        "ficha": "tronco_encefalico",
+        "color": "pizarra",
+        "x": 469,
+        "y": 300,
+        "ancho": 90
+      },
+      {
+        "id": "cuerpo",
+        "nombre": "Cuerpo",
+        "rol": "corazón, pulmones, músculos",
+        "color": "teja",
+        "x": 185,
+        "y": 338,
+        "ancho": 150
+      }
+    ],
+    "vias": [
+      {
+        "id": "est_tal",
+        "de": "estimulo",
+        "a": "talamo",
+        "verbo": "excita"
+      },
+      {
+        "id": "tal_ami",
+        "de": "talamo",
+        "a": "amigdala",
+        "verbo": "excita",
+        "etiqueta": "rápida"
+      },
+      {
+        "id": "tal_cor",
+        "de": "talamo",
+        "a": "corteza",
+        "verbo": "excita"
+      },
+      {
+        "id": "cor_ami",
+        "de": "corteza",
+        "a": "amigdala",
+        "verbo": "excita",
+        "etiqueta": "lenta",
+        "desvio": [
+          34,
+          -34
+        ]
+      },
+      {
+        "id": "ami_hip",
+        "de": "amigdala",
+        "a": "hipotalamo",
+        "verbo": "inhibe"
+      },
+      {
+        "id": "ami_tro",
+        "de": "amigdala",
+        "a": "tronco",
+        "verbo": "inhibe"
+      },
+      {
+        "id": "hip_cue",
+        "de": "hipotalamo",
+        "a": "cuerpo",
+        "verbo": "excita"
+      },
+      {
+        "id": "tro_cue",
+        "de": "tronco",
+        "a": "cuerpo",
+        "verbo": "excita",
+        "desvio": [
+          0,
+          62
+        ]
+      },
+      {
+        "id": "hic_ami",
+        "de": "hipocampo",
+        "a": "amigdala",
+        "etiqueta": "contexto",
+        "desvio": [
+          0,
+          -36
+        ]
+      },
+      {
+        "id": "pre_ami",
+        "de": "prefrontal",
+        "a": "amigdala",
+        "verbo": "inhibe",
+        "etiqueta": "freno"
+      }
+    ]
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "tres puertas de entrada",
+      "pieza": "estimulo",
+      "lineas": [
+        "**Por los sentidos.** Un ruido, una sombra, una cara. La [[amigdala|amígdala]] recibe de todos los sentidos.[^1] Es el caso que vamos a seguir: la calle de noche.",
+        "**Desde dentro del cuerpo.** La sensación de asfixia (CO₂) entra por otra puerta, sin pasar por la amígdala. Lo veremos con la paciente S.M.[^6]",
+        "**Por una señal aprendida.** La calle de anoche, que ya no es neutra. Al final del recorrido sabremos cómo se aprendió.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "estimulo",
+          "texto": "¡algo se movió!"
+        }
+      ],
+      "pie": "Todo empieza en un estímulo. Hoy: algo se movió detrás de ti."
+    },
+    {
+      "id": "via_talamo",
+      "tipo": "via",
+      "titulo": "Del oído al tálamo",
+      "rol": "la señal entra",
+      "piezas": [
+        "estimulo"
+      ],
+      "vias": [
+        "est_tal"
+      ],
+      "lineas": [
+        {
+          "texto": "La señal del oído y de la vista llega primero al **[[talamo|tálamo]] sensorial**, antes que a ninguna otra pieza del circuito.[^1]",
+          "sinapsis": {
+            "de": [
+              "estimulo"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        },
+        {
+          "texto": "Viaja como **excitación**: cada enlace empuja al siguiente a disparar (glutamato).[^10]",
+          "sinapsis": {
+            "de": [
+              "estimulo"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        }
+      ],
+      "pie": "Estímulo → tálamo."
+    },
+    {
+      "id": "talamo",
+      "tipo": "estructura",
+      "titulo": "Tálamo",
+      "rol": "la centralita",
+      "pieza": "talamo",
+      "lineas": [
+        "Recibe la señal **cruda**, sin analizar: «algo se movió».[^1]",
+        "La **reparte a la vez** por dos caminos: uno directo a la amígdala y otro hacia la [[corteza_cerebral|corteza]] sensorial.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "talamo",
+          "texto": "la reparte por dos caminos"
+        }
+      ],
+      "pie": "El tálamo no decide: reparte."
+    },
+    {
+      "id": "via_dos",
+      "tipo": "via",
+      "titulo": "Dos vías a la amígdala",
+      "rol": "una rápida, una detallada",
+      "piezas": [
+        "talamo"
+      ],
+      "paso": [
+        "corteza"
+      ],
+      "vias": [
+        "tal_ami",
+        "tal_cor",
+        "cor_ami"
+      ],
+      "lineas": [
+        {
+          "texto": "**Vía rápida:** tálamo → amígdala. Un solo enlace, percepción tosca del mundo, llega primero.[^1][^3]",
+          "sinapsis": {
+            "de": [
+              "talamo"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        },
+        {
+          "texto": "**Vía lenta:** tálamo → corteza → amígdala. Varios enlaces, representación detallada y exacta, llega después.[^1]",
+          "sinapsis": {
+            "de": [
+              "talamo",
+              "corteza"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita · dos enlaces"
+          }
+        },
+        {
+          "texto": "Las dos entran por la **misma puerta**, el [[nucleo|núcleo]] lateral de la amígdala, y las dos **excitan** (glutamato).[^3][^12]",
+          "sinapsis": {
+            "de": [
+              "talamo",
+              "corteza"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        }
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 96,
+        "nodos": [
+          {
+            "id": "t",
+            "nombre": "Tálamo",
+            "sub": "auditivo",
+            "x": 80,
+            "y": 40,
+            "color": "ocre"
+          },
+          {
+            "id": "la",
+            "nombre": "Amígdala lateral",
+            "sub": "entrada",
+            "letrero": "entra la señal",
+            "x": 300,
+            "y": 40,
+            "color": "carmin"
+          },
+          {
+            "id": "ce",
+            "nombre": "Núcleo central",
+            "sub": "salida",
+            "letrero": "sale la orden",
+            "x": 520,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "t",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "glutamato"
+          },
+          {
+            "de": "la",
+            "a": "ce",
+            "verbo": "excita",
+            "etiqueta": "glutamato"
+          }
+        ]
+      },
+      "llano": "El diseño tiene lógica: confundir una rama con una serpiente cuesta poco; confundir una serpiente con una rama, muchísimo.[^3]",
+      "fuera": "La corteza prefrontal también proyecta a la amígdala desde el principio, y el hipocampo también. Llegan más adelante en el tren, cuando ya hay un miedo que grabar o frenar.[^1]",
+      "pie": "Mismo estímulo, dos caminos, dos velocidades."
+    },
+    {
+      "id": "amigdala",
+      "tipo": "estructura",
+      "titulo": "Amígdala",
+      "rol": "la alarma",
+      "pieza": "amigdala",
+      "base": "amigdala",
+      "estado": [
+        {
+          "id": "a1",
+          "texto": "Recibe «algo se movió» por la vía rápida, antes que nadie.[^1]"
+        },
+        {
+          "id": "a2",
+          "texto": "Decide con esa información mínima: posible amenaza.[^2]"
+        },
+        {
+          "id": "a3",
+          "texto": "Dispara la alarma: del [[nucleo_central_amigdala|núcleo central]] salen las órdenes hacia el cuerpo.[^1][^12]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "¡alarma! aún no sé qué fue"
+        }
+      ],
+      "pie": "Primero sola: la amígdala con lo que le llegó por la vía rápida."
+    },
+    {
+      "id": "corteza",
+      "tipo": "estructura",
+      "titulo": "Corteza sensorial",
+      "rol": "el análisis fino",
+      "pieza": "corteza",
+      "base": "amigdala",
+      "vias": [
+        "cor_ami"
+      ],
+      "lineas": [
+        "Analiza la señal **con detalle**: era un gato.[^1]",
+        "Distingue lo peligroso de lo inofensivo, cosa que la vía rápida no puede hacer.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "Corrige: era un gato, falsa alarma.[^1]"
+        },
+        {
+          "id": "a3",
+          "texto": "La alarma ya salió. Ahora toca apagarla.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "falsa alarma… pero ya disparé"
+        }
+      ],
+      "pie": "La corteza llega tarde, pero corrige a la amígdala."
+    },
+    {
+      "id": "via_salidas",
+      "tipo": "via",
+      "titulo": "Salidas de la amígdala",
+      "rol": "dos órdenes a la vez",
+      "piezas": [
+        "amigdala"
+      ],
+      "vias": [
+        "ami_hip",
+        "ami_tro"
+      ],
+      "lineas": [
+        {
+          "texto": "Del **[[nucleo_central_amigdala|núcleo central]]** salen dos órdenes al mismo tiempo: al [[hipotalamo|hipotálamo]] lateral y al [[tronco_encefalico|tronco encefálico]].[^1]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · frena a un freno"
+          }
+        },
+        {
+          "texto": "La orden al tronco es **inhibitoria**: frena a un freno de la [[sustancia_gris_periacueductal|sustancia gris periacueductal]], en el [[mesencefalo|mesencéfalo]], y así se suelta la inmovilidad. Inhibir a un freno, acelera.[^18]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · frena a un freno"
+          }
+        },
+        {
+          "texto": "Son las salidas que producen los **componentes corporales** de la emoción: pulso, presión, respiración.[^1]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · frena a un freno"
+          }
+        }
+      ],
+      "fuera": "El transmisor de la rama hacia el hipotálamo no aparece en las fuentes abiertas de este recorrido; el dibujo asume la misma salida inhibitoria del núcleo central que la fuente documenta para el tronco.[^18]",
+      "pie": "La alarma sale por dos puertas."
+    },
+    {
+      "id": "hipotalamo",
+      "tipo": "estructura",
+      "titulo": "Hipotálamo",
+      "rol": "enciende el cuerpo",
+      "pieza": "hipotalamo",
+      "mantener": [
+        "amigdala"
+      ],
+      "lineas": [
+        "Activa el **[[sistema_nervioso_autonomo|sistema nervioso simpático]]**.[^2]",
+        "Por una vía nerviosa ordena a la **médula suprarrenal** soltar adrenalina a la sangre.[^13]",
+        "Si el estrés dura, pone en marcha el eje lento del **cortisol** por la [[hipofisis|hipófisis]] (CRH → ACTH → cortisol).[^13]"
+      ],
+      "letreros": [
+        {
+          "pieza": "hipotalamo",
+          "texto": "¡simpático, arriba!"
+        }
+      ],
+      "fuera": "El sistema parasimpático, que hace lo contrario (reposo y digestión) y devuelve al cuerpo a la calma.[^4] Lo omitimos porque explica la vuelta, no la respuesta.",
+      "pie": "Nueva estructura, sin tocar lo anterior."
+    },
+    {
+      "id": "tronco",
+      "tipo": "estructura",
+      "titulo": "Tronco encefálico",
+      "rol": "ejecuta",
+      "pieza": "tronco",
+      "mantener": [
+        "amigdala",
+        "hipotalamo"
+      ],
+      "lineas": [
+        "La **[[sustancia_gris_periacueductal|sustancia gris periacueductal]]** produce la inmovilidad: quedarse quieto también es una respuesta.[^3]",
+        "Ajusta el **pulso y la respiración**.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "tronco",
+          "texto": "quieto; pulso y aire ↑"
+        }
+      ],
+      "pie": "Se añade al hipotálamo; no se modifican entre sí."
+    },
+    {
+      "id": "via_cuerpo",
+      "tipo": "via",
+      "titulo": "Nervios y hormonas, hacia el cuerpo",
+      "rol": "tres relojes",
+      "piezas": [
+        "hipotalamo",
+        "tronco"
+      ],
+      "vias": [
+        "hip_cue",
+        "tro_cue"
+      ],
+      "lineas": [
+        {
+          "texto": "**Nervio simpático:** acetilcolina en el [[ganglio]], noradrenalina en el órgano. Actúa en segundos y se apaga al callar.[^4]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "acetilcolina → noradrenalina · acelera"
+          }
+        },
+        {
+          "texto": "**Médula suprarrenal:** adrenalina a la sangre, y por eso cuenta como [[hormona]]. Tarda más en retirarse: el corazón sigue acelerado un minuto después de ver al gato.[^4][^13]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "adrenalina · por la sangre · acelera"
+          }
+        },
+        {
+          "texto": "**Cortisol:** el reloj lento, solo si el estrés continúa.[^13]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "modula",
+            "etiqueta": "cortisol · por la sangre · lento"
+          }
+        }
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 165,
+        "nodos": [
+          {
+            "id": "h",
+            "nombre": "Hipotálamo",
+            "x": 80,
+            "y": 80,
+            "color": "turquesa"
+          },
+          {
+            "id": "n",
+            "nombre": "Nervio simpático",
+            "sub": "segundos",
+            "letrero": "orden nerviosa: ya",
+            "x": 300,
+            "y": 22,
+            "color": "pizarra"
+          },
+          {
+            "id": "m",
+            "nombre": "Médula suprarrenal",
+            "sub": "minutos",
+            "letrero": "en segundos, dura minutos",
+            "x": 300,
+            "y": 80,
+            "color": "teja"
+          },
+          {
+            "id": "p",
+            "nombre": "Hipófisis y corteza suprarrenal",
+            "sub": "más lento: cortisol",
+            "letrero": "si el estrés dura",
+            "x": 300,
+            "y": 138,
+            "color": "teja"
+          },
+          {
+            "id": "c",
+            "nombre": "Cuerpo",
+            "letrero": "tres órdenes de acelerar",
+            "x": 530,
+            "y": 80,
+            "color": "teja"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "h",
+            "a": "n",
+            "verbo": "excita"
+          },
+          {
+            "de": "h",
+            "a": "m",
+            "verbo": "excita"
+          },
+          {
+            "de": "h",
+            "a": "p",
+            "verbo": "modula",
+            "etiqueta": "CRH"
+          },
+          {
+            "de": "n",
+            "a": "c",
+            "verbo": "excita",
+            "etiqueta": "noradrenalina"
+          },
+          {
+            "de": "m",
+            "a": "c",
+            "verbo": "modula",
+            "etiqueta": "adrenalina"
+          },
+          {
+            "de": "p",
+            "a": "c",
+            "verbo": "modula",
+            "etiqueta": "cortisol"
+          }
+        ]
+      },
+      "llano": "La mente ya se calmó; el cuerpo todavía no. Es el desfase entre una señal nerviosa y una hormona en la sangre.",
+      "pie": "La química cambia por el camino; la orden no: todo es «acelera»."
+    },
+    {
+      "id": "cuerpo",
+      "tipo": "estructura",
+      "titulo": "Cuerpo",
+      "rol": "lucha o huida",
+      "pieza": "cuerpo",
+      "lineas": [
+        "**Corazón:** late más rápido y con más presión.[^4]",
+        "**Pulmones:** respiración más rápida, hace falta más oxígeno.[^4]",
+        "**Músculos:** reciben más sangre, listos para moverse.[^4]",
+        "**Digestión:** se detiene; ahora no toca absorber nutrientes.[^4]",
+        "**Postura:** inmovilidad breve.[^3]"
+      ],
+      "letreros": [
+        {
+          "pieza": "cuerpo",
+          "texto": "corazón, aire, músculos"
+        }
+      ],
+      "pie": "Final de la primera vuelta: el susto completo."
+    },
+    {
+      "id": "amigdala_aprende",
+      "tipo": "estructura",
+      "titulo": "Amígdala, otra vez",
+      "rol": "aprende",
+      "pieza": "amigdala",
+      "base": "amigdala",
+      "vias": [
+        "tal_ami"
+      ],
+      "lineas": [
+        "Cuando la señal (la calle) y el susto llegan **juntos** al núcleo lateral, la sinapsis que trae la señal se **fortalece**, igual que en la [[potenciacion_a_largo_plazo|potenciación a largo plazo]] (LTP). El cambio aparece con la conducta de miedo y perdura.[^14]",
+        "La **[[noradrenalina]]** que circulaba sube el volumen de esa grabación: bloquearla con propranolol empeora el recuerdo de lo emocional, no de lo neutro.[^15]"
+      ],
+      "efecto": [
+        {
+          "id": "a1",
+          "texto": "Grabó el emparejamiento calle + susto: la conexión que trae la calle quedó reforzada.[^14]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "a4",
+          "texto": "La grabación salió más fuerte por la noradrenalina del cuerpo.[^15]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "calle + susto: grabado"
+        }
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "t",
+            "nombre": "Sonido",
+            "sub": "tálamo auditivo",
+            "x": 80,
+            "y": 35,
+            "color": "ocre"
+          },
+          {
+            "id": "d",
+            "nombre": "Descarga",
+            "sub": "dolor",
+            "x": 80,
+            "y": 118,
+            "color": "gris"
+          },
+          {
+            "id": "la",
+            "nombre": "Amígdala lateral",
+            "sub": "sinapsis reforzada",
+            "letrero": "la conexión se fortalece",
+            "x": 300,
+            "y": 35,
+            "color": "carmin"
+          },
+          {
+            "id": "na",
+            "nombre": "Noradrenalina",
+            "sub": "sobre la amígdala",
+            "x": 300,
+            "y": 118,
+            "color": "teja"
+          },
+          {
+            "id": "ce",
+            "nombre": "Respuesta",
+            "sub": "núcleo central",
+            "letrero": "ahora el sonido basta",
+            "x": 520,
+            "y": 35,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "t",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "potenciada"
+          },
+          {
+            "de": "d",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "a la vez"
+          },
+          {
+            "de": "la",
+            "a": "ce",
+            "verbo": "excita"
+          },
+          {
+            "de": "na",
+            "a": "la",
+            "verbo": "modula",
+            "etiqueta": "refuerza"
+          }
+        ]
+      },
+      "fuera": "La maquinaria molecular de la LTP (receptores, calcio, segundos mensajeros). Lo que este recorrido necesita es que la sinapsis se fortalece y que esa fuerza es el recuerdo.[^14]",
+      "pie": "Recuperamos el estado de la amígdala y lo modificamos encima."
+    },
+    {
+      "id": "hipocampo",
+      "tipo": "estructura",
+      "titulo": "Hipocampo",
+      "rol": "dónde y cuándo",
+      "pieza": "hipocampo",
+      "base": "amigdala",
+      "mantener": [
+        "amigdala"
+      ],
+      "vias": [
+        "hic_ami"
+      ],
+      "lineas": [
+        "Guarda el **contexto**: esta calle, de noche, y lo integra con lo que sabes.[^2]",
+        "Es un sistema de [[memoria]] distinto del de la amígdala: con lesión del [[hipocampo]] se condiciona el miedo pero no se recuerda el emparejamiento; con lesión de la amígdala, al revés.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "Ahora basta la calle, sin gato, para disparar la alarma.[^1]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "a5",
+          "texto": "Con el contexto del hipocampo: esa calle, de noche. Por eso al día siguiente tomas otra.[^2]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "fue en esta calle, de noche"
+        }
+      ],
+      "pie": "El hipocampo no graba el miedo; le pone lugar y fecha."
+    },
+    {
+      "id": "prefrontal",
+      "tipo": "estructura",
+      "titulo": "Corteza prefrontal",
+      "rol": "el freno",
+      "pieza": "prefrontal",
+      "base": "amigdala",
+      "mantener": [
+        "amigdala"
+      ],
+      "vias": [
+        "pre_ami"
+      ],
+      "lineas": [
+        "Pasas varias veces y no ocurre nada: la [[corteza_prefrontal|corteza prefrontal]] medial, en el [[lobulo_frontal|lóbulo frontal]], aprende que **aquí ya no pasa nada**. Es la [[extincion|extinción]], un aprendizaje nuevo, no un borrado.[^7]",
+        "Enciende los **frenos** que viven dentro de la amígdala, las [[celulas_intercaladas|células intercaladas]] (GABA), y ellos apagan la salida. Excitar a un freno, frena.[^16][^17]"
+      ],
+      "efecto": [
+        {
+          "id": "a3",
+          "texto": "Salida frenada: la grabación sigue ahí, pero no sale. Y un freno puede soltarse.[^7][^16]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "la alarma quiere sonar"
+        },
+        {
+          "pieza": "prefrontal",
+          "texto": "aquí ya no pasa nada"
+        },
+        {
+          "pieza": "amigdala",
+          "texto": "salida frenada",
+          "corte": true
+        }
+      ],
+      "frenar": [
+        "amigdala"
+      ],
+      "cortar": [
+        "ami_hip",
+        "ami_tro"
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "il",
+            "nombre": "C. prefrontal",
+            "sub": "infralímbica",
+            "x": 80,
+            "y": 25,
+            "color": "violeta"
+          },
+          {
+            "id": "bla",
+            "nombre": "Amígdala basolateral",
+            "sub": "trae el sonido",
+            "x": 80,
+            "y": 125,
+            "color": "carmin"
+          },
+          {
+            "id": "itc",
+            "nombre": "Células intercaladas",
+            "sub": "los frenos (GABA)",
+            "letrero": "se enciende el freno",
+            "x": 330,
+            "y": 25,
+            "color": "inhibe"
+          },
+          {
+            "id": "ce",
+            "nombre": "Núcleo central",
+            "sub": "salida al cuerpo",
+            "letrero": "salida frenada",
+            "x": 520,
+            "y": 75,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "il",
+            "a": "itc",
+            "verbo": "excita",
+            "etiqueta": "enciende"
+          },
+          {
+            "de": "bla",
+            "a": "itc",
+            "verbo": "excita"
+          },
+          {
+            "de": "itc",
+            "a": "ce",
+            "verbo": "inhibe",
+            "etiqueta": "frena"
+          },
+          {
+            "de": "bla",
+            "a": "ce",
+            "verbo": "excita",
+            "etiqueta": "sigue intacta",
+            "silenciosa": true
+          }
+        ]
+      },
+      "llano": "La prefrontal no borra lo aprendido: le pone un freno delante. Por eso un miedo extinguido puede volver.",
+      "fuera": "Otros cambios que la extinción produce dentro de la propia [[nucleos_basolaterales|amígdala basolateral]] y en el hipocampo. Seguimos solo la ruta del freno.[^7]",
+      "pie": "Última parada: el estado de la amígdala, frenado."
+    }
+  ],
+  "caso": {
+    "titulo": "Una mujer que no siente miedo",
+    "subtitulo": "la paciente S.M.",
+    "parrafos": [
+      "S.M. tiene las dos amígdalas destruidas por la enfermedad de Urbach-Wiethe, en la que se deposita calcio en esa estructura.[^1] Un equipo la llevó a tocar serpientes y arañas vivas, a una casa embrujada y a ver películas de terror. Nunca mostró miedo ni dijo sentir más que un mínimo. Las demás emociones básicas las expresaba y sentía con normalidad.[^5]",
+      "Como otros pacientes con lesión bilateral de la amígdala, tampoco distingue el miedo en las caras de los demás.[^1]"
+    ],
+    "pregunta": "Con lo que llevamos visto, ¿qué predices que pasará si S.M. respira una mezcla con mucho CO₂, que produce sensación de asfixia?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "Dos años después, el mismo equipo le hizo inhalar CO₂ al 35 %. S.M. y otras dos pacientes con la misma lesión tuvieron ataques de pánico, incluso más intensos que los de las personas sin lesión.[^6]",
+        "La amígdala es necesaria para el miedo que viene de fuera (la serpiente, la calle oscura), pero no para el miedo que viene de dentro del cuerpo. No hay un único «centro del miedo»: hay un circuito con varias puertas de entrada.[^6]"
+      ]
+    },
+    "apagar": [
+      "amigdala"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Fobia y estrés postraumático",
+    "subtitulo": "cuando el circuito no se apaga",
+    "parrafos": [
+      "Una **fobia específica** es un miedo o ansiedad excesivo y persistente ante un objeto o situación concretos. Un niño mordido por un perro puede llegar a temer a todos los perros: el perro quedó asociado al dolor y cualquier perro pasa a ser un estímulo condicionado. También se aprende por observación, viendo a otro reaccionar con miedo.[^8]",
+      "En el **trastorno de estrés postraumático** (TEPT), el suceso traumático actúa como [[condicionamiento|estímulo incondicionado]] y las claves relacionadas con él, como estímulos condicionados; además, la extinción de esas respuestas está retrasada.[^9] Las personas con TEPT muestran reducción del volumen del hipocampo, aunque el dato es correlacional y no dice qué fue primero.[^2]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Sobresalto exagerado ante un portazo",
+        "pieza": "talamo",
+        "etiqueta": "vía rápida"
+      },
+      {
+        "texto": "Recuerdos intrusivos y angustiantes del suceso",
+        "pieza": "amigdala",
+        "etiqueta": "amígdala + hipocampo"
+      },
+      {
+        "texto": "Evitar lugares y claves ligadas al suceso",
+        "pieza": "hipocampo",
+        "etiqueta": "contexto aprendido"
+      },
+      {
+        "texto": "Taquicardia, sudor, respiración rápida",
+        "pieza": "hipotalamo",
+        "etiqueta": "hipotálamo → simpático"
+      },
+      {
+        "texto": "El miedo no se extingue con el tiempo",
+        "pieza": "prefrontal",
+        "etiqueta": "freno prefrontal"
+      }
+    ],
+    "nota": "Síntomas tomados de OpenStax Psychology 2e, §15.6;[^9] la asignación a piezas del circuito es la lectura didáctica de este recorrido, no una afirmación de las fuentes.",
+    "fuera": "Los tratamientos. El propranolol y las células intercaladas del recorrido ya dicen dónde podría actuar un fármaco o la terapia de exposición; qué funciona en pacientes es otro recorrido."
+  },
+  "vuelta": {
+    "titulo": "Los mismos cinco momentos, ahora con nombre",
+    "texto": "Esto es lo que vale la pena llevarse: el miedo no es una sola cosa que ocurre en un solo lugar. Es una secuencia, cada parte con su estructura y su tiempo. Y las enfermedades del miedo son, casi siempre, una parte de la secuencia que no termina.",
+    "pregunta": "La terapia de exposición consiste en acercarse de forma gradual a lo temido sin que pase nada malo. ¿Qué pieza del circuito entrena? ¿Por qué el miedo puede volver si cambia el contexto?",
+    "momentos": [
+      {
+        "texto": "Te sobresaltas antes de saber qué fue.",
+        "pieza": "talamo",
+        "etiqueta": "tálamo → amígdala (vía rápida)"
+      },
+      {
+        "texto": "Giras la cabeza. Era un gato.",
+        "pieza": "corteza",
+        "etiqueta": "tálamo → corteza → amígdala (vía lenta)"
+      },
+      {
+        "texto": "El corazón sigue acelerado un minuto.",
+        "pieza": "hipotalamo",
+        "etiqueta": "amígdala → hipotálamo y tronco → simpático y adrenalina"
+      },
+      {
+        "texto": "Al día siguiente tomas otra calle.",
+        "pieza": "hipocampo",
+        "etiqueta": "amígdala (emparejamiento) + hipocampo (lugar)"
+      },
+      {
+        "texto": "Con el tiempo vuelves a pasar y no sientes nada.",
+        "pieza": "prefrontal",
+        "etiqueta": "corteza prefrontal frena a la amígdala"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Por qué te sobresaltas antes de saber qué fue lo que se movió?",
+      "pieza": "talamo",
+      "opciones": [
+        {
+          "texto": "Porque la vía tálamo → amígdala tiene un solo enlace y llega antes que la que pasa por la corteza.",
+          "correcta": true,
+          "porque": "Es la vía rápida: percepción tosca, pero primera. La vía lenta, por la corteza, llega después con el detalle.[^1][^3]"
+        },
+        {
+          "texto": "Porque la corteza sensorial dispara la alarma en cuanto reconoce el peligro.",
+          "correcta": false,
+          "porque": "La corteza llega tarde y lo que hace es corregir («era un gato»); la alarma ya había salido por la vía rápida.[^1]"
+        },
+        {
+          "texto": "Porque el hipocampo recuerda que esa calle es peligrosa.",
+          "correcta": false,
+          "porque": "El hipocampo aporta el contexto de lo ya aprendido; en el primer susto todavía no hay nada grabado.[^1][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Cuando la corteza sensorial concluye «era un gato», ¿qué cambia en la amígdala?",
+      "pieza": "corteza",
+      "opciones": [
+        {
+          "texto": "Corrige la decisión (falsa alarma), pero la orden al cuerpo ya había salido y ahora toca apagarla.",
+          "correcta": true,
+          "porque": "La corteza distingue lo peligroso de lo inofensivo, cosa que la vía rápida no puede; la alarma, en cambio, ya estaba disparada.[^1]"
+        },
+        {
+          "texto": "Impide que la alarma llegue a salir.",
+          "correcta": false,
+          "porque": "No puede: la vía rápida ya había llegado y el núcleo central ya había mandado al cuerpo.[^1]"
+        },
+        {
+          "texto": "Borra el recuerdo del susto.",
+          "correcta": false,
+          "porque": "Nada se borra en este circuito; incluso la extinción es un aprendizaje nuevo que frena, no un borrado.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Ya sabes que era un gato. ¿Por qué el corazón sigue acelerado un minuto después?",
+      "pieza": "hipotalamo",
+      "opciones": [
+        {
+          "texto": "Porque la adrenalina viaja por la sangre y tarda más en retirarse que una señal nerviosa.",
+          "correcta": true,
+          "porque": "El nervio simpático actúa en segundos y se apaga al callar; la adrenalina de la médula suprarrenal es una hormona y tarda más en irse.[^4][^13]"
+        },
+        {
+          "texto": "Porque el tálamo sigue mandando la señal del ruido.",
+          "correcta": false,
+          "porque": "El ruido ya pasó; lo que persiste es el efecto hormonal sobre el corazón, no la señal sensorial.[^4]"
+        },
+        {
+          "texto": "Porque el cortisol actúa en segundos.",
+          "correcta": false,
+          "porque": "Al revés: el cortisol es el reloj lento, que solo entra si el estrés continúa.[^13]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "La corteza prefrontal excita a las células intercaladas de la amígdala, que son neuronas GABA. ¿Qué le pasa a la salida de la amígdala?",
+      "pieza": "prefrontal",
+      "opciones": [
+        {
+          "texto": "Se frena: las intercaladas inhiben al núcleo central. Excitar a un freno, frena.",
+          "correcta": true,
+          "porque": "Excitar e inhibir hablan de la neurona siguiente, no del miedo; hay que leer la cadena hasta el final.[^16][^17]"
+        },
+        {
+          "texto": "Se dispara más, porque la prefrontal «excita».",
+          "correcta": false,
+          "porque": "La prefrontal excita a un freno, no a la salida. Lo que se enciende es el freno, y el freno apaga la salida.[^16][^17]"
+        },
+        {
+          "texto": "No cambia: el GABA solo actúa en la corteza.",
+          "correcta": false,
+          "porque": "El GABA es el mismo en todo el cerebro; lo que importa es quién habla con quién.[^11]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Después de pasar muchas veces por la calle sin que ocurra nada, el miedo desaparece. ¿Qué pasó con lo que la amígdala había grabado?",
+      "pieza": "prefrontal",
+      "opciones": [
+        {
+          "texto": "Sigue ahí, pero frenado por la prefrontal; por eso puede volver.",
+          "correcta": true,
+          "porque": "La extinción es un aprendizaje nuevo, no un borrado: la prefrontal aprende «aquí ya no pasa nada» y pone un freno delante.[^7]"
+        },
+        {
+          "texto": "Se borró de la amígdala.",
+          "correcta": false,
+          "porque": "La sinapsis reforzada sigue intacta; lo que cambia es que su salida está frenada.[^7][^16]"
+        },
+        {
+          "texto": "Pasó al hipocampo, que lo guarda como recuerdo neutro.",
+          "correcta": false,
+          "porque": "El hipocampo guarda el contexto (dónde y cuándo), no el emparejamiento ni su frenado.[^1][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "S.M. no tiene amígdalas. Con lo que dice el circuito, ¿qué esperarías al hacerle respirar CO₂ al 35 %?",
+      "pieza": "amigdala",
+      "opciones": [
+        {
+          "texto": "Pánico: la asfixia entra por una puerta que no pasa por la amígdala.",
+          "correcta": true,
+          "porque": "Eso fue lo que ocurrió: S.M. y otras dos pacientes con la misma lesión tuvieron ataques de pánico. La amígdala es necesaria para el miedo que viene de fuera, no para el que viene de dentro del cuerpo.[^6]"
+        },
+        {
+          "texto": "Nada: sin amígdala no hay miedo de ningún tipo.",
+          "correcta": false,
+          "porque": "Es lo que predecía la idea de un «centro del miedo», y el caso la contradice: hay un circuito con varias puertas de entrada.[^6]"
+        },
+        {
+          "texto": "Miedo solo si antes ve una serpiente.",
+          "correcta": false,
+          "porque": "S.M. no muestra miedo ante serpientes ni arañas vivas; el CO₂, en cambio, sí le produjo pánico.[^5][^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Qué aporta el hipocampo al miedo aprendido?",
+      "pieza": "hipocampo",
+      "opciones": [
+        {
+          "texto": "El contexto: dónde y cuándo ocurrió, integrado con lo que ya sabes.",
+          "correcta": true,
+          "porque": "Es un sistema de memoria distinto del de la amígdala: con lesión del hipocampo se condiciona el miedo pero no se recuerda el emparejamiento.[^1][^2]"
+        },
+        {
+          "texto": "La grabación del emparejamiento calle + susto.",
+          "correcta": false,
+          "porque": "Esa grabación es la sinapsis reforzada del núcleo lateral de la amígdala.[^14]"
+        },
+        {
+          "texto": "La orden al cuerpo de acelerar el corazón.",
+          "correcta": false,
+          "porque": "Las salidas al cuerpo parten del núcleo central de la amígdala hacia el hipotálamo y el tronco.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Qué hace la noradrenalina sobre la grabación del susto en la amígdala?",
+      "pieza": "amigdala",
+      "opciones": [
+        {
+          "texto": "La modula: sube el volumen de la grabación sin decidir por sí sola si hay miedo.",
+          "correcta": true,
+          "porque": "Bloquearla con propranolol empeora el recuerdo de lo emocional, no de lo neutro. Es el tercer verbo: modular.[^15]"
+        },
+        {
+          "texto": "La borra, para que el susto no deje huella.",
+          "correcta": false,
+          "porque": "Hace lo contrario: refuerza la grabación de lo emocional.[^15]"
+        },
+        {
+          "texto": "La frena, como hace el GABA.",
+          "correcta": false,
+          "porque": "Frenar es inhibir; la noradrenalina no inhibe ni excita por sí sola, cambia cuánto responde la neurona a lo demás.[^15]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Una persona con estrés postraumático se sobresalta con un portazo y tarda en calmarse. Explica la reacción con las dos vías y con la diferencia entre señal nerviosa y hormona.",
+      "respuesta": "El portazo entra por el tálamo y llega a la amígdala por la vía rápida antes de que la corteza lo identifique como inofensivo; en el TEPT, las claves ligadas al trauma funcionan como estímulos condicionados y la extinción está retrasada, así que la alarma salta con más facilidad.[^1][^9] La amígdala manda al hipotálamo y al tronco: el nervio simpático acelera en segundos y se apaga pronto, pero la adrenalina que la médula suprarrenal soltó a la sangre es una hormona y tarda minutos en retirarse. Por eso la persona «ya sabe» que fue un portazo y aun así tarda en calmarse.[^4][^13]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "S.M. no teme a las serpientes, pero entra en pánico con CO₂. ¿Qué dice ese caso sobre la idea de un «centro del miedo»? ¿Qué experimento propondrías para seguir investigándolo?",
+      "respuesta": "Que no hay un único centro: la amígdala es necesaria para el miedo que entra por los sentidos, pero la sensación de asfixia produce pánico sin ella, así que existe al menos otra puerta de entrada.[^5][^6] Un experimento posible: comparar, en pacientes con lesión bilateral de la amígdala y en controles, varias señales que vienen de dentro del cuerpo (CO₂, un fármaco que acelere el corazón, falta de aire) y varias que vienen de fuera, midiendo la respuesta corporal y lo que la persona dice sentir, para ver qué entradas dependen de la amígdala y cuáles no."
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Si la extinción es un aprendizaje nuevo y no un borrado, ¿qué esperarías que pase con una fobia tratada con éxito tras un periodo de mucho estrés? ¿Qué le dirías al paciente para prepararlo?",
+      "respuesta": "Que el miedo puede volver: la grabación original sigue en la amígdala y lo que la terapia construyó es un freno prefrontal, que puede soltarse si cambia el contexto o si el estrés sostenido altera el equilibrio.[^7] Al paciente conviene decirle de antemano que una recaída parcial no significa que el tratamiento falló ni que «volvió a empezar»: el freno ya se aprendió una vez y se vuelve a entrenar con la exposición, normalmente más rápido."
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online, sección 4, capítulo 6. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §10.4 Emotion",
+      "paginas": "",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion"
+    },
+    {
+      "obra": "LeDoux JE. Emotion circuits in the brain. Annual Review of Neuroscience",
+      "edicion": "2000; 23",
+      "paginas": "155–184",
+      "doi": "10.1146/annurev.neuro.23.1.155"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §15.1 Divisions of the Autonomic Nervous System",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system"
+    },
+    {
+      "obra": "Feinstein JS, Adolphs R, Damasio A, Tranel D. The human amygdala and the induction and experience of fear. Current Biology",
+      "edicion": "2011; 21(1)",
+      "paginas": "34–38",
+      "doi": "10.1016/j.cub.2010.11.042"
+    },
+    {
+      "obra": "Feinstein JS, Buzza C, Hurlemann R, et al. Fear and panic in humans with bilateral amygdala damage. Nature Neuroscience",
+      "edicion": "2013; 16(3)",
+      "paginas": "270–272",
+      "doi": "10.1038/nn.3323"
+    },
+    {
+      "obra": "Milad MR, Quirk GJ. Neurons in medial prefrontal cortex signal memory for fear extinction. Nature",
+      "edicion": "2002; 420(6911)",
+      "paginas": "70–74",
+      "doi": "10.1038/nature01138"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §15.4 Anxiety Disorders",
+      "paginas": "",
+      "url": "https://openstax.org/books/psychology-2e/pages/15-4-anxiety-disorders"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §15.6 Trauma- and Stressor-Related Disorders",
+      "paginas": "",
+      "url": "https://openstax.org/books/psychology-2e/pages/15-6-posttraumatic-stress-disorder"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §12.5 Communication Between Neurons",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §3.2 Cells of the Nervous System",
+      "paginas": "tabla 3.1",
+      "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system"
+    },
+    {
+      "obra": "Paré D, Quirk GJ, LeDoux JE. New vistas on amygdala networks in conditioned fear. Journal of Neurophysiology",
+      "edicion": "2004; 92(1)",
+      "paginas": "1–9",
+      "doi": "10.1152/jn.00153.2004"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §17.6 The Adrenal Glands",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+    },
+    {
+      "obra": "Rogan MT, Stäubli UV, LeDoux JE. Fear conditioning induces associative long-term potentiation in the amygdala. Nature",
+      "edicion": "1997; 390(6660)",
+      "paginas": "604–607",
+      "doi": "10.1038/37601"
+    },
+    {
+      "obra": "Cahill L, Prins B, Weber M, McGaugh JL. β-Adrenergic activation and memory for emotional events. Nature",
+      "edicion": "1994; 371(6499)",
+      "paginas": "702–704",
+      "doi": "10.1038/371702a0"
+    },
+    {
+      "obra": "Likhtik E, Popa D, Apergis-Schoute J, Fidacaro GA, Paré D. Amygdala intercalated neurons are required for expression of fear extinction. Nature",
+      "edicion": "2008; 454(7204)",
+      "paginas": "642–645",
+      "doi": "10.1038/nature07167"
+    },
+    {
+      "obra": "Quirk GJ, Likhtik E, Pelletier JG, Paré D. Stimulation of medial prefrontal cortex decreases the responsiveness of central amygdala output neurons. Journal of Neuroscience",
+      "edicion": "2003; 23(25)",
+      "paginas": "8800–8807",
+      "doi": "10.1523/JNEUROSCI.23-25-08800.2003"
+    },
+    {
+      "obra": "Tovote P, Esposito MS, Botta P, et al. Midbrain circuits for defensive behaviour. Nature",
+      "edicion": "2016; 534(7606)",
+      "paginas": "206–212",
+      "doi": "10.1038/nature17996"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "circunvolucion_cingulada",
+  "tipo": "estructura",
+  "nombre": "Circunvolución cingulada",
+  "termino_latin": "Gyrus cinguli",
+  "sinonimos": [
+    "corteza cingulada",
+    "giro cingulado",
+    "corteza cingulada anterior y posterior"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Arco de corteza de la cara medial del hemisferio que corre justo por encima del [[cuerpo_calloso]], separado del resto del [[lobulo_frontal]] y del [[lobulo_parietal]] por el [[surco]] cingular; por detrás se estrecha en el istmo y se continúa con la [[circunvolucion_parahipocampal]].[^6][^7] Forma con esta el [[lobulo_limbico]].[^6] Bajo ella corre el cíngulo, un haz de [[sustancia_blanca]] que lleva su nombre.[^7]"
+  ],
+  "fisiologia": [
+    "Es la estación cortical del [[circuito_de_papez|circuito de Papez]]: recibe del núcleo anterior del [[talamo]], al que llegan los [[cuerpos_mamilares]] por el tracto mamilotalámico, y proyecta a la [[corteza_entorrinal]], que vuelve al [[hipocampo]]; ese bucle se relaciona con el aprendizaje, la memoria, la emoción y la conducta social.[^1][^2] Recibe también fibras del [[fornix|fórnix]] precomisural y proyecta a áreas temporales, orbitarias y olfatorias.[^1]",
+    "Su parte anterior está ligada a la emoción: envía a la [[amigdala|amígdala]] información auditiva, visual y somestésica, y recibe de ella, por la vía amigdalófuga ventral, parte de la percepción consciente de la emoción.[^4] Con la corteza prefrontal orbitaria y medial participa en la atención, la planificación y el aprendizaje de reglas, y su activación es anómala en la esquizofrenia.[^3]",
+    "Es donde el dolor duele: con la [[insula|ínsula]], recibe de los núcleos intralaminares del tálamo el componente emocional del dolor, mientras la corteza somatosensitiva primaria recibe el sensorial.[^5] Bajo sugestión hipnótica, cambiar lo desagradable que resulta un estímulo cambia la actividad de la corteza cingulada anterior sin cambiar la de la somatosensitiva: la emoción del dolor es independiente de la sensación.[^5]"
+  ],
+  "vistazo": {
+    "que_hace": "Pone la emoción en la memoria y en el dolor: estación del circuito de Papez y sede del componente afectivo del dolor.[^1][^5]",
+    "conexiones": "Recibe del núcleo anterior del tálamo, de los núcleos intralaminares y de la amígdala; envía a la corteza entorrinal, a la amígdala y a la prefrontal.[^1][^5][^4][^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.2 y 1.3",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "Wright A. Higher Cortical Functions: Association and Executive Processing. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 9",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§9.1 a 9.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Dafny N. Pain Tracts and Sources. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 7",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§7.1 y 7.2",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter07.html"
+    },
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5440 (sulcus cinguli), 5513 (gyrus cinguli), 5514 (isthmus gyri cinguli) y 5597 (cingulum)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

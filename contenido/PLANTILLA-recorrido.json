@@ -1,0 +1,373 @@
+{
+  "_instrucciones": "Plantilla del cuarto tipo de ficha, el «recorrido»: un caso guiado que enlaza fichas existentes y las enseña por un ejemplo concreto, en formato tren (una parada cada vez sobre un diagrama fijo). Copia este archivo a contenido/recorridos/<id>.json, sustituye cada valor por el real y borra todas las claves que empiezan por «_». El generador ignora este archivo porque está fuera de las carpetas de contenido. Cada frase de la prosa termina en [^n], el número de la fuente que la respalda; [[id]] o [[id|texto]] enlaza a otra ficha; **negrita** y *cursiva* como en las demás fichas. Comprueba con: python3 herramientas/construir.py --validar. Orden fijo de la página: resumen → escena → fundamentos (opcional) → diagrama + paradas (el tren) → caso (opcional) → si_falla (opcional) → vuelta → ejercicios → fuentes.",
+  "id": "identificador estable en minúsculas, sin acentos, con guiones bajos; es la URL (/recorrido/<id>/) y nunca cambia ni se reutiliza; igual al nombre del archivo",
+  "tipo": "recorrido",
+  "nombre": "Nombre del recorrido, p. ej. «Cómo funciona el miedo»",
+  "termino_latin": "",
+  "sinonimos": [],
+  "nivel_detalle": "N3 normalmente: el nivel más fino que el tren nombra (núcleos). N2 si solo nombra subdivisiones",
+  "resumen": [
+    "Uno o dos párrafos: qué recorre y en qué orden, para quién, qué se lleva el lector. Con fuente por frase.[^1]"
+  ],
+  "escena": {
+    "_": "Escena concreta antes de explicar nada, y una pregunta que el lector responde antes de seguir. Los momentos son lo que la persona vive, en orden; el tren los irá explicando y «vuelta» los repite con nombre.",
+    "titulo": "Once de la noche, una calle vacía",
+    "texto": "La escena, en segunda persona, en dos o tres frases.",
+    "pregunta": "¿Qué ocurrió primero: el sobresalto, o saber qué era?",
+    "momentos": [
+      {
+        "texto": "Te sobresaltas antes de saber qué fue.",
+        "pista": "antes de saber qué fue"
+      }
+    ],
+    "nota": "Frase de cierre opcional: cuántos momentos, qué viene."
+  },
+  "fundamentos": {
+    "_": "Opcional. Lo mínimo que hace falta saber para leer el tren, normalmente los tres verbos (excita / inhibe / modula), que el sitio dibuja siempre con el mismo glifo: flecha, barra, círculo. Un recorrido puede copiar este bloque de otro y cambiar solo los ejemplos.",
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Por qué hacen falta, en una o dos frases.[^1]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Empuja a la neurona a disparar",
+        "etiqueta": "glutamato",
+        "texto": "Qué significa, con fuente.[^1]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "La aleja de disparar",
+        "etiqueta": "GABA",
+        "texto": "Qué significa, con fuente.[^1]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Cambia cuánto responde",
+        "etiqueta": "noradrenalina",
+        "texto": "Qué significa; si es una definición de trabajo, dilo."
+      }
+    ],
+    "regla": {
+      "titulo": "La regla que evita confusiones",
+      "texto": "Excitar e inhibir hablan de la *neurona siguiente*, no del fenómeno. **Excitar a un freno, frena. Inhibir a un freno, acelera.**",
+      "mecanismo": {
+        "_": "Un diagrama de mecanismo pequeño que ilustra la regla; mismo formato que `paradas[].mecanismo`.",
+        "ancho": 360,
+        "alto": 120,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "x": 30,
+            "y": 40
+          },
+          {
+            "id": "f",
+            "nombre": "Freno",
+            "sub": "neurona GABA",
+            "letrero": "se enciende el freno",
+            "x": 170,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Salida",
+            "sub": "menos miedo",
+            "letrero": "la salida se apaga",
+            "x": 305,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "excita",
+            "etiqueta": "enciende"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "frena"
+          }
+        ]
+      }
+    },
+    "nota": "Frase opcional después de la regla.[^1]",
+    "fuera": "Regla de omisiones: lo que sí participa y no se explica, nombrado y con el porqué."
+  },
+  "diagrama": {
+    "_": "El diagrama fijo del tren. Coordenadas en un lienzo de `ancho` × `alto` unidades; `x`,`y` es el centro de la pieza. Cada pieza es una caja con `nombre` y `rol` (subtítulo corto). `ficha` es opcional: si es una ficha del atlas la caja se vuelve enlace y la parada de esa pieza muestra el chip «Abrir la ficha». `color` es uno de: carmin, ocre, azul, verde, violeta, pizarra, teja, gris, turquesa, oliva (definidos en tokens.css; cada pieza tiene su color porque varias pueden ser de la misma región). Las vías son las flechas: `de` y `a` son ids de pieza; `verbo` (excita | inhibe | modula) decide el glifo de la punta: flecha llena, barra o círculo; sin `verbo`, la punta se dibuja hueca y la ficha no afirma si excita o inhibe. `etiqueta` es opcional; `desvio` [dx, dy] curva la flecha para esquivar otra pieza.",
+    "ancho": 520,
+    "alto": 400,
+    "piezas": [
+      {
+        "id": "estimulo",
+        "nombre": "Estímulo",
+        "rol": "ruido, sombra",
+        "color": "gris",
+        "x": 52,
+        "y": 200
+      },
+      {
+        "id": "talamo",
+        "nombre": "Tálamo",
+        "rol": "centralita",
+        "ficha": "talamo",
+        "color": "ocre",
+        "x": 190,
+        "y": 200
+      },
+      {
+        "id": "amigdala",
+        "nombre": "Amígdala",
+        "rol": "la alarma",
+        "ficha": "amigdala",
+        "color": "carmin",
+        "x": 355,
+        "y": 200,
+        "principal": true
+      }
+    ],
+    "vias": [
+      {
+        "id": "est_tal",
+        "de": "estimulo",
+        "a": "talamo",
+        "verbo": "excita"
+      },
+      {
+        "id": "tal_ami",
+        "de": "talamo",
+        "a": "amigdala",
+        "verbo": "excita",
+        "etiqueta": "rápida"
+      }
+    ]
+  },
+  "paradas": [
+    {
+      "_": "Parada de tipo `inicio`: el estímulo o el punto de partida. `piezas` se iluminan; `lineas` son las tarjetas del panel (una por entrada; terminan en [^n]). `letreros` son los rótulos que aparecen sobre el diagrama al llegar (solo con JavaScript). `pie` es la frase bajo el diagrama.",
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "tres puertas de entrada",
+      "pieza": "estimulo",
+      "lineas": [
+        "**Por los sentidos.** Un ruido, una sombra, una cara.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "estimulo",
+          "texto": "¡algo se movió!"
+        }
+      ],
+      "pie": "Todo empieza en un estímulo."
+    },
+    {
+      "_": "Parada de tipo `via`: un avance entre estructuras. `vias` son los ids de las flechas que se recorren (pulso en bucle); `piezas` las de origen, que se iluminan (el destino no, hasta su parada). Cada línea puede ser un texto o un objeto con `texto` y `sinapsis`: {de: [piezas], a: [piezas], verbo, etiqueta}, que dibuja la franja bicolor origen | destino y el glifo del verbo. `mecanismo` es opcional (ver abajo). `llano` es la lectura en palabras llanas hasta el resultado (obligatoria cuando hay una doble negación o una cadena de más de dos enlaces). `fuera` aplica la regla de omisiones.",
+      "id": "via_talamo",
+      "tipo": "via",
+      "titulo": "Del oído al tálamo",
+      "rol": "la señal entra",
+      "piezas": [
+        "estimulo"
+      ],
+      "vias": [
+        "est_tal"
+      ],
+      "lineas": [
+        {
+          "texto": "La señal llega primero al **tálamo**.[^1]",
+          "sinapsis": {
+            "de": [
+              "estimulo"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        }
+      ],
+      "llano": "Opcional: la cadena leída hasta el final en términos del resultado.",
+      "fuera": "Opcional: qué participa y queda fuera, y por qué.[^1]",
+      "pie": "Estímulo → tálamo."
+    },
+    {
+      "_": "Parada de tipo `estructura`. `pieza` es la pieza del diagrama que se ilumina (y de la que se abre la ficha). `mantener` son piezas anteriores que siguen encendidas. `vias` aquí son las flechas que se recorren con un pulso al llegar; `frenar` (piezas) las deja dibujadas como frenadas y `cortar` (vías) atenúa esas flechas al final, para una parada que apaga una salida (solo con JavaScript). Si la estructura es la BASE del recorrido (la que las demás modifican), declara `base` con su propio id y `estado`: las tarjetas iniciales, cada una con `id` estable. Las paradas posteriores que la modifican declaran `base` con ese id y `efecto` (cambian una tarjeta por id) o `nuevas` (añaden tarjetas); el generador recompone el estado acumulado en cada parada y marca lo que cambia con la franja bicolor «quien → base».",
+      "id": "amigdala",
+      "tipo": "estructura",
+      "titulo": "Amígdala",
+      "rol": "la alarma",
+      "pieza": "amigdala",
+      "base": "amigdala",
+      "estado": [
+        {
+          "id": "a1",
+          "texto": "Recibe «algo se movió» por la vía rápida, antes que nadie.[^1]"
+        },
+        {
+          "id": "a2",
+          "texto": "Decide con esa información mínima: posible amenaza.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "¡alarma!"
+        }
+      ],
+      "pie": "Primero sola: la base con lo que le llegó."
+    },
+    {
+      "id": "corteza",
+      "tipo": "estructura",
+      "titulo": "Corteza sensorial",
+      "rol": "el análisis fino",
+      "pieza": "corteza",
+      "base": "amigdala",
+      "vias": [
+        "cor_ami"
+      ],
+      "lineas": [
+        "Analiza la señal **con detalle**: era un gato.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "Corrige: era un gato, falsa alarma.[^1]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "a4",
+          "texto": "Una tarjeta nueva en el estado de la base.[^1]"
+        }
+      ],
+      "mecanismo": {
+        "_": "Diagrama pequeño de mecanismo (sinapsis concretas). `color` de un nodo: un color de pieza, o un verbo (excita | inhibe | modula) para una neurona definida por lo que hace. `letrero` aparece al animarse. Una arista `silenciosa: true` se dibuja pero no cambia el estado del nodo destino al animarse. `desvio` [dx, dy] curva la arista, igual que en las vías del diagrama: úsalo cuando dos aristas van entre los mismos nodos en sentidos opuestos (p. ej. inhibición mutua), con desvíos opuestos como [0, -18] y [0, 18].",
+        "ancho": 600,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "t",
+            "nombre": "Tálamo",
+            "sub": "auditivo",
+            "x": 80,
+            "y": 35,
+            "color": "ocre"
+          },
+          {
+            "id": "la",
+            "nombre": "Amígdala lateral",
+            "sub": "entrada",
+            "letrero": "entra la señal",
+            "x": 300,
+            "y": 35,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "t",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "glutamato"
+          }
+        ]
+      },
+      "llano": "La corteza llega tarde, pero corrige a la amígdala.",
+      "fuera": "",
+      "pie": "Frase bajo el diagrama."
+    }
+  ],
+  "caso": {
+    "_": "Opcional. Un caso clínico o experimento que pone a prueba el circuito. `pregunta` se hace antes del giro. `apagar` son piezas que el diagrama muestra apagadas (lesión).",
+    "titulo": "Una mujer que no siente miedo",
+    "subtitulo": "la paciente S.M.",
+    "parrafos": [
+      "Qué le pasa y qué se observó, con fuente.[^5]"
+    ],
+    "pregunta": "¿Qué predices que pasará si…?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "Lo que no encajaba y qué enseña.[^6]"
+      ]
+    },
+    "apagar": [
+      "amigdala"
+    ]
+  },
+  "si_falla": {
+    "_": "Opcional. Psicopatología o fallo del sistema: qué pasa cuando el circuito no se apaga o falta una pieza. `sintomas` liga cada síntoma a una pieza del diagrama (`pieza`) con una etiqueta corta; `nota` dice de dónde salen los síntomas y que la asignación es lectura didáctica si lo es.",
+    "titulo": "Fobia y estrés postraumático",
+    "subtitulo": "cuando el circuito no se apaga",
+    "parrafos": [
+      "Con fuente por frase.[^8]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Sobresalto exagerado ante un portazo",
+        "pieza": "talamo",
+        "etiqueta": "vía rápida"
+      }
+    ],
+    "nota": "Síntomas tomados de…; la asignación a piezas es la lectura didáctica de este recorrido.",
+    "fuera": "Los tratamientos, porque…"
+  },
+  "vuelta": {
+    "_": "Los mismos momentos de la escena, ahora con nombre: cada uno con la pieza (o piezas) que lo explica y una etiqueta corta del camino. Es la pantalla de síntesis, obligatoria.",
+    "titulo": "Los mismos cinco momentos, ahora con nombre",
+    "texto": "Qué vale la pena llevarse.",
+    "pregunta": "Pregunta final para la clase.",
+    "momentos": [
+      {
+        "texto": "Te sobresaltas antes de saber qué fue.",
+        "pieza": "talamo",
+        "etiqueta": "tálamo → amígdala (vía rápida)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "_": "Autoevaluación. `opcion`: una pregunta con 3 o 4 opciones, exactamente una `correcta: true`; cada opción lleva `porque` (retroalimentación, con fuente si afirma algo). Funciona sin JavaScript: cada opción se despliega y muestra si acierta; con JavaScript además se cuenta el resultado. `pieza` es opcional y enlaza la pregunta con una parada del tren.",
+      "tipo": "opcion",
+      "pregunta": "¿Por qué te sobresaltas antes de saber qué se movió?",
+      "pieza": "talamo",
+      "opciones": [
+        {
+          "texto": "Porque la vía tálamo → amígdala tiene un solo enlace y llega antes que la que pasa por la corteza.",
+          "correcta": true,
+          "porque": "Es la vía rápida: percepción tosca, pero primera.[^1]"
+        },
+        {
+          "texto": "Porque la corteza sensorial dispara la alarma directamente.",
+          "correcta": false,
+          "porque": "La corteza llega después y corrige; la alarma ya salió.[^1]"
+        }
+      ]
+    },
+    {
+      "_": "`abierta`: pregunta de razonamiento sin única respuesta; `respuesta` es una respuesta posible que se despliega. Lo que se evalúa es si el razonamiento usa el circuito.",
+      "tipo": "abierta",
+      "pregunta": "Si la extinción es un aprendizaje nuevo y no un borrado, ¿qué esperarías tras un periodo de mucho estrés?",
+      "respuesta": "Una respuesta posible, con fuente donde afirme algo.[^7]"
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Autores. Título. Lugar: editorial (o capítulo, sección y sitio si es una obra abierta)",
+      "edicion": "año y edición, o fecha de revisión de la página",
+      "paginas": "páginas o sección",
+      "doi": "solo si lo tiene, sin https://doi.org/",
+      "url": "solo si es abierta y estable; si hay doi, no hace falta"
+    }
+  ],
+  "autoria": "agente | Max | nombre de quien redacta",
+  "estado": "borrador (siempre al crear; «revisado» solo lo pone Max al aprobar el PR)"
+}

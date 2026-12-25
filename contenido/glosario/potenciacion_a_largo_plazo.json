@@ -1,0 +1,46 @@
+{
+  "id": "potenciacion_a_largo_plazo",
+  "tipo": "fundacional",
+  "nombre": "Potenciación a largo plazo",
+  "termino_latin": "",
+  "sinonimos": [
+    "PLP",
+    "LTP"
+  ],
+  "nivel_detalle": "N1",
+  "definicion": "Aumento duradero de la fuerza de una sinapsis tras una actividad intensa, que se propone como mecanismo celular de la memoria.",
+  "explicacion": [
+    "Se descubrió estudiando la [[memoria]] en el [[hipocampo]]: un tren breve de estímulos de alta frecuencia produce primero una potenciación transitoria y después un aumento de la respuesta que dura horas o más.[^1][^3] En la [[sinapsis]] entre CA3 y CA1 depende del receptor NMDA del [[glutamato]]: la despolarización fuerte quita el magnesio que tapa el canal, entra calcio y se activan cinasas; una parte del cambio es la inserción de receptores AMPA nuevos en la membrana postsináptica.[^1][^2] Se considera un mecanismo probable de la memoria declarativa.[^1]",
+    "No es solo del hipocampo: el [[condicionamiento]] del miedo induce una potenciación asociativa en el núcleo lateral de la [[amigdala|amígdala]], donde la señal neutra pasa a provocar una respuesta mayor.[^4]"
+  ],
+  "fuentes": [
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "Waxham MN. Amino Acid Neurotransmitters. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 1, capítulo 13",
+      "edicion": "revisado el 24 de julio de 2020",
+      "paginas": "§13.1 a 13.18",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter13.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Rogan MT, Stäubli UV, LeDoux JE. Fear conditioning induces associative long-term potentiation in the amygdala. Nature",
+      "edicion": "1997; 390",
+      "paginas": "604-607",
+      "doi": "10.1038/37601"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

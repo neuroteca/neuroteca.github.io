@@ -133,6 +133,7 @@ LAMINAS = {
                 'ganglios_basales': ('Caudate', 'Putamen', 'Globus_pallidus', 'Lentiform'),
                 'hipocampo': ('^Hippocampus',),
                 'amigdala': ('Amygdaloid',),
+                'nucleos_septales': ('Septal_nuclei',),
             },
         },
         {   # cara medial del hemisferio derecho: corteza y cuerpo calloso
@@ -140,9 +141,50 @@ LAMINAS = {
             'partes': {
                 'corteza_cerebral': ('@Neo-cortex',),
                 'cuerpo_calloso': ('Corpus_callosum',),
+                'fornix': ('^Fornix',),
             },
         },
     ],
+    'lobulo_frontal': [{
+        # cara lateral por áreas funcionales: la motora primaria es la circunvolución precentral y
+        # Broca las partes opercular y triangular de la frontal inferior; la prefrontal se pinta con
+        # las demás circunvoluciones frontales enteras (su tercio posterior es premotor, que
+        # Z-Anatomy no separa: la ficha corteza_premotora queda sin malla y lo declara)
+        'eje': 'areas', 'vista': 'lateral', 'mallas': 'telencefalo',
+        'partes': {
+            'corteza_motora_primaria': ('^Precentral_gyrus',),
+            'area_de_broca': ('Opercular_part', 'Triangular_part'),
+            'corteza_prefrontal': ('Superior_frontal_gyrus', 'Middle_frontal_gyrus', 'Orbital_gyri', 'Orbital_part',
+                                   'Straight_gyrus', 'Transverse_frontopolar'),
+        },
+    }],
+    'lobulo_parietal': [{
+        # cara lateral: la somatosensitiva primaria es la circunvolución poscentral; la parietal
+        # posterior reúne los lobulillos superior e inferior (supramarginal y angular) y la precuña
+        'eje': 'areas', 'vista': 'lateral', 'mallas': 'telencefalo',
+        'partes': {
+            'corteza_somatosensitiva_primaria': ('^Postcentral_gyrus',),
+            'corteza_parietal_posterior': ('Superior_parietal_lobule', 'Supramarginal', 'Angular_gyrus', 'Precuneus',
+                                           'Intraparietal'),
+        },
+    }],
+    'lobulo_occipital': [{
+        # cara medial (hemisección derecha): la visual primaria se pinta con la cuña, el surco
+        # calcarino y la circunvolución lingual enteras (también alojan las áreas 18 y 19)
+        'eje': 'areas', 'vista': 'medial', 'mallas': 'telencefalo',
+        'partes': {
+            'corteza_visual_primaria': ('^Cuneus', 'Calcarine', 'Lingual_gyrus'),
+        },
+    }],
+    'lobulo_temporal': [{
+        # cara lateral: las circunvoluciones de Heschl y el plano temporal quedan dentro del surco
+        # lateral; como el opérculo no tiene ficha aquí, no las oculta y se ven a su través
+        'eje': 'areas', 'vista': 'lateral', 'mallas': 'telencefalo',
+        'partes': {
+            'corteza_auditiva_primaria': ('Transverse_temporal',),
+            'area_de_wernicke': ('Temporal_plane',),
+        },
+    }],
     'ganglios_basales': [{
         # el pálido queda medial al putamen: en capas, para que se vea dentro del lenticular
         'eje': 'partes', 'vista': 'lateral', 'mallas': 'telencefalo', 'capas': True,
@@ -239,6 +281,25 @@ LAMINAS = {
             },
         },
     ],
+    'lobulo_limbico': [{
+        # cara medial (hemisección derecha): el cíngulo sobre el cuerpo calloso, la circunvolución
+        # parahipocampal (en Z-Anatomy, «occipitotemporal medial») y el hipocampo bajo ella
+        'eje': 'partes', 'vista': 'medial', 'mallas': 'telencefalo',
+        'partes': {
+            'circunvolucion_cingulada': ('Cingulate_gyrus',),
+            'circunvolucion_parahipocampal': ('Medial_occipitotemporal',),
+            'hipocampo': ('^Hippocampus',),
+        },
+    }],
+    'hipocampo': [{
+        # cara lateral: el hipocampo visto a través del hemisferio y el fórnix que sale de él;
+        # Z-Anatomy no separa la circunvolución dentada, el asta de Amón ni el subículo
+        'eje': 'partes', 'vista': 'lateral', 'mallas': 'telencefalo',
+        'partes': {
+            'hipocampo': ('^Hippocampus',),
+            'fornix': ('^Fornix',),
+        },
+    }],
     'medula_espinal': [{
         # corte transversal cervical (donde la malla es perpendicular al plano): Z-Anatomy modela la
         # sustancia blanca por cordones y fascículos y la gris por astas y núcleos, a lo largo

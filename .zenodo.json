@@ -10,9 +10,22 @@
   ],
   "access_right": "open",
   "license": "MIT",
-  "keywords": ["neuroanatomía", "neurofisiología", "atlas", "educación médica", "neuroanatomy", "neurophysiology", "open educational resource"],
+  "keywords": [
+    "neuroanatomía",
+    "neurofisiología",
+    "atlas",
+    "educación médica",
+    "neuroanatomy",
+    "neurophysiology",
+    "open educational resource"
+  ],
   "language": "spa",
   "related_identifiers": [
-    { "identifier": "https://neuroteca.github.io", "relation": "isSupplementTo", "scheme": "url" }
-  ]
+    {
+      "identifier": "https://neuroteca.github.io",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Código bajo MIT; contenido (fichas, modelos y diagramas) bajo CC BY-SA 4.0, salvo los activos derivados de terceros, que declaran su licencia en contenido/activos/. Cómo citar: https://neuroteca.github.io/citar/ · Metodología: https://neuroteca.github.io/metodologia/ / Code under MIT; content (entries, models and diagrams) under CC BY-SA 4.0, except third-party-derived assets, which declare their licence in contenido/activos/. How to cite: https://neuroteca.github.io/en/citar/ · Methodology: https://neuroteca.github.io/en/metodologia/"
 }

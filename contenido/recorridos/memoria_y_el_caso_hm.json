@@ -1,0 +1,1182 @@
+{
+  "id": "memoria_y_el_caso_hm",
+  "tipo": "recorrido",
+  "nombre": "Cómo se guarda un recuerdo: el hipocampo y el caso H.M.",
+  "termino_latin": "",
+  "sinonimos": [
+    "memoria declarativa",
+    "consolidación de la memoria",
+    "paciente H.M."
+  ],
+  "nivel_detalle": "N3",
+  "resumen": [
+    "Este recorrido sigue una tarde de estudio: por qué una definición que acabas de leer se te va en cuanto miras el teléfono, por qué se queda cuando la unes a algo tuyo, por qué la recuerdas mejor después de dormir y por qué, años después, conservas la idea pero no la noche en que la aprendiste.[^7][^13][^12] Las piezas son la [[corteza_cerebral|corteza]], la [[corteza_prefrontal]], la [[corteza_entorrinal]] y el [[hipocampo]] del [[lobulo_temporal|lóbulo temporal]], la [[amigdala|amígdala]], los [[cuerpos_mamilares]] y, por otra vía, los [[ganglios_basales]] y el [[cerebelo]].[^5][^6]",
+    "El caso que lo pone a prueba es el de H.M., el paciente que en 1953 perdió los dos hipocampos en una operación contra la epilepsia y no volvió a formar un recuerdo nuevo de hechos, aunque conservó los antiguos, su inteligencia y la capacidad de aprender destrezas sin saber que las había practicado.[^1][^2] De él salió casi todo lo que el tren cuenta.[^2]"
+  ],
+  "escena": {
+    "titulo": "La tarde antes del examen",
+    "texto": "Lees una definición y cinco segundos después la repites sin mirar. Suena el teléfono, contestas, y al volver ya no la recuerdas. La lees otra vez y la unes a un ejemplo de tu vida: esa sí se queda. Duermes. Al día siguiente la recuerdas mejor que anoche. Años después todavía sabes la idea, pero no recuerdas la tarde en que la estudiaste; y andar en bici, que aprendiste de niño sin estudiar, no se te olvidó nunca.",
+    "pregunta": "¿Dónde estaba la definición en los cinco segundos en que la repetías sin mirar? ¿Y dónde está ahora la idea que conservas años después?",
+    "momentos": [
+      {
+        "texto": "Repites la definición cinco segundos después sin mirar.",
+        "pista": "sostenerla, no guardarla"
+      },
+      {
+        "texto": "Contestas el teléfono y se te va.",
+        "pista": "lo que no se repite se pierde"
+      },
+      {
+        "texto": "La unes a un ejemplo tuyo y se queda.",
+        "pista": "unir piezas"
+      },
+      {
+        "texto": "Al día siguiente la recuerdas mejor que anoche.",
+        "pista": "la noche trabaja"
+      },
+      {
+        "texto": "Años después sabes la idea, no la tarde; y la bici no se olvida.",
+        "pista": "dos almacenes, dos vías"
+      }
+    ],
+    "nota": "Cinco momentos. El tren los explica uno por uno; el caso H.M. muestra qué pasa cuando falta la pieza central, y al final volvemos a la escena con cada pieza nombrada."
+  },
+  "fundamentos": {
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Las piezas del mapa se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^15]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Empuja a la neurona a disparar",
+        "etiqueta": "glutamato",
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio. Casi todo este recorrido va por sinapsis de glutamato.[^15]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "La aleja de disparar",
+        "etiqueta": "GABA",
+        "texto": "El [[gaba|GABA]] la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^15]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Cambia cuánto responde",
+        "etiqueta": "noradrenalina",
+        "texto": "No decide por sí sola si la neurona dispara: sube o baja la ganancia con la que responde a lo demás. Es la definición de trabajo de este recorrido, no un término de las fuentes."
+      }
+    ],
+    "regla": {
+      "titulo": "La regla de este recorrido: una sinapsis puede cambiar de fuerza",
+      "texto": "Aquí la novedad no es un freno sino un **ajuste**: si dos neuronas se activan juntas de forma repetida, la sinapsis entre ellas queda más fuerte durante horas o más, y la próxima vez la primera enciende a la segunda con más facilidad.[^10][^5] Un recuerdo es, en esta lectura, un conjunto de sinapsis que quedaron más fuertes juntas.[^5]",
+      "mecanismo": {
+        "ancho": 330,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "sub": "«definición»",
+            "x": 40,
+            "y": 35,
+            "color": "azul"
+          },
+          {
+            "id": "b",
+            "nombre": "B",
+            "sub": "«tu ejemplo»",
+            "letrero": "juntas, repetidas",
+            "x": 160,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "s",
+            "nombre": "A → B",
+            "sub": "más fuerte",
+            "letrero": "la próxima vez, más fácil",
+            "x": 282,
+            "y": 35,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "b",
+            "verbo": "excita",
+            "etiqueta": "glutamato"
+          },
+          {
+            "de": "b",
+            "a": "s",
+            "verbo": "modula",
+            "etiqueta": "potenciada"
+          }
+        ]
+      }
+    },
+    "nota": "El glutamato aparece en la tabla de [[neurotransmisor|neurotransmisores]] ligado a la memoria y el aprendizaje, y la acetilcolina, a la memoria y la alerta; la fuente añade que todavía se discute qué papel exacto tiene cada uno.[^8]",
+    "fuera": "La maquinaria molecular del refuerzo sináptico (receptores NMDA y AMPA, calcio, cinasas, síntesis de proteínas) se nombra en la parada del hipocampo y no se desarrolla: el recorrido necesita que la sinapsis se fortalece, no cómo.[^5]"
+  },
+  "diagrama": {
+    "ancho": 560,
+    "alto": 420,
+    "piezas": [
+      {
+        "id": "experiencia",
+        "nombre": "Lo que vives",
+        "rol": "palabras, lugar",
+        "color": "gris",
+        "x": 64,
+        "y": 200
+      },
+      {
+        "id": "prefrontal",
+        "nombre": "C. prefrontal",
+        "rol": "sostener",
+        "ficha": "corteza_prefrontal",
+        "color": "violeta",
+        "x": 215,
+        "y": 40
+      },
+      {
+        "id": "corteza",
+        "nombre": "Corteza",
+        "rol": "procesa y guarda",
+        "ficha": "corteza_cerebral",
+        "color": "azul",
+        "x": 215,
+        "y": 130
+      },
+      {
+        "id": "entorrinal",
+        "nombre": "C. entorrinal",
+        "rol": "la puerta",
+        "ficha": "corteza_entorrinal",
+        "color": "teja",
+        "x": 370,
+        "y": 130
+      },
+      {
+        "id": "hipocampo",
+        "nombre": "Hipocampo",
+        "rol": "une las piezas",
+        "ficha": "hipocampo",
+        "color": "verde",
+        "x": 492,
+        "y": 130,
+        "principal": true
+      },
+      {
+        "id": "amigdala",
+        "nombre": "Amígdala",
+        "rol": "sube el volumen",
+        "ficha": "amigdala",
+        "color": "carmin",
+        "x": 492,
+        "y": 230
+      },
+      {
+        "id": "mamilares",
+        "nombre": "Mamilares",
+        "rol": "circuito de Papez",
+        "ficha": "cuerpos_mamilares",
+        "color": "ocre",
+        "x": 370,
+        "y": 230
+      },
+      {
+        "id": "noche",
+        "nombre": "Noche",
+        "rol": "reproducción",
+        "color": "oliva",
+        "x": 370,
+        "y": 330
+      },
+      {
+        "id": "estriado",
+        "nombre": "Estriado",
+        "rol": "destrezas, hábitos",
+        "ficha": "ganglios_basales",
+        "color": "pizarra",
+        "x": 215,
+        "y": 300
+      },
+      {
+        "id": "cerebelo",
+        "nombre": "Cerebelo",
+        "rol": "reflejos aprendidos",
+        "ficha": "cerebelo",
+        "color": "turquesa",
+        "x": 215,
+        "y": 385
+      }
+    ],
+    "vias": [
+      {
+        "id": "exp_cor",
+        "de": "experiencia",
+        "a": "corteza",
+        "verbo": "excita",
+        "etiqueta": "los sentidos"
+      },
+      {
+        "id": "cor_pfc",
+        "de": "corteza",
+        "a": "prefrontal",
+        "verbo": "excita",
+        "etiqueta": "sostener"
+      },
+      {
+        "id": "cor_ent",
+        "de": "corteza",
+        "a": "entorrinal",
+        "verbo": "excita",
+        "etiqueta": ""
+      },
+      {
+        "id": "ent_hip",
+        "de": "entorrinal",
+        "a": "hipocampo",
+        "verbo": "excita",
+        "etiqueta": "vía perforante"
+      },
+      {
+        "id": "hip_mam",
+        "de": "hipocampo",
+        "a": "mamilares",
+        "verbo": "excita",
+        "etiqueta": "fórnix"
+      },
+      {
+        "id": "mam_ent",
+        "de": "mamilares",
+        "a": "entorrinal",
+        "verbo": "excita",
+        "etiqueta": "por el cíngulo",
+        "desvio": [
+          -36,
+          0
+        ]
+      },
+      {
+        "id": "amig_hip",
+        "de": "amigdala",
+        "a": "hipocampo",
+        "verbo": "modula",
+        "etiqueta": "emoción"
+      },
+      {
+        "id": "noche_hip",
+        "de": "noche",
+        "a": "hipocampo",
+        "verbo": "modula",
+        "etiqueta": "ondas lentas",
+        "desvio": [
+          -40,
+          0
+        ]
+      },
+      {
+        "id": "hip_cor",
+        "de": "hipocampo",
+        "a": "corteza",
+        "verbo": "excita",
+        "etiqueta": "reproducción",
+        "desvio": [
+          0,
+          -70
+        ]
+      },
+      {
+        "id": "pfc_hip",
+        "de": "prefrontal",
+        "a": "hipocampo",
+        "verbo": "modula",
+        "etiqueta": "control al recordar",
+        "desvio": [
+          60,
+          -40
+        ]
+      },
+      {
+        "id": "exp_est",
+        "de": "experiencia",
+        "a": "estriado",
+        "verbo": "excita",
+        "etiqueta": "hacer"
+      },
+      {
+        "id": "exp_cer",
+        "de": "experiencia",
+        "a": "cerebelo",
+        "verbo": "excita",
+        "etiqueta": ""
+      }
+    ]
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "tres maneras de codificar",
+      "pieza": "experiencia",
+      "lineas": [
+        "**Por el significado.** Codificar es dar forma a lo que entra para guardarlo; puede ser semántico (qué significa), visual (cómo se ve) o acústico (cómo suena), y para material verbal el semántico es el que mejor funciona.[^7] Es el caso que vamos a seguir: una definición.[^7]",
+        "**Con esfuerzo o sin él.** Estudiar es procesamiento con esfuerzo; recordar qué comiste hoy es automático.[^7]",
+        "**Haciendo.** Lo que aprendes con las manos, como andar en bici, entra por otra vía que no pasa por el hipocampo; la veremos al final del tren.[^7][^5]"
+      ],
+      "letreros": [
+        {
+          "pieza": "experiencia",
+          "texto": "una definición, una página, una hora"
+        }
+      ],
+      "pie": "Todo empieza en algo que vives. Hoy: una definición en una página, a las seis de la tarde."
+    },
+    {
+      "id": "via_sentidos",
+      "tipo": "via",
+      "titulo": "De los sentidos a la corteza",
+      "rol": "la memoria sensorial dura segundos",
+      "piezas": [
+        "experiencia"
+      ],
+      "vias": [
+        "exp_cor"
+      ],
+      "lineas": [
+        {
+          "texto": "Lo que ves y oyes queda un instante en la memoria sensorial, hasta un par de segundos, y lo que no importa se descarta.[^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "corteza"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        },
+        "Viaja como excitación: cada enlace empuja al siguiente a disparar.[^15]"
+      ],
+      "pie": "Lo que vives → corteza."
+    },
+    {
+      "id": "prefrontal",
+      "tipo": "estructura",
+      "titulo": "Corteza prefrontal",
+      "rol": "sostener, no guardar",
+      "pieza": "prefrontal",
+      "vias": [
+        "cor_pfc"
+      ],
+      "lineas": [
+        "La memoria a corto plazo retiene información unos 15 a 30 segundos, y cabe poco: siete más o menos dos elementos en la propuesta clásica, cuatro más o menos uno en las medidas más recientes.[^7]",
+        "Repetirla (repaso) es lo que la mantiene y la pasa a largo plazo; el repaso elaborativo, unirla a lo que ya sabes, funciona mejor que repetir.[^7]",
+        "Es un sistema aparte del hipocampo: H.M., sin hipocampos, retenía un número de tres cifras durante minutos mientras lo repetía, y lo perdía en cuanto su atención se iba a otra cosa.[^2][^1]",
+        "En las imágenes cerebrales, codificar activa más la corteza prefrontal izquierda y recuperar, la derecha.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "la repito… la repito…"
+        }
+      ],
+      "fuera": "El modelo de la memoria de trabajo como sistema con varios componentes (bucle fonológico, agenda visoespacial, ejecutivo central): la fuente habla de memoria a corto plazo y de repaso, y con eso basta para el tren.[^7]",
+      "pie": "Nueva estructura: sostiene la definición cinco segundos; no la guarda."
+    },
+    {
+      "id": "via_perforante",
+      "tipo": "via",
+      "titulo": "La vía perforante",
+      "rol": "la corteza le habla al hipocampo",
+      "piezas": [
+        "corteza",
+        "entorrinal"
+      ],
+      "vias": [
+        "cor_ent",
+        "ent_hip"
+      ],
+      "lineas": [
+        {
+          "texto": "Lo que la corteza procesó converge en la [[corteza_entorrinal]], en la cara medial del [[lobulo_temporal|lóbulo temporal]], y de ahí entra al hipocampo por la vía perforante, hasta las células granulares de la [[circunvolucion_dentada|circunvolución dentada]].[^6]",
+          "sinapsis": {
+            "de": [
+              "corteza"
+            ],
+            "a": [
+              "entorrinal"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita"
+          }
+        },
+        {
+          "texto": "Dentro, tres relevos: la circunvolución dentada envía fibras musgosas a las células piramidales de CA3 ([[asta_de_amon|asta de Amón]]), y estas, por las colaterales de Schaffer, a CA1; la salida pasa por el [[subiculo|subículo]] al [[fornix|fórnix]].[^6]",
+          "sinapsis": {
+            "de": [
+              "entorrinal"
+            ],
+            "a": [
+              "hipocampo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamato · excita · tres relevos"
+          }
+        }
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "e",
+            "nombre": "Entorrinal",
+            "sub": "vía perforante",
+            "x": 70,
+            "y": 35,
+            "color": "teja"
+          },
+          {
+            "id": "g",
+            "nombre": "C. dentada",
+            "sub": "granulares",
+            "letrero": "entra",
+            "x": 210,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "c3",
+            "nombre": "CA3",
+            "sub": "fibras musgosas",
+            "x": 340,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "c1",
+            "nombre": "CA1",
+            "sub": "col. de Schaffer",
+            "letrero": "sale al subículo y al fórnix",
+            "x": 470,
+            "y": 35,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "e",
+            "a": "g",
+            "verbo": "excita",
+            "etiqueta": ""
+          },
+          {
+            "de": "g",
+            "a": "c3",
+            "verbo": "excita",
+            "etiqueta": ""
+          },
+          {
+            "de": "c3",
+            "a": "c1",
+            "verbo": "excita",
+            "etiqueta": ""
+          }
+        ]
+      },
+      "llano": "La corteza no guarda sola lo nuevo: se lo manda al hipocampo por una sola puerta, la entorrinal. Si esa puerta falta, la definición nunca llega.",
+      "pie": "Corteza → entorrinal → hipocampo (dentada → CA3 → CA1)."
+    },
+    {
+      "id": "hipocampo",
+      "tipo": "estructura",
+      "titulo": "Hipocampo",
+      "rol": "une qué, dónde y cuándo",
+      "pieza": "hipocampo",
+      "base": "hipocampo",
+      "estado": [
+        {
+          "id": "h1",
+          "texto": "Recibe por la corteza entorrinal lo que la corteza ya procesó: la definición, la página, la hora.[^6]"
+        },
+        {
+          "id": "h2",
+          "texto": "Une esas piezas en un recuerdo nuevo de hechos y sucesos (memoria declarativa): qué, dónde, cuándo.[^5][^7]"
+        },
+        {
+          "id": "h3",
+          "texto": "Hace falta para formar el recuerdo, no para guardarlo: con el tiempo el recuerdo vivirá en otra parte.[^5]"
+        }
+      ],
+      "lineas": [
+        "El [[lobulo_temporal|lóbulo temporal]] medial, con el hipocampo, participa en las [[memoria|memorias]] de hechos y sucesos, el «saber qué»; las destrezas, el «saber cómo», van por otro sistema.[^5]",
+        "Antes de H.M. se pensaba que la memoria estaba repartida por toda la corteza: Lashley lesionó la corteza de ratas entrenadas en un laberinto y no encontró dónde estaba el rastro; seguían resolviéndolo.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "definición + página + hora"
+        }
+      ],
+      "pie": "Primero la base sola: el hipocampo con lo que le llegó."
+    },
+    {
+      "id": "hipocampo_ltp",
+      "tipo": "estructura",
+      "titulo": "Hipocampo: la sinapsis se refuerza",
+      "rol": "cómo se graba",
+      "pieza": "hipocampo",
+      "base": "hipocampo",
+      "vias": [
+        "ent_hip"
+      ],
+      "lineas": [
+        "En 1973, en conejos, unos trenes breves de estímulos a la vía perforante dejaron las respuestas de las células granulares de la circunvolución dentada potenciadas durante horas: la [[potenciacion_a_largo_plazo|potenciación a largo plazo]].[^10]",
+        "El mecanismo propuesto: el receptor NMDA del glutamato está tapado por magnesio; cuando la neurona ya está activa, el magnesio sale, entra calcio y este activa cinasas que ponen más receptores AMPA en la sinapsis; así la sinapsis queda más fuerte, sobre todo entre CA3 y CA1.[^5]",
+        "Bloquear ese receptor con AP5 impide la potenciación en el hipocampo y, en ratas, impide aprender dónde está una plataforma oculta, pero no distinguir dos estímulos visuales: la potenciación sostiene algunas formas de aprendizaje, no todas.[^11]"
+      ],
+      "efecto": [
+        {
+          "id": "h2",
+          "texto": "Las sinapsis que trajeron juntas «la definición» y «tu ejemplo» quedaron más fuertes: así se graba la unión.[^10][^5]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "juntas, repetidas: más fuerte"
+        }
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 120,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "«Definición»",
+            "sub": "entorrinal",
+            "x": 80,
+            "y": 30,
+            "color": "teja"
+          },
+          {
+            "id": "b",
+            "nombre": "«Tu ejemplo»",
+            "sub": "entorrinal",
+            "x": 80,
+            "y": 95,
+            "color": "azul"
+          },
+          {
+            "id": "h",
+            "nombre": "Neurona del hipocampo",
+            "sub": "ya activa: NMDA sin magnesio",
+            "letrero": "entra calcio: la sinapsis crece",
+            "x": 330,
+            "y": 62,
+            "color": "verde"
+          },
+          {
+            "id": "r",
+            "nombre": "Recuerdo",
+            "sub": "la unión",
+            "letrero": "la próxima vez basta una",
+            "x": 530,
+            "y": 62,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "h",
+            "verbo": "excita",
+            "etiqueta": "a la vez"
+          },
+          {
+            "de": "b",
+            "a": "h",
+            "verbo": "excita",
+            "etiqueta": "a la vez"
+          },
+          {
+            "de": "h",
+            "a": "r",
+            "verbo": "modula",
+            "etiqueta": "potenciada"
+          }
+        ]
+      },
+      "llano": "Unir la definición a un ejemplo tuyo funciona porque las dos señales llegan juntas a las mismas neuronas, y lo que llega junto y repetido deja la sinapsis más fuerte. Recordar es que la próxima vez se enciendan más fácil.",
+      "fuera": "El resto de la maquinaria molecular (síntesis de proteínas, cambios estructurales) que diferencia la memoria de horas de la de años: la fuente la nombra y este recorrido se queda en que la sinapsis se fortalece.[^5]",
+      "pie": "Recuperamos el estado de la base y lo modificamos encima."
+    },
+    {
+      "id": "amigdala",
+      "tipo": "estructura",
+      "titulo": "Amígdala",
+      "rol": "lo emocional se graba más hondo",
+      "pieza": "amigdala",
+      "base": "hipocampo",
+      "vias": [
+        "amig_hip"
+      ],
+      "lineas": [
+        "Si el momento tuvo emoción, la amígdala facilita que se codifique más hondo; por eso los sucesos emocionales se recuerdan mejor, y bajo estrés el cerebro libera más glutamato, lo que ayuda a recordar lo estresante.[^8]",
+        "Es otro sistema de memoria: la amígdala se ocupa de las memorias emocionales, como el miedo aprendido.[^5]",
+        "Las memorias «de flash», esos recuerdos nítidos de dónde estabas cuando ocurrió algo importante, salen de aquí; y aun así pueden ser inexactas: la memoria no es una grabación.[^8]"
+      ],
+      "nuevas": [
+        {
+          "id": "h4",
+          "texto": "Si el momento tuvo emoción, la amígdala sube el volumen de la grabación.[^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "esto importa: más fuerte"
+        }
+      ],
+      "pie": "Nueva pieza: no guarda la definición, sube el volumen. El recorrido del miedo cuenta el resto."
+    },
+    {
+      "id": "mamilares",
+      "tipo": "estructura",
+      "titulo": "Cuerpos mamilares y tálamo anterior",
+      "rol": "el circuito de Papez",
+      "pieza": "mamilares",
+      "base": "hipocampo",
+      "vias": [
+        "hip_mam",
+        "mam_ent"
+      ],
+      "lineas": [
+        "La salida del hipocampo viaja por el fórnix; su rama poscomisural llega a los [[cuerpos_mamilares]] del [[hipotalamo]] y al núcleo anterior del [[talamo]], que proyecta a la [[circunvolucion_cingulada|corteza cingulada]], y esta vuelve a la entorrinal: el [[circuito_de_papez|circuito de Papez]], que se propuso para la emoción y hoy se entiende sobre todo como parte del sistema de memoria.[^6]",
+        "En el síndrome de Korsakoff, por alcoholismo y falta de tiamina, los cuerpos mamilares se destruyen y los pacientes tienen una dificultad profunda para formar recuerdos nuevos: el bucle importa, no solo el hipocampo.[^6]"
+      ],
+      "nuevas": [
+        {
+          "id": "h5",
+          "texto": "Su salida por el fórnix a los cuerpos mamilares y el tálamo anterior también hace falta: sin ellos (Korsakoff) tampoco se forman recuerdos nuevos.[^6]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "mamilares",
+          "texto": "el bucle se cierra"
+        }
+      ],
+      "fuera": "La [[circunvolucion_cingulada|corteza cingulada]], que cierra el bucle entre el tálamo anterior y la entorrinal, no se dibuja: la flecha del tálamo a la entorrinal la resume.[^6]",
+      "pie": "La salida del hipocampo da una vuelta y regresa."
+    },
+    {
+      "id": "noche",
+      "tipo": "estructura",
+      "titulo": "Noche",
+      "rol": "la reproducción en ondas lentas",
+      "pieza": "noche",
+      "base": "hipocampo",
+      "mantener": [
+        "corteza"
+      ],
+      "vias": [
+        "noche_hip",
+        "hip_cor"
+      ],
+      "lineas": [
+        "Dormir después de aprender mejora lo aprendido: el sueño de ondas lentas tras una tarea mejora el rendimiento en ella y parece esencial para formar bien la memoria; estudiar toda la noche puede ser contraproducente.[^14]",
+        "La hipótesis de la consolidación activa: las oscilaciones lentas del sueño profundo hacen que el hipocampo reactive una y otra vez lo que codificó de día, y junto con los husos talamocorticales eso va redistribuyendo el recuerdo hacia la corteza; el sueño REM que sigue podría estabilizar lo transformado.[^13]",
+        "Otra hipótesis, la de la homeostasis sináptica, propone que en el sueño de ondas lentas las sinapsis se rebajan en conjunto para no saturarse; las dos se discuten.[^13]"
+      ],
+      "nuevas": [
+        {
+          "id": "h6",
+          "texto": "De noche reproduce lo del día y se lo va pasando a la corteza.[^13]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "noche",
+          "texto": "repite, repite, repite"
+        }
+      ],
+      "llano": "Al día siguiente recuerdas mejor que anoche porque el hipocampo pasó la noche repitiéndole la lección a la corteza. El recorrido del sueño cuenta cómo se encienden esas ondas lentas.",
+      "pie": "No es una estructura sino un estado; modifica el estado de la base."
+    },
+    {
+      "id": "corteza_almacen",
+      "tipo": "estructura",
+      "titulo": "Corteza, otra vez",
+      "rol": "el almacén final",
+      "pieza": "corteza",
+      "base": "hipocampo",
+      "mantener": [
+        "hipocampo"
+      ],
+      "vias": [
+        "hip_cor"
+      ],
+      "lineas": [
+        "Según el modelo estándar de consolidación de sistemas, el hipocampo es un almacén temporal: con el tiempo el recuerdo se reorganiza y pasa a depender de redes corticales distribuidas, cada vez más independientes del hipocampo.[^12]",
+        "La prueba clásica es la amnesia retrógrada graduada: tras una lesión del lóbulo temporal medial se pierden más los recuerdos recientes que los remotos.[^12] H.M. recordaba y reconocía lo de antes de su operación, así que el lóbulo temporal medial no es el depósito final.[^2]",
+        "El modelo tiene competencia: la teoría de las trazas múltiples sostiene que el hipocampo sigue haciendo falta siempre para recuperar los recuerdos episódicos detallados.[^12]"
+      ],
+      "efecto": [
+        {
+          "id": "h3",
+          "texto": "Semanas o años después, el recuerdo vive en la corteza y ya no lo necesita para recuperarlo (modelo estándar; discutido para los recuerdos episódicos detallados).[^12]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "corteza",
+          "texto": "años después: aquí"
+        }
+      ],
+      "llano": "Años después sabes la idea pero no la tarde: la idea pasó a la corteza; el detalle de aquella tarde, que dependía del hipocampo, se diluyó.",
+      "pie": "Final de la vía del «saber qué»: el estado de la base, ya sin el recuerdo dentro."
+    },
+    {
+      "id": "via_hacer",
+      "tipo": "via",
+      "titulo": "Otra vía: saber hacer",
+      "rol": "no pasa por el hipocampo",
+      "piezas": [
+        "experiencia"
+      ],
+      "vias": [
+        "exp_est",
+        "exp_cer"
+      ],
+      "lineas": [
+        {
+          "texto": "La memoria no declarativa (implícita) es la que no se puede contar pero se nota al hacer: destrezas y hábitos, condicionamiento, priming, habituación.[^5][^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "estriado"
+            ],
+            "verbo": "excita",
+            "etiqueta": "hacer · repetir"
+          }
+        },
+        {
+          "texto": "Montar en bici o conducir son memoria procedimental; que la palabra «plato» te venga antes tras leer sobre un picnic es priming.[^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "cerebelo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "estímulo + respuesta"
+          }
+        }
+      ],
+      "llano": "Hay dos entradas desde lo que vives: una va al hipocampo y produce recuerdos que puedes contar; otra va al estriado y al cerebelo y produce cosas que sabes hacer sin poder contarlas.",
+      "pie": "Lo que vives → estriado y cerebelo: la vía del «saber cómo»."
+    },
+    {
+      "id": "estriado",
+      "tipo": "estructura",
+      "titulo": "Estriado",
+      "rol": "destrezas y hábitos",
+      "pieza": "estriado",
+      "lineas": [
+        "El estriado de los [[ganglios_basales]] participa en las memorias de destrezas y hábitos.[^5]",
+        "H.M. aprendió destrezas nuevas después de su operación y mejoró de un día para otro, pero no sabía que las tenía.[^5][^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "estriado",
+          "texto": "las manos ya saben"
+        }
+      ],
+      "pie": "Nueva estructura, por la otra vía. El recorrido de la recompensa muestra cómo se forma un hábito."
+    },
+    {
+      "id": "cerebelo",
+      "tipo": "estructura",
+      "titulo": "Cerebelo",
+      "rol": "reflejos aprendidos",
+      "pieza": "cerebelo",
+      "mantener": [
+        "estriado"
+      ],
+      "lineas": [
+        "El [[cerebelo]] participa en formas simples de aprendizaje asociativo: conejos con el cerebelo dañado no aprenden el parpadeo condicionado a un tono.[^5][^8]",
+        "Es parte de la memoria implícita: aprendizaje motor, condicionamiento clásico, procedimientos.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "cerebelo",
+          "texto": "tono → parpadeo"
+        }
+      ],
+      "pie": "Se añade al estriado; no se modifican entre sí. El sistema «control cerebeloso del movimiento» cuenta cómo ajusta."
+    },
+    {
+      "id": "via_recuperar",
+      "tipo": "via",
+      "titulo": "Recuperar",
+      "rol": "evocar, reconocer, reaprender",
+      "piezas": [
+        "corteza",
+        "prefrontal"
+      ],
+      "vias": [
+        "cor_pfc",
+        "pfc_hip"
+      ],
+      "lineas": [
+        {
+          "texto": "Recuperar es traer la información a la conciencia, de tres maneras: evocar sin pistas (un examen de desarrollo), reconocer entre opciones (uno de opción múltiple) o reaprender, que es más rápido que la primera vez.[^7]",
+          "sinapsis": {
+            "de": [
+              "corteza"
+            ],
+            "a": [
+              "prefrontal"
+            ],
+            "verbo": "excita",
+            "etiqueta": "la pista despierta la red"
+          }
+        },
+        {
+          "texto": "Se olvida mucho y pronto: según la curva de Ebbinghaus, a los 20 minutos se ha perdido la mitad de lo memorizado, y a veces lo que no se recuerda es que nunca se codificó.[^9]",
+          "sinapsis": {
+            "de": [
+              "prefrontal"
+            ],
+            "a": [
+              "hipocampo"
+            ],
+            "verbo": "modula",
+            "etiqueta": "control: no volver a codificar lo ya sabido"
+          }
+        },
+        "Al recuperar un recuerdo remoto con éxito, la corteza prefrontal parece integrar lo que guardan distintos módulos corticales y ejercer un control de arriba abajo sobre el hipocampo, limitando que vuelva a codificar lo redundante.[^12]"
+      ],
+      "llano": "Un examen de opción múltiple pregunta si reconoces; uno de desarrollo, si evocas. Estudiar con ejemplos tuyos prepara los dos, porque deja más caminos hacia la misma red.",
+      "pie": "Corteza → prefrontal, prefrontal → hipocampo: recuperar también es un circuito."
+    }
+  ],
+  "caso": {
+    "titulo": "El hombre que vivía en el presente",
+    "subtitulo": "el paciente H.M.",
+    "parrafos": [
+      "En 1953, para tratar unas crisis epilépticas que ningún fármaco controlaba, un cirujano le extirpó a H.M., de 27 años, los dos lóbulos temporales mediales en una operación que él mismo calificó de francamente experimental: la formación del hipocampo, la mayor parte de la amígdala y la corteza entorrinal, en unos 8 cm desde la punta del lóbulo según el informe quirúrgico.[^1] Las resonancias posteriores midieron algo más de 5 cm, con la parte posterior de la [[circunvolucion_parahipocampal|circunvolución parahipocampal]] conservada, y el estudio de su cerebro tras morir, en 2014, encontró tejido del hipocampo conservado por detrás de la lesión, casi nada de corteza entorrinal y una pequeña lesión frontal izquierda.[^2][^4]",
+      "Desde la operación no pudo recordar lo que le ocurría: no reconocía a quien había conocido el día anterior y releía la misma revista como nueva.[^1][^9] Tenía además amnesia retrógrada parcial, de unos tres años antes de la operación en los primeros informes y de hasta once años en los estudios posteriores; sus recuerdos de infancia, su inteligencia y su personalidad estaban intactos.[^1][^3]",
+      "Retenía un número de tres cifras durante minutos mientras lo repetía y lo perdía al distraerse.[^1] Aprendió a dibujar mirando un espejo: mejoró a lo largo de tres días sin recordar haber practicado nunca, y con los años mostró aprendizaje perceptivo y priming, pero casi ninguna palabra ni nombre nuevos.[^2][^3]",
+      "En la misma serie de pacientes, la pérdida de memoria apareció solo cuando la extirpación bilateral incluía el hipocampo; quitar solo el uncus y la amígdala no la produjo.[^1]"
+    ],
+    "pregunta": "Si el hipocampo fuera el lugar donde se guardan los recuerdos, ¿qué debería haber pasado con los recuerdos de infancia de H.M.? ¿Y con su capacidad de aprender a dibujar frente a un espejo?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "Sus recuerdos antiguos siguieron ahí: el hipocampo hace falta para **formar** recuerdos nuevos de hechos y sucesos, no para guardarlos; el almacén final está en otra parte, la corteza.[^5][^2]",
+        "Aprendió destrezas sin saberlo: hay más de un sistema de memoria, y el del «saber cómo» no pasa por el hipocampo.[^2][^5] Y retenía tres cifras mientras las repetía: la memoria inmediata es otro sistema más.[^2]",
+        "La memoria resultó ser una función cerebral propia, separable de la percepción y de la inteligencia, con una región que la sostiene.[^2] Casi todo este tren está en la biografía de una sola persona.[^2]"
+      ]
+    },
+    "apagar": [
+      "hipocampo",
+      "entorrinal",
+      "amigdala"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Amnesias",
+    "subtitulo": "cuando falta una pieza del circuito",
+    "parrafos": [
+      "La amnesia anterógrada es la incapacidad de formar recuerdos nuevos, con los anteriores conservados; suele deberse a un traumatismo y suele afectar al hipocampo, con lo que falla la consolidación.[^9] La retrógrada es perder recuerdos de antes del daño, sobre todo episódicos.[^9]",
+      "El síndrome de Korsakoff, por alcoholismo y falta de tiamina, destruye los cuerpos mamilares y produce la misma dificultad profunda para formar recuerdos nuevos.[^6]",
+      "Olvidar no siempre es perder: a veces el detalle nunca se codificó (pocos saben qué hay exactamente en una moneda), y a veces la traza se desvanece con el tiempo.[^9]"
+    ],
+    "sintomas": [
+      {
+        "texto": "No recuerda a quien conoció ayer",
+        "pieza": "hipocampo",
+        "etiqueta": "no se forma el recuerdo nuevo"
+      },
+      {
+        "texto": "Recuerda su infancia con detalle",
+        "pieza": "corteza",
+        "etiqueta": "el almacén final estaba intacto"
+      },
+      {
+        "texto": "Mejora en una destreza sin saber que practicó",
+        "pieza": "estriado",
+        "etiqueta": "la vía del «saber cómo»"
+      },
+      {
+        "texto": "Repite un número mientras no se distraiga",
+        "pieza": "prefrontal",
+        "etiqueta": "memoria inmediata intacta"
+      },
+      {
+        "texto": "Alcoholismo y falta de tiamina: tampoco forma recuerdos",
+        "pieza": "mamilares",
+        "etiqueta": "el bucle roto"
+      },
+      {
+        "texto": "Recuerda el día del atentado, pero con errores",
+        "pieza": "amigdala",
+        "etiqueta": "emoción: más fuerte, no más exacto"
+      }
+    ],
+    "nota": "Síntomas tomados de OpenStax Psychology 2e §8.3, Neuroscience Online sección 4 capítulo 5 y Squire 2009; la asignación a piezas es la lectura didáctica de este recorrido, salvo en H.M. y Korsakoff, donde las fuentes la hacen explícita.",
+    "fuera": "La enfermedad de Alzheimer, que empieza por el lóbulo temporal medial y es la causa más frecuente de amnesia en la vejez: Neuroscience Online le dedica el capítulo 10 de la sección 4 y merece su propio recorrido. También los falsos recuerdos y la sugestión, que la fuente trata y que cambian cómo se evalúa un testimonio.[^8][^9]"
+  },
+  "vuelta": {
+    "titulo": "Los mismos cinco momentos, ahora con nombre",
+    "texto": "Esto es lo que vale la pena llevarse: recordar no es grabar en un solo sitio. Es sostener (prefrontal), unir (hipocampo), repetir de noche (hipocampo → corteza) y, al final, guardar en la corteza; y aparte, una vía entera para lo que se sabe hacer sin poder contarlo.",
+    "pregunta": "Diseña una forma de estudiar la próxima definición que use al menos tres piezas del tren, y di qué parte del examen (desarrollo u opción múltiple) prepara cada una.",
+    "momentos": [
+      {
+        "texto": "Repites la definición cinco segundos después sin mirar.",
+        "pieza": "prefrontal",
+        "etiqueta": "corteza prefrontal: memoria a corto plazo, 15 a 30 s"
+      },
+      {
+        "texto": "Contestas el teléfono y se te va.",
+        "pieza": "prefrontal",
+        "etiqueta": "sin repaso, no pasa al hipocampo"
+      },
+      {
+        "texto": "La unes a un ejemplo tuyo y se queda.",
+        "pieza": "hipocampo",
+        "etiqueta": "entorrinal → hipocampo: sinapsis reforzadas juntas"
+      },
+      {
+        "texto": "Al día siguiente la recuerdas mejor que anoche.",
+        "pieza": "noche",
+        "etiqueta": "ondas lentas: el hipocampo se la repite a la corteza"
+      },
+      {
+        "texto": "Años después sabes la idea, no la tarde; y la bici no se olvida.",
+        "pieza": "corteza",
+        "etiqueta": "corteza (almacén final) · estriado y cerebelo (saber cómo)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "H.M. conservó los recuerdos de su infancia tras perder los dos hipocampos. ¿Qué nos dice eso?",
+      "pieza": "corteza",
+      "opciones": [
+        {
+          "texto": "Que el hipocampo guarda los recuerdos y los de infancia estaban en el que le quedó.",
+          "correcta": false,
+          "porque": "La extirpación fue bilateral, y la pérdida de memoria apareció precisamente cuando el hipocampo se quitaba en los dos lados.[^1]"
+        },
+        {
+          "texto": "Que el hipocampo hace falta para formar recuerdos nuevos, pero el almacén final está en la corteza.",
+          "correcta": true,
+          "porque": "Es la lección central del caso: el lóbulo temporal medial no es el depósito permanente; los recuerdos se consolidan en la corteza con el tiempo.[^2][^5]"
+        },
+        {
+          "texto": "Que los recuerdos de infancia no son verdaderos recuerdos.",
+          "correcta": false,
+          "porque": "Son recuerdos remotos; que se parezcan más a hechos sabidos que a episodios vividos es justo lo que predice la consolidación hacia la corteza.[^3][^12]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Por qué unir una definición a un ejemplo de tu vida hace que se quede?",
+      "pieza": "hipocampo",
+      "opciones": [
+        {
+          "texto": "Porque el ejemplo es más corto que la definición.",
+          "correcta": false,
+          "porque": "No es cuestión de longitud: es la codificación semántica y el repaso elaborativo lo que funciona mejor que repetir.[^7]"
+        },
+        {
+          "texto": "Porque las dos señales llegan juntas y repetidas a las mismas neuronas del hipocampo, y las sinapsis que se activan juntas quedan más fuertes.",
+          "correcta": true,
+          "porque": "Es la potenciación a largo plazo: lo que llega junto y repetido deja la sinapsis más fuerte durante horas o más, y la próxima vez una señal basta para encender la otra.[^10][^5]"
+        },
+        {
+          "texto": "Porque la amígdala graba todo lo personal.",
+          "correcta": false,
+          "porque": "La amígdala sube el volumen cuando hay emoción, pero la unión de las piezas la hace el hipocampo.[^8][^5]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "H.M. mejoró día a día dibujando frente a un espejo sin recordar haber practicado. ¿Qué pieza lo explica?",
+      "pieza": "estriado",
+      "opciones": [
+        {
+          "texto": "Un hipocampo parcialmente conservado.",
+          "correcta": false,
+          "porque": "Quedó tejido del hipocampo por detrás de la lesión, pero no le sirvió para recordar haber practicado; la destreza va por otro sistema.[^4][^2]"
+        },
+        {
+          "texto": "La vía del «saber cómo»: estriado y cerebelo, que no pasa por el hipocampo.",
+          "correcta": true,
+          "porque": "La memoria no declarativa (destrezas, hábitos, condicionamiento) depende del estriado y el cerebelo, y H.M. la tenía intacta.[^5][^2]"
+        },
+        {
+          "texto": "La corteza prefrontal, que retenía el dibujo entre sesión y sesión.",
+          "correcta": false,
+          "porque": "La prefrontal sostiene información unos segundos mientras se repite; la mejora de H.M. se mantuvo entre días.[^7][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Un paciente con síndrome de Korsakoff tiene los hipocampos intactos y aun así no forma recuerdos nuevos. ¿Por qué?",
+      "pieza": "mamilares",
+      "opciones": [
+        {
+          "texto": "Porque el alcohol borró la corteza.",
+          "correcta": false,
+          "porque": "Lo que se destruye en Korsakoff, por falta de tiamina, son los cuerpos mamilares.[^6]"
+        },
+        {
+          "texto": "Porque la salida del hipocampo por el fórnix a los cuerpos mamilares y el tálamo anterior forma parte del circuito, y sin ella el bucle no se cierra.",
+          "correcta": true,
+          "porque": "Los cuerpos mamilares destruidos producen la misma dificultad profunda para formar recuerdos nuevos: el circuito de Papez importa, no solo el hipocampo.[^6]"
+        },
+        {
+          "texto": "Porque sin tiamina no se produce glutamato.",
+          "correcta": false,
+          "porque": "Las fuentes de este recorrido no dicen eso; sitúan el daño en los cuerpos mamilares.[^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Por qué recuerdas mejor la definición al día siguiente que la noche anterior, si no la volviste a estudiar?",
+      "pieza": "noche",
+      "opciones": [
+        {
+          "texto": "Porque de noche la corteza descansa y por la mañana tiene más energía.",
+          "correcta": false,
+          "porque": "La fuente sobre por qué dormimos dice que la idea de ahorrar energía tiene poco apoyo; lo que sí está medido es el efecto del sueño de ondas lentas sobre lo aprendido.[^14]"
+        },
+        {
+          "texto": "Porque en el sueño de ondas lentas el hipocampo reactiva lo codificado y lo redistribuye hacia la corteza.",
+          "correcta": true,
+          "porque": "Es la consolidación activa de sistemas: oscilaciones lentas, husos y reactivación del hipocampo que pasa el recuerdo a la corteza.[^13][^14]"
+        },
+        {
+          "texto": "Porque al soñar se inventan recuerdos nuevos.",
+          "correcta": false,
+          "porque": "El REM podría estabilizar lo transformado, pero la reactivación que redistribuye el recuerdo se asocia al sueño de ondas lentas.[^13]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Un compañero estudia leyendo diez veces la misma página la noche antes, sin dormir. Con el tren, dile qué piezas está usando bien, cuáles mal, y qué cambiarías.",
+      "respuesta": "Una respuesta posible: repetir diez veces sostiene la información en la memoria a corto plazo y algo pasa al hipocampo, pero repetir sin unir (repaso de mantenimiento) codifica peor que relacionarlo con lo que ya sabe.[^7] Sin dormir, se salta la reactivación en ondas lentas que pasa lo aprendido a la corteza; la fuente dice que estudiar toda la noche puede ser contraproducente.[^13][^14] Cambiaría: leer menos veces, unir cada idea a un ejemplo propio (repaso elaborativo), dormir, y probarse al día siguiente evocando sin mirar, que es la forma de recuperación que pide un examen de desarrollo.[^7]"
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Scoville WB, Milner B. Loss of recent memory after bilateral hippocampal lesions. Journal of Neurology, Neurosurgery and Psychiatry",
+      "edicion": "1957;20(1)",
+      "paginas": "11-21",
+      "doi": "10.1136/jnnp.20.1.11"
+    },
+    {
+      "obra": "Squire LR. The legacy of patient H.M. for neuroscience. Neuron",
+      "edicion": "2009;61(1)",
+      "paginas": "6-9",
+      "doi": "10.1016/j.neuron.2008.12.023"
+    },
+    {
+      "obra": "Corkin S. What's new with the amnesic patient H.M.? Nature Reviews Neuroscience",
+      "edicion": "2002;3(2)",
+      "paginas": "153-160",
+      "doi": "10.1038/nrn726"
+    },
+    {
+      "obra": "Annese J, Schenker-Ahmed NM, Bartsch H, et al. Postmortem examination of patient H.M.'s brain based on histological sectioning and digital 3D reconstruction. Nature Communications",
+      "edicion": "2014;5",
+      "paginas": "artículo 3122",
+      "doi": "10.1038/ncomms4122"
+    },
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.3, 5.4, 5.6 y 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §8.1 How Memory Functions",
+      "paginas": "apartados Encoding, Storage, Retrieval",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §8.2 Parts of the Brain Involved with Memory",
+      "paginas": "apartados The Engram, The Amygdala, The Hippocampus, The Cerebellum and Prefrontal Cortex, Neurotransmitters",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §8.3 Problems with Memory",
+      "paginas": "apartados Amnesia, Forgetting",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+    },
+    {
+      "obra": "Bliss TVP, Lømo T. Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. Journal of Physiology",
+      "edicion": "1973;232(2)",
+      "paginas": "331-356",
+      "doi": "10.1113/jphysiol.1973.sp010273"
+    },
+    {
+      "obra": "Morris RGM, Anderson E, Lynch GS, Baudry M. Selective impairment of learning and blockade of long-term potentiation by an N-methyl-D-aspartate receptor antagonist, AP5. Nature",
+      "edicion": "1986;319(6056)",
+      "paginas": "774-776",
+      "doi": "10.1038/319774a0"
+    },
+    {
+      "obra": "Frankland PW, Bontempi B. The organization of recent and remote memories. Nature Reviews Neuroscience",
+      "edicion": "2005;6(2)",
+      "paginas": "119-130",
+      "doi": "10.1038/nrn1607"
+    },
+    {
+      "obra": "Rasch B, Born J. About sleep's role in memory. Physiological Reviews",
+      "edicion": "2013;93(2)",
+      "paginas": "681-766",
+      "doi": "10.1152/physrev.00032.2012"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §4.2 Sleep and Why We Sleep",
+      "paginas": "apartado Why Do We Sleep?",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-2-sleep-and-why-we-sleep"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §12.5 Communication Between Neurons",
+      "paginas": "apartados Graded Potentials y Synapses",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador"
+}

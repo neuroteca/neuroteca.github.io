@@ -1,0 +1,53 @@
+{
+  "id": "corteza_premotora",
+  "tipo": "estructura",
+  "nombre": "Corteza premotora y área motora suplementaria",
+  "termino_latin": "",
+  "sinonimos": [
+    "área 6 de Brodmann",
+    "área motora suplementaria",
+    "AMS"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Franja de corteza del [[lobulo_frontal]] justo delante de la [[corteza_motora_primaria]]: la premotora, más lateral, y el área motora suplementaria, más medial y superior.[^2] Ocupa la parte posterior de las [[circunvolucion|circunvoluciones]] frontales superior y media, que Z-Anatomy modela enteras y sin separar esta zona; por eso en la lámina queda pintada con la [[corteza_prefrontal]].[^4]"
+  ],
+  "fisiologia": [
+    "La premotora selecciona el plan motor apropiado para el movimiento voluntario, mientras la motora primaria lo ejecuta; sus neuronas de «disposición motora» disparan durante la espera, antes de la señal de ir.[^1][^2] Algunas, las neuronas espejo, responden tanto cuando el animal hace una acción como cuando ve u oye a otro hacerla.[^1] Su estimulación produce posturas más complejas que la de la motora primaria, y proyecta tanto a esta como directamente a la [[medula_espinal]].[^1]",
+    "El área motora suplementaria programa secuencias complejas de movimientos y coordina los movimientos de los dos lados del cuerpo; elige los movimientos a partir de secuencias recordadas, mientras la premotora los elige con claves visuales.[^1][^2] Se activa también al ensayar mentalmente una secuencia, cuando la motora primaria calla.[^1] Delante quedan los campos oculares frontales, que mueven los ojos hacia un estímulo.[^2][^3]"
+  ],
+  "vistazo": {
+    "que_hace": "Prepara el movimiento antes de que ocurra: la premotora elige el plan según lo que se ve y el área motora suplementaria programa las secuencias aprendidas y coordina las dos manos.[^1][^2]",
+    "conexiones": "Recibe de otras áreas corticales y, por el tálamo, del cerebelo y los ganglios basales; envía a la motora primaria y directamente a la médula espinal.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Knierim J. Motor Cortex. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 3",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§3.2 a 3.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §14.3 Motor Responses",
+      "paginas": "apartados Cortical Responses, Descending Pathways y Extrapyramidal Controls",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.2 The Mental Status Exam",
+      "paginas": "apartados The Cerebrum, Orientation and Memory, Language and Speech, Sensorium, Judgment and Abstract Reasoning",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

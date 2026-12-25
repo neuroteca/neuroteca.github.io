@@ -1,0 +1,80 @@
+{
+  "id": "nucleo_central_amigdala",
+  "tipo": "estructura",
+  "nombre": "Núcleo central de la amígdala",
+  "termino_latin": "Nuclei centromediales amygdalae",
+  "sinonimos": [
+    "CeA",
+    "núcleo central",
+    "grupo centromedial de la amígdala"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Núcleo de la parte medial de la [[amigdala|amígdala]], del grupo centromedial de la TA2, que recibe de los [[nucleos_basolaterales]] y es la salida principal del complejo hacia el [[hipotalamo]] y el [[tronco_encefalico]].[^8][^2] Sus fibras salen por la vía amigdalófuga ventral y por la estría terminal.[^1][^6] Queda fuera de esta ficha el núcleo del lecho de la estría terminal, que la TA2 agrupa con él en la amígdala extendida y que no tiene ficha todavía.[^8]"
+  ],
+  "fisiologia": [
+    "Produce los componentes autónomos y conductuales de la emoción: cambia la frecuencia cardíaca, la presión arterial y la respiración por sus salidas al hipotálamo lateral y al tronco encefálico.[^1] En el miedo, su salida al hipotálamo enciende por el haz prosencefálico medial la respuesta simpática de lucha o huida y la liberación de hormonas del estrés; su salida a la sustancia gris periacueductal del [[mesencefalo]] produce la inmovilidad.[^7][^2]",
+    "Esa salida es inhibidora: sus neuronas gabaérgicas frenan a las interneuronas de la sustancia gris periacueductal ventrolateral, con lo que se desinhiben las neuronas glutamatérgicas que mandan al bulbo la orden de quedarse quieto; «frenar a un freno» enciende la conducta.[^3] Por la vía amigdalófuga ventral llega también a las cortezas cingulada, orbitofrontal y prefrontal, y aporta la percepción consciente de la emoción.[^1]",
+    "Tiene un freno cortical: cuando se estimula la corteza prefrontal medial, sus neuronas de salida responden menos a la entrada basolateral, porque la prefrontal activa a las [[celulas_intercaladas]], gabaérgicas, que lo inhiben; destruir esas células hace volver el miedo ya extinguido.[^4][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "Es la salida de la amígdala: convierte el peligro detectado en pulso, presión, hormonas e inmovilidad.[^1][^2]",
+    "si_falla": "Sin él, el estímulo condicionado no produce las respuestas de miedo; si pierde el freno de las células intercaladas, el miedo extinguido vuelve.[^2][^5]",
+    "conexiones": "Recibe de los núcleos basolaterales; envía al hipotálamo lateral, al tronco encefálico y a la sustancia gris periacueductal, y a las cortezas cingulada y prefrontal.[^1][^2][^3]",
+    "neurotransmisores": "Su salida usa GABA (inhibe); lo frenan las células intercaladas, también gabaérgicas.[^3][^4]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "LeDoux JE. Emotion circuits in the brain. Annual Review of Neuroscience",
+      "edicion": "2000; 23",
+      "paginas": "155-184",
+      "doi": "10.1146/annurev.neuro.23.1.155"
+    },
+    {
+      "obra": "Tovote P, Esposito MS, Botta P, et al. Midbrain circuits for defensive behaviour. Nature",
+      "edicion": "2016; 534",
+      "paginas": "206-212",
+      "doi": "10.1038/nature17996"
+    },
+    {
+      "obra": "Quirk GJ, Likhtik E, Pelletier JG, Paré D. Stimulation of medial prefrontal cortex decreases the responsiveness of central amygdala output neurons. Journal of Neuroscience",
+      "edicion": "2003; 23(25)",
+      "paginas": "8800-8807",
+      "doi": "10.1523/JNEUROSCI.23-25-08800.2003"
+    },
+    {
+      "obra": "Likhtik E, Popa D, Apergis-Schoute J, Fidacaro GA, Paré D. Amygdala intercalated neurons are required for expression of fear extinction. Nature",
+      "edicion": "2008; 454",
+      "paginas": "642-645",
+      "doi": "10.1038/nature07167"
+    },
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.2 y 1.3",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §15.3 Central Control",
+      "paginas": "apartados Forebrain Structures y The Medulla",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5552 (nuclei centromediales amygdalae), 5554 (pars sublenticularis amygdalae), 5555 (nucleus striae terminalis) y 5592 (stria terminalis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
