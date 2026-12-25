@@ -1,0 +1,58 @@
+{
+  "id": "nucleos_septales",
+  "tipo": "estructura",
+  "nombre": "Núcleos septales",
+  "termino_latin": "Nuclei septales",
+  "sinonimos": [
+    "área septal",
+    "región septal",
+    "septo"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Grupo de [[nucleo|núcleos]] del prosencéfalo basal, en la cara medial del hemisferio, que la TA2 lista junto a la banda diagonal.[^5] La región septal incluye también el núcleo basal de Meynert.[^1]"
+  ],
+  "fisiologia": [
+    "Reciben la salida del [[hipocampo]] por el [[fornix|fórnix]] precomisural y le devuelven entrada, con el núcleo basal de Meynert, por la misma vía.[^1] La estría terminal y la vía amigdalófuga ventral los unen con la [[amigdala|amígdala]], que recibe de ellos información visceral, y el haz prosencefálico medial los une con el [[hipotalamo]].[^2][^3][^4] Esas vías son esenciales para la expresión y el control normales de la emoción, el aprendizaje y la conducta reproductiva.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Cruce entre el hipocampo, la amígdala y el hipotálamo en los circuitos de la emoción y la memoria.[^1][^2]",
+    "conexiones": "Con el hipocampo por el fórnix, con la amígdala por la estría terminal y con el hipotálamo por el haz prosencefálico medial.[^1][^2][^4]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.2 y 1.3",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §15.3 Central Control",
+      "paginas": "apartados Forebrain Structures y The Medulla",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-3-central-control"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5547 (stria diagonalis) y 5548 (nuclei septales)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

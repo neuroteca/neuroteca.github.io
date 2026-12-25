@@ -1,0 +1,55 @@
+{
+  "id": "asta_de_amon",
+  "tipo": "estructura",
+  "nombre": "Asta de Amón",
+  "termino_latin": "Cornu ammonis",
+  "sinonimos": [
+    "hipocampo propiamente dicho",
+    "campos CA1, CA2 y CA3",
+    "cuerno de Amón"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Es el hipocampo propiamente dicho: corteza de tres capas enrollada en la cara medial del [[lobulo_temporal]], dentro del asta temporal del [[ventriculo]] lateral, dividida en los campos CA1 a CA3 (de cornu ammonis).[^1][^4] CA3 es la parte que la [[circunvolucion_dentada]] abraza; sus neuronas principales son las células piramidales, con dendritas paralelas entre sí y perpendiculares a la capa.[^1]"
+  ],
+  "fisiologia": [
+    "Es el núcleo del circuito del [[hipocampo]]: las células piramidales de CA3 reciben las fibras musgosas de la circunvolución dentada y proyectan por las colaterales de Schaffer a las de CA1, cuya salida pasa por el [[subiculo]] al [[fornix|fórnix]].[^1] En la [[sinapsis]] entre CA3 y CA1 se estudia la [[potenciacion_a_largo_plazo]], el aumento duradero de la fuerza sináptica que se propone como mecanismo de la [[memoria]] declarativa; depende del receptor NMDA del [[glutamato]].[^2][^3]",
+    "Sus células piramidales son el motor de la epilepsia del lóbulo temporal: su disposición las hace propensas a disparar en sincronía, y las células en cesta, que las frenan con [[gaba|GABA]], son el freno cuya pérdida la desata; la picrotoxina, que bloquea ese freno, reproduce la actividad convulsiva.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Procesa en cadena, de CA3 a CA1, lo que entra por la circunvolución dentada; en sus sinapsis se refuerzan las conexiones que guardan lo aprendido.[^1][^2]",
+    "si_falla": "Sin él no se forman recuerdos nuevos; si sus células piramidales pierden el freno, epilepsia del lóbulo temporal.[^2][^1]",
+    "conexiones": "Recibe de la circunvolución dentada y de la corteza entorrinal; envía por el subículo al fórnix.[^1]",
+    "neurotransmisores": "Sus células piramidales señalan con glutamato; las células en cesta que las frenan, con GABA.[^3][^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "Waxham MN. Amino Acid Neurotransmitters. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 1, capítulo 13",
+      "edicion": "revisado el 24 de julio de 2020",
+      "paginas": "§13.1 a 13.18",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter13.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "término 5520 (cornu ammonis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

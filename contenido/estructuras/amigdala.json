@@ -9,13 +9,18 @@
   ],
   "nivel_detalle": "N2",
   "anatomia": [
-    "Complejo de [[nucleo|núcleos]] de la región temporal medial anterior, bajo el uncus, que se apoya en la parte anterior del [[hipocampo]].[^1][^4] Se distinguen los núcleos basolaterales y el núcleo central.[^1]"
+    "Complejo de [[nucleo|núcleos]] de la región temporal medial anterior, bajo el uncus, que se apoya en la parte anterior del [[hipocampo]].[^1][^4] Se distinguen los [[nucleos_basolaterales]] y el [[nucleo_central_amigdala|núcleo central]].[^1]"
   ],
   "fisiologia": [
-    "Es el centro integrador de las emociones, la conducta emocional y la motivación.[^1] Recibe de todos los sentidos: el olfato directo del bulbo olfatorio, pues forma parte de la corteza olfatoria; la audición, la visión y la somestesia desde las cortezas temporal y cingulada anterior; y una vía rápida y tosca desde el [[talamo]], importante en el aprendizaje emocional.[^1][^2] Recibe además información visceral del [[hipotalamo]], el área septal, la corteza orbitaria y el núcleo parabraquial.[^1]",
-    "Sale por la vía amigdalófuga ventral hacia las cortezas orbitofrontal, cingulada anterior y piriforme y el estriado ventral, y por la estría terminal hacia el área septal, el hipotálamo y la habénula.[^1] El núcleo central produce los componentes autónomos de la emoción por sus salidas al hipotálamo lateral y al [[tronco_encefalico]].[^1]",
-    "Sostiene el condicionamiento del miedo: un estímulo neutro emparejado con una descarga pasa a provocar inmovilidad, subida de la presión y del pulso y sobresalto; la vía talámica permite responder deprisa y la cortical, discriminar entre estímulos.[^1] Guarda las [[memoria|memorias]] emocionales: los pacientes con lesión amigdalina no se condicionan pero recuerdan el emparejamiento, y los de lesión hipocampal, al revés.[^1][^3] Su estimulación produce miedo o agresión; su destrucción, placidez y aplanamiento afectivo, como en el síndrome de Klüver-Bucy; en la enfermedad de Urbach-Wiethe falla el reconocimiento de las emociones en las caras.[^1]"
+    "Es el centro integrador de las emociones, la conducta emocional y la motivación.[^1] Recibe de todos los sentidos: el olfato directo del bulbo olfatorio, pues forma parte de la corteza olfatoria; la audición, la visión y la somestesia desde las cortezas temporal y cingulada anterior; y una vía rápida y tosca desde el [[talamo]], importante en el aprendizaje emocional.[^1][^2] Recibe además información visceral del [[hipotalamo]], los [[nucleos_septales|núcleos septales]], la corteza orbitaria y el núcleo parabraquial.[^1]",
+    "Sale por la vía amigdalófuga ventral hacia las cortezas orbitofrontal, cingulada anterior y piriforme y el [[nucleo_accumbens|estriado ventral]], y por la estría terminal hacia los [[nucleos_septales|núcleos septales]], el hipotálamo y la [[habenula|habénula]].[^1] El núcleo central produce los componentes autónomos de la emoción por sus salidas al hipotálamo lateral y al [[tronco_encefalico]].[^1]",
+    "Sostiene el [[condicionamiento]] del miedo: un estímulo neutro emparejado con una descarga pasa a provocar inmovilidad, subida de la presión y del pulso y sobresalto; la vía talámica permite responder deprisa y la cortical, discriminar entre estímulos.[^1] Guarda las [[memoria|memorias]] emocionales: los pacientes con lesión amigdalina no se condicionan pero recuerdan el emparejamiento, y los de lesión hipocampal, al revés.[^1][^3] Su estimulación produce miedo o agresión; su destrucción, placidez y aplanamiento afectivo, como en el síndrome de Klüver-Bucy; en la enfermedad de Urbach-Wiethe falla el reconocimiento de las emociones en las caras.[^1]"
   ],
+  "vistazo": {
+    "que_hace": "Detecta el peligro y el valor emocional de lo que se percibe, y dispara las respuestas del miedo y de la emoción.[^1]",
+    "si_falla": "No se condiciona el miedo, aunque se recuerde el emparejamiento; placidez y aplanamiento afectivo, y no se reconocen las emociones en las caras.[^1][^3]",
+    "conexiones": "Recibe de todos los sentidos, por el tálamo y la corteza, y del hipotálamo; envía por la vía amigdalófuga ventral a las cortezas y al estriado ventral, y por la estría terminal al hipotálamo.[^1][^2]"
+  },
   "fuentes": [
     {
       "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
@@ -44,6 +49,16 @@
   ],
   "autoria": "agente",
   "estado": "borrador",
-  "divisiones": [],
+  "divisiones": [
+    {
+      "eje": "partes",
+      "nombre_visible": "Por partes",
+      "principal": true,
+      "partes": [
+        "nucleos_basolaterales",
+        "nucleo_central_amigdala"
+      ]
+    }
+  ],
   "activos": []
 }

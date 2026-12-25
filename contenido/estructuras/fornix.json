@@ -1,0 +1,45 @@
+{
+  "id": "fornix",
+  "tipo": "estructura",
+  "nombre": "Fórnix",
+  "termino_latin": "Fornix",
+  "sinonimos": [
+    "trígono cerebral",
+    "bóveda de cuatro pilares"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Haz de [[sustancia_blanca]] en forma de arco que une el [[hipocampo]] con el [[hipotalamo]] y el área septal.[^1][^2][^3] Nace como el álveo sobre el hipocampo, se reúne en la fimbria, sube como pilar de cada lado, los dos pilares se unen en la comisura del hipocampo y forman el cuerpo del fórnix bajo el [[cuerpo_calloso]]; delante baja como columna y, al llegar a la comisura anterior, se divide.[^1][^3]"
+  ],
+  "fisiologia": [
+    "Lleva en los dos sentidos la salida y la entrada del hipocampo.[^1] Su parte precomisural va a los [[nucleos_septales]], al [[nucleo_accumbens|estriado ventral]] y a la [[circunvolucion_cingulada|corteza cingulada]]; unas fibras cruzan por la comisura anterior al hipocampo del otro lado; la parte poscomisural va a los [[cuerpos_mamilares]] y a los núcleos anteriores del [[talamo]].[^1][^2] Por él vuelve al hipocampo la entrada del núcleo basal de Meynert, de la región septal, y la de los cuerpos mamilares.[^1] Es el primer tramo del [[circuito_de_papez|circuito de Papez]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Es el cable del hipocampo: saca su salida hacia el septo, el hipotálamo y el tálamo, y trae su entrada de vuelta.[^1]",
+    "conexiones": "Del subículo a los núcleos septales, el estriado ventral, la corteza cingulada, los cuerpos mamilares y el tálamo anterior.[^1][^2]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.2 y 1.3",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5633 (fornix), 5634 (crus fornicis), 5635 (corpus fornicis) y 5636 (columna fornicis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
