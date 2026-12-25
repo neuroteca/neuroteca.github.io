@@ -96,7 +96,7 @@
 // --- Modo prueba (regla 8 de GUIA.md) -------------------------------------
 // Registro de uso voluntario y local, para la prueba con alumnos. Se enciende
 // solo con `?prueba=1` en la dirección; desde entonces este navegador anota qué
-// páginas del sitio abre el lector (ruta dentro del sitio y ancla) y cuántos
+// páginas del sitio abre el lector (ruta dentro del sitio, ancla o parada de un recorrido) y cuántos
 // segundos pasa en cada una. Nada sale del navegador: el lector pulsa «Copiar
 // registro» y lo pega él mismo en el formulario. «Terminar» borra todo. Sin
 // JavaScript no existe. No hay identificador, ni fecha exacta, ni navegador, ni
@@ -139,6 +139,7 @@
   // Una entrada por página (o por ancla, cuando cambia). `s` = segundos en ella.
   var actual = null;
   function abrir(ruta) {
+    if (actual && actual.r === ruta) { return; }
     cerrar();
     actual = { r: ruta, t0: ahora() };
     if (reg.paginas.length >= MAX) { return; }
@@ -157,6 +158,11 @@
   }
   abrir(rutaActual());
   window.addEventListener('hashchange', function () { abrir(rutaActual()); });
+  // Las paradas de un recorrido no cambian la URL; el recorrido avisa con un evento.
+  document.addEventListener('neuroteca:parada', function (e) {
+    var id = e.detail && e.detail.id;
+    if (id) { abrir(location.pathname.replace(/^\/+/, '') + '#' + id); }
+  });
   window.addEventListener('pagehide', cerrar);
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'hidden') { cerrar(); }
