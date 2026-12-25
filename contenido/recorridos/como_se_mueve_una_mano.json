@@ -26,8 +26,8 @@
     "titulo": "Tres verbos para leer cualquier circuito",
     "intro": "Las piezas del circuito se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^7]",
     "verbos": [
-      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El glutamato acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^7]" },
-      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El GABA la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^7]" },
+      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El [[glutamato]] acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^7]" },
+      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El [[gaba|GABA]] la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^7]" },
       { "verbo": "modula", "titulo": "Cambia cuánto responde", "etiqueta": "dopamina", "texto": "No decide por sí sola si la neurona dispara: sube o baja cuánto responde a lo demás. En este recorrido lo hace la [[dopamina]] sobre el estriado: a unas neuronas las acerca al umbral y a otras las aleja.[^1] Es la definición de trabajo de este recorrido, no un término de las fuentes." }
     ],
     "regla": {
@@ -47,7 +47,7 @@
       }
     },
     "nota": "Una sustancia no es «buena» ni «mala»: el GABA que frena al tálamo en los ganglios basales es el mismo con el que la [[celula_de_purkinje|célula de Purkinje]] frena a los núcleos del cerebelo. Lo que importa es quién habla con quién.[^1][^2]",
-    "fuera": "Acetilcolina, serotonina y otros moduladores también actúan sobre el estriado y la corteza, pero no hacen falta para seguir el mecanismo de este recorrido. La acetilcolina del propio estriado participa en el equilibrio con la dopamina y en el Parkinson; queda fuera porque las fuentes abiertas de este recorrido no la describen con el detalle necesario para dibujarla."
+    "fuera": "Acetilcolina, [[serotonina]] y otros moduladores también actúan sobre el estriado y la corteza, pero no hacen falta para seguir el mecanismo de este recorrido. La acetilcolina del propio estriado participa en el equilibrio con la dopamina y en el Parkinson; queda fuera porque las fuentes abiertas de este recorrido no la describen con el detalle necesario para dibujarla."
   },
   "diagrama": {
     "ancho": 700,
@@ -132,7 +132,7 @@
       "base": "motora",
       "lineas": [
         "No inician el movimiento, eso lo hace la corteza: lo permiten o lo retienen, y comparan lo que la corteza procesa con el estado general de actividad del sistema nervioso.[^1][^5]",
-        "Su salida, el segmento interno del [[globo_palido|globo pálido]] y la pars reticulata de la [[sustancia_negra]], frena al [[talamo|tálamo]] de forma continua con GABA.[^1]",
+        "Su salida, el segmento interno del [[globo_palido|globo pálido]] y la pars reticulata de la [[sustancia_negra]], frena al [[talamo|tálamo]] de forma continua con [[gaba|GABA]].[^1]",
         "Dentro compiten dos vías. La **directa** frena a esa salida y suelta al tálamo. La **indirecta** da un rodeo por el pálido externo y el núcleo subtalámico y acaba frenando al tálamo todavía más.[^1][^5]"
       ],
       "efecto": [
