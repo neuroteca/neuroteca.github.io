@@ -119,5 +119,12 @@
   "vistazo_neurotransmisores": "Neurotransmitters",
   "fuentes_n": "Sources ({n})",
   "mapa_localizador_pie": "Where it is · lateral view",
-  "estructuras_implicadas_n": "Structures involved ({n})"
+  "estructuras_implicadas_n": "Structures involved ({n})",
+  "prueba_titulo": "Trial mode is on.",
+  "prueba_texto": "This browser notes which Neuroteca pages you open and how long you stay on each. Nothing is sent anywhere: when you finish, press “Copy log” and paste it into the form.",
+  "prueba_paginas": "{n} pages noted",
+  "prueba_copiar": "Copy log",
+  "prueba_copiado": "Log copied. If not, select the text below and copy it.",
+  "prueba_terminar": "Finish and erase",
+  "prueba_registro_aria": "Usage log, to copy"
 }

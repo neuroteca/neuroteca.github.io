@@ -669,6 +669,24 @@ def _ficha_html(ficha, vista, pendientes, fichas, activo, enlace, T, idioma):
     return ''.join(h)
 
 
+def _barra_prueba(T):
+    """Barra del modo prueba (regla 8 de GUIA.md). Sale oculta en todas las páginas; solo
+    el JavaScript la muestra cuando el lector la activó con `?prueba=1`. Sin JavaScript
+    no existe, y nada se registra."""
+    return ('<aside class="barra-prueba" id="barra-prueba" hidden aria-live="polite">'
+            '<div class="texto"><strong>%s</strong> %s <span class="cuenta" data-plantilla="%s"></span></div>'
+            '<div class="botones">'
+            '<button type="button" class="copiar">%s</button>'
+            '<button type="button" class="terminar">%s</button>'
+            '</div>'
+            '<p class="copiado" hidden>%s</p>'
+            '<textarea class="registro" readonly rows="3" hidden aria-label="%s"></textarea>'
+            '</aside>'
+            % (_esc(T['prueba_titulo']), _esc(T['prueba_texto']), _esc(T['prueba_paginas']),
+               _esc(T['prueba_copiar']), _esc(T['prueba_terminar']), _esc(T['prueba_copiado']),
+               _esc(T['prueba_registro_aria'])))
+
+
 def _aviso(T):
     return ('<div class="aviso-entrada" id="aviso-entrada"><div><strong>%s</strong> %s</div>'
             '<button type="button">%s</button></div>'
@@ -1212,6 +1230,7 @@ def escribir(fichas, activos, paginas, idiomas):
                 .replace('{{T_TEMA}}', _esc(T['tema']))
                 .replace('{{NAV_SITIO}}', cabecera_idiomas(ruta, idioma, T, base))
                 .replace('{{AVISO}}', _aviso(T) if aviso else '')
+                .replace('{{PRUEBA}}', _barra_prueba(T))
                 .replace('{{CUERPO}}', cuerpo)
                 .replace('{{PIE}}', T['pie'])
                 .replace('{{GUION_VISOR}}', (guion_visor(base) if visor_js else '')

@@ -28,6 +28,13 @@
         ]
       },
       {
+        "titulo": "Privacidad",
+        "parrafos": [
+          "Neuroteca **no tiene analítica ni rastreo**: no hay cookies, ni contadores de visitas, ni servicios externos que vean quién entra. Lo único que el sitio guarda en tu navegador es el tema (claro u oscuro) y si ya viste el aviso de entrada.",
+          "Para las pruebas con alumnos existe un **modo prueba**, que se enciende solo si abres una dirección del sitio con `?prueba=1`. Desde entonces tu propio navegador anota qué páginas de Neuroteca abres y cuántos segundos pasas en cada una, y nada más: ni identificador, ni fecha exacta, ni de dónde vienes. Ese registro no se envía a ningún sitio; lo ves en la barra inferior, lo copias tú y lo pegas en el formulario de la prueba si quieres. «Terminar y borrar» lo elimina."
+        ]
+      },
+      {
         "titulo": "Autor y licencias",
         "parrafos": [
           "Neuroteca la escribe y mantiene **Maximiliano Alamilla Rodríguez** ([ORCID 0009-0000-7890-4569](https://orcid.org/0009-0000-7890-4569)) como proyecto independiente de acceso libre, con ayuda de herramientas de inteligencia artificial para redactar borradores que después se verifican contra las fuentes. Una herramienta no es una fuente: lo que no tiene referencia no se publica.",
@@ -69,6 +76,13 @@
         "parrafos": [
           "No statement is published without a locatable source: work, edition and page, or DOI, or section of an open-access textbook. Every entry records who wrote it and whether it has been reviewed; only the author's review moves an entry from *draft* to *reviewed*, and readers see that status.",
           "Visual models declare their origin, licence, level of detail and whether they are provisional or definitive. An approximate model is never presented as definitive."
+        ]
+      },
+      {
+        "titulo": "Privacy",
+        "parrafos": [
+          "Neuroteca has **no analytics and no tracking**: no cookies, no visit counters, no external services watching who comes in. The only things the site keeps in your browser are the theme (light or dark) and whether you have already seen the entry notice.",
+          "For trials with students there is a **trial mode**, switched on only when you open a site address with `?prueba=1`. From then on your own browser notes which Neuroteca pages you open and how many seconds you spend on each, and nothing else: no identifier, no exact date, no referrer. That log is never sent anywhere; you see it in the bottom bar, copy it yourself and paste it into the trial form if you wish. “Finish and erase” deletes it."
         ]
       },
       {

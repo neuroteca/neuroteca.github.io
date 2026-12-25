@@ -92,3 +92,113 @@
     if (destino) { destino.scrollIntoView(); }
   }
 })();
+
+// --- Modo prueba (regla 8 de GUIA.md) -------------------------------------
+// Registro de uso voluntario y local, para la prueba con alumnos. Se enciende
+// solo con `?prueba=1` en la dirección; desde entonces este navegador anota qué
+// páginas del sitio abre el lector (ruta dentro del sitio y ancla) y cuántos
+// segundos pasa en cada una. Nada sale del navegador: el lector pulsa «Copiar
+// registro» y lo pega él mismo en el formulario. «Terminar» borra todo. Sin
+// JavaScript no existe. No hay identificador, ni fecha exacta, ni navegador, ni
+// procedencia: solo rutas del propio sitio y duraciones.
+(function () {
+  'use strict';
+  var CLAVE = 'neuroteca-prueba';
+  var MAX = 400;
+  var barra = document.getElementById('barra-prueba');
+  if (!barra) { return; }
+
+  function leer() {
+    try {
+      var crudo = localStorage.getItem(CLAVE);
+      return crudo ? JSON.parse(crudo) : null;
+    } catch (e) { return null; }
+  }
+  function guardar(reg) {
+    try { localStorage.setItem(CLAVE, JSON.stringify(reg)); } catch (e) { /* sin almacenamiento, no hay registro */ }
+  }
+  function borrar() {
+    try { localStorage.removeItem(CLAVE); } catch (e) { /* nada que borrar */ }
+  }
+  function ahora() { return Math.round(Date.now() / 1000); }
+
+  // Ruta dentro del sitio, sin dominio ni parámetros: «en/estructura/amigdala/#fuentes».
+  function rutaActual() {
+    var ruta = location.pathname.replace(/^\/+/, '');
+    return ruta + (location.hash || '');
+  }
+
+  var parametros = /(?:\?|&)prueba=([^&#]*)/.exec(location.search);
+  var reg = leer();
+  if (parametros && !reg) {
+    reg = { v: 1, dia: new Date().toISOString().slice(0, 10), paginas: [] };
+    guardar(reg);
+  }
+  if (!reg) { return; }
+
+  // Una entrada por página (o por ancla, cuando cambia). `s` = segundos en ella.
+  var actual = null;
+  function abrir(ruta) {
+    cerrar();
+    actual = { r: ruta, t0: ahora() };
+    if (reg.paginas.length >= MAX) { return; }
+    reg.paginas.push({ r: ruta, s: 0 });
+    guardar(reg);
+    pintarCuenta();
+  }
+  function cerrar() {
+    if (!actual) { return; }
+    var ultima = reg.paginas[reg.paginas.length - 1];
+    if (ultima && ultima.r === actual.r) {
+      ultima.s = Math.max(ultima.s, ahora() - actual.t0);
+      guardar(reg);
+    }
+    actual = null;
+  }
+  abrir(rutaActual());
+  window.addEventListener('hashchange', function () { abrir(rutaActual()); });
+  window.addEventListener('pagehide', cerrar);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden') { cerrar(); }
+    else if (!actual) { abrir(rutaActual()); }
+  });
+
+  // --- Barra ---
+  var cuenta = barra.querySelector('.cuenta');
+  var caja = barra.querySelector('textarea.registro');
+  var copiado = barra.querySelector('.copiado');
+  function pintarCuenta() {
+    if (!cuenta) { return; }
+    cuenta.textContent = (cuenta.getAttribute('data-plantilla') || '{n}').replace('{n}', reg.paginas.length);
+  }
+  function texto() {
+    cerrar();
+    if (!actual) { actual = { r: rutaActual(), t0: ahora() }; }
+    return JSON.stringify(reg);
+  }
+  barra.querySelector('.copiar').addEventListener('click', function () {
+    var t = texto();
+    caja.value = t;
+    caja.hidden = false;
+    caja.focus();
+    caja.select();
+    function listo() { copiado.hidden = false; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(listo, listo);
+    } else {
+      listo();
+    }
+  });
+  barra.querySelector('.terminar').addEventListener('click', function () {
+    actual = null;
+    borrar();
+    barra.remove();
+  });
+  pintarCuenta();
+  barra.hidden = false;
+  // La barra tapa el final de la página: se deja sitio debajo según su altura real.
+  function hacerSitio() { document.body.style.paddingBottom = (barra.offsetHeight + 16) + 'px'; }
+  hacerSitio();
+  window.addEventListener('resize', hacerSitio);
+  barra.addEventListener('click', function () { setTimeout(hacerSitio, 0); });
+})();

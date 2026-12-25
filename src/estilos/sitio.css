@@ -436,3 +436,30 @@ details.sistema-nav summary h2 { margin: 0; }
 details.sistema-nav summary:hover h2 { color: var(--acento); }
 details.sistema-nav nav { margin-top: 10px; }
 .sistema-nav .punto { border-radius: 50%; }
+
+/* ---------------------------------------------------------- modo prueba */
+/* Barra fija abajo, solo cuando el lector activó el registro local (regla 8). */
+
+.barra-prueba {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 15;
+  display: flex; gap: 12px 16px; align-items: flex-start; flex-wrap: wrap;
+  padding: 10px 16px;
+  background: var(--aviso-fondo); color: var(--tinta);
+  border-top: 2px solid var(--aviso);
+  font-size: 13.5px; line-height: 1.45;
+}
+.barra-prueba .texto { flex: 1 1 320px; }
+.barra-prueba strong { color: var(--aviso); }
+.barra-prueba .cuenta { color: var(--tinta-2); white-space: nowrap; }
+.barra-prueba .botones { display: flex; gap: 8px; flex: none; }
+.barra-prueba button {
+  font: inherit; font-size: 13px; cursor: pointer;
+  background: var(--papel); color: var(--tinta-2);
+  border: 1px solid var(--aviso); border-radius: 6px; padding: 5px 11px;
+}
+.barra-prueba button:hover { color: var(--aviso); }
+.barra-prueba .copiado { flex-basis: 100%; margin: 0; color: var(--tinta-2); }
+.barra-prueba textarea.registro {
+  flex-basis: 100%; width: 100%; font: 12px/1.4 ui-monospace, monospace;
+  color: var(--tinta); background: var(--papel); border: 1px solid var(--borde); border-radius: 6px; padding: 6px;
+}
