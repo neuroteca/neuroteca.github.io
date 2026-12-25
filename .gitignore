@@ -25,3 +25,6 @@ desktop.ini
 node_modules/
 dist/
 .cache/
+
+# Caché de Python del generador
+__pycache__/

@@ -7,5 +7,9 @@
   "esquema": {
     "activa": true,
     "descripcion": "En la ficha de un sistema, resalta las flechas de la estructura que se señala. Sin ella, el esquema sigue siendo una imagen con enlaces."
+  },
+  "recorrido": {
+    "activa": true,
+    "descripcion": "En un recorrido, muestra una parada por pantalla sobre el diagrama fijo, con foco, pulsos por las vias y cuenta de aciertos. Sin ella, todas las paradas se leen una debajo de otra y los ejercicios siguen funcionando."
   }
 }
