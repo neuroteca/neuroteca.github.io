@@ -6,7 +6,7 @@
   "sinonimos": ["control del movimiento voluntario", "ganglios basales y cerebelo"],
   "nivel_detalle": "N3",
   "resumen": [
-    "Un gesto de todos los días, alcanzar una taza, sirve para seguir el circuito del movimiento voluntario: la corteza planea y ordena, los [[ganglios_basales|ganglios basales]] deciden si la orden sale, el [[talamo|tálamo]] la empuja a la [[corteza_cerebral|corteza motora]], la [[medula_espinal|médula]] la ejecuta y el [[cerebelo]] la compara con lo que pasó de verdad y la corrige.[^1][^2][^3] El tren para en cada pieza y muestra, con el mismo dibujo de siempre, quién excita, quién frena y quién modula a quién.[^7]",
+    "Un gesto de todos los días, alcanzar una taza, sirve para seguir el circuito del movimiento voluntario: la corteza planea y ordena, los [[ganglios_basales|ganglios basales]] deciden si la orden sale, el [[talamo|tálamo]] la empuja a la [[corteza_motora_primaria|corteza motora]], la [[medula_espinal|médula]] la ejecuta y el [[cerebelo]] la compara con lo que pasó de verdad y la corrige.[^1][^2][^3] El tren para en cada pieza y muestra, con el mismo dibujo de siempre, quién excita, quién frena y quién modula a quién.[^7]",
     "Está pensado para estudiantes sin formación previa en neurociencia: cada estructura enlaza a su ficha del atlas, y los dos fallos clásicos del sistema, la enfermedad de Parkinson y la lesión del cerebelo, se usan al final para comprobar que el circuito se entendió.[^1][^2][^6]"
   ],
   "escena": {
@@ -53,8 +53,8 @@
     "ancho": 700,
     "alto": 420,
     "piezas": [
-      { "id": "plan", "nombre": "Corteza premotora", "rol": "el plan", "ficha": "lobulo_frontal", "color": "verde", "x": 90, "y": 60 },
-      { "id": "motora", "nombre": "Corteza motora", "rol": "la orden", "ficha": "corteza_cerebral", "color": "violeta", "x": 260, "y": 60, "principal": true },
+      { "id": "plan", "nombre": "Corteza premotora", "rol": "el plan", "ficha": "corteza_premotora", "color": "verde", "x": 90, "y": 60 },
+      { "id": "motora", "nombre": "Corteza motora", "rol": "la orden", "ficha": "corteza_motora_primaria", "color": "violeta", "x": 260, "y": 60, "principal": true },
       { "id": "medula", "nombre": "Médula espinal", "rol": "la motoneurona", "ficha": "medula_espinal", "color": "pizarra", "x": 430, "y": 60 },
       { "id": "ganglios", "nombre": "Ganglios basales", "rol": "la puerta", "ficha": "ganglios_basales", "color": "carmin", "x": 90, "y": 210 },
       { "id": "talamo", "nombre": "Tálamo", "rol": "el relevo", "ficha": "talamo", "color": "ocre", "x": 260, "y": 210 },
@@ -85,8 +85,8 @@
       "rol": "tres puertas de entrada",
       "pieza": "plan",
       "lineas": [
-        "**Por decisión propia.** Quieres la taza. La corteza premotora selecciona el plan de movimiento adecuado y el área motora suplementaria lo arma como secuencia; sus neuronas disparan durante la preparación, antes de que nada se mueva.[^3] Es el caso que vamos a seguir.",
-        "**Por una señal de fuera.** Alguien te pasa la taza: la corteza parietal posterior calcula dónde está en el espacio para que la mano llegue bien.[^3]",
+        "**Por decisión propia.** Quieres la taza. La [[corteza_premotora|corteza premotora]] selecciona el plan de movimiento adecuado y el área motora suplementaria lo arma como secuencia; sus neuronas disparan durante la preparación, antes de que nada se mueva.[^3] Es el caso que vamos a seguir.",
+        "**Por una señal de fuera.** Alguien te pasa la taza: la [[corteza_parietal_posterior|corteza parietal posterior]] calcula dónde está en el espacio para que la mano llegue bien.[^3]",
         "**Por reflejo.** La taza resbala y la mano se cierra antes de que lo decidas: ese camino se cierra en la [[medula_espinal|médula]], sin pasar por la corteza. Lo veremos en el recorrido del dolor.[^4]"
       ],
       "letreros": [ { "pieza": "plan", "texto": "quiero la taza" } ],
@@ -106,7 +106,7 @@
         { "id": "m3", "texto": "Le falta el empujón del tálamo: la salida de los ganglios basales frena al tálamo todo el tiempo. La orden todavía no sale.[^1]" }
       ],
       "letreros": [ { "pieza": "motora", "texto": "tengo el plan, falta el empujón" } ],
-      "fuera": "La corteza motora recibe también de la somatosensitiva y de la parietal posterior, que le dicen dónde está la mano; se quedan fuera porque seguimos solo la salida de la orden.[^3]",
+      "fuera": "La corteza motora recibe también de la [[corteza_somatosensitiva_primaria|somatosensitiva]] y de la parietal posterior, que le dicen dónde está la mano; se quedan fuera porque seguimos solo la salida de la orden.[^3]",
       "pie": "Primero la base sola: la corteza motora con el plan, antes de que nadie la toque."
     },
     {
