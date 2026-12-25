@@ -1,0 +1,54 @@
+{
+  "id": "area_de_broca",
+  "tipo": "estructura",
+  "nombre": "Área de Broca",
+  "termino_latin": "Pars opercularis et pars triangularis gyri frontalis inferioris",
+  "sinonimos": [
+    "áreas 44 y 45 de Brodmann",
+    "área motora del lenguaje"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Ocupa las partes opercular y triangular de la [[circunvolucion|circunvolución]] frontal inferior, en la región posterior del [[lobulo_frontal]], casi siempre del hemisferio izquierdo.[^2][^1][^4] Corresponde a las [[area_de_brodmann|áreas]] 44 y 45 de Brodmann.[^1]"
+  ],
+  "fisiologia": [
+    "Se ocupa de los mecanismos motores de la formulación del habla.[^2] En el modelo clásico de Wernicke, la representación de la palabra llega aquí desde el [[area_de_wernicke|área de Wernicke]] por el fascículo arqueado y se transforma en una representación motora que permite hablar; hoy ese modelo se considera una simplificación.[^1]",
+    "Su lesión produce la [[afasia]] de Broca, expresiva: habla lenta y no fluida, articulación alterada y sin prosodia, con comprensión aparentemente conservada en la conversación.[^1][^3] Esa comprensión es en parte ilusoria: fallan las frases cuya gramática importa, como «el niño al que persigue la niña es alto».[^1] Casi siempre se acompaña de apraxia del habla, ligada a la [[insula|ínsula]] vecina.[^1]",
+    "El lenguaje está [[lateralizacion_hemisferica|lateralizado]] a la izquierda en cerca del 96 % de las personas, algo menos entre los zurdos; la circunvolución frontal inferior derecha, su espejo, produce la prosodia, la entonación emocional del habla.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Convierte lo que se quiere decir en los movimientos del habla.[^2][^1]",
+    "si_falla": "Afasia de Broca: habla lenta y entrecortada, con comprensión casi conservada.[^1][^3]",
+    "conexiones": "Recibe del área de Wernicke por el fascículo arqueado.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Higher Cortical Functions: Language. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 8",
+      "edicion": "revisado el 1 de marzo de 2025",
+      "paginas": "§8.1 a 8.15",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter08.html"
+    },
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.2 The Mental Status Exam",
+      "paginas": "apartados The Cerebrum, Orientation and Memory, Language and Speech, Sensorium, Judgment and Abstract Reasoning",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5447 (gyrus frontalis inferior), 5450 (pars triangularis) y 5452 (pars opercularis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

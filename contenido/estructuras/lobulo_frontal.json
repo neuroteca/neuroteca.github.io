@@ -14,6 +14,11 @@
     "En la circunvolución frontal inferior izquierda (áreas 44 y 45) está el área de Broca, responsable de la producción del lenguaje; su lesión produce una [[afasia]] expresiva, con habla lenta, entrecortada y sin prosodia.[^1][^5][^2][^6]",
     "El resto del lóbulo es la corteza prefrontal, donde se localizan el juicio, el razonamiento abstracto y la [[memoria]] de trabajo; sostiene las funciones ejecutivas, las que llevan a una conducta dirigida a metas, y la atención, y se relaciona con la personalidad, como mostró el caso de Phineas Gage.[^6][^4][^7] Su entrada talámica principal viene del núcleo dorsomedial del [[talamo]].[^7]"
   ],
+  "vistazo": {
+    "que_hace": "Mueve y planifica: la [[corteza_motora_primaria]] ejecuta el movimiento, la [[corteza_premotora|premotora]] lo prepara, el [[area_de_broca|área de Broca]] produce el lenguaje y la [[corteza_prefrontal]] juzga, razona y decide.[^3][^5][^6]",
+    "si_falla": "Según la zona: afasia expresiva si es el área de Broca; impulsividad y cambio de personalidad si es la prefrontal, como en Phineas Gage.[^5][^7]",
+    "conexiones": "Recibe del núcleo dorsomedial del tálamo y, siempre por el tálamo, del cerebelo y los ganglios basales; envía el tracto corticoespinal a la médula espinal.[^7][^3][^4]"
+  },
   "fuentes": [
     {
       "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
@@ -72,6 +77,18 @@
   ],
   "autoria": "agente",
   "estado": "borrador",
-  "divisiones": [],
+  "divisiones": [
+    {
+      "eje": "areas",
+      "nombre_visible": "Por áreas",
+      "principal": true,
+      "partes": [
+        "corteza_motora_primaria",
+        "corteza_premotora",
+        "area_de_broca",
+        "corteza_prefrontal"
+      ]
+    }
+  ],
   "activos": []
 }
