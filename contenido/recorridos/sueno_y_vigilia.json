@@ -9,7 +9,7 @@
   ],
   "nivel_detalle": "N3",
   "resumen": [
-    "Este recorrido sigue una noche entera: por qué a las once la cabeza se cae sola, por qué te duermes de golpe y no poco a poco, qué cambia en el cerebro entre el sueño profundo y el sueño en que sueñas, y por qué te despiertas a la misma hora aunque hayas dormido poco.[^1][^3][^5] Las piezas son un sistema de alerta en el [[tronco_encefalico|tronco encefálico]] y el [[hipotalamo]], un interruptor de dormir en el mismo hipotálamo, una sustancia que lleva la cuenta de las horas despierto y un reloj que lee la luz.[^1][^6]",
+    "Este recorrido sigue una noche entera: por qué a las once la cabeza se cae sola, por qué te duermes de golpe y no poco a poco, qué cambia en el cerebro entre el sueño profundo y el sueño en que sueñas, y por qué te despiertas a la misma hora aunque hayas dormido poco.[^1][^3][^5] Las piezas son un sistema de alerta en el [[tronco_encefalico|tronco encefálico]] y el [[hipotalamo]], un interruptor de dormir en el mismo hipotálamo, una sustancia que lleva la cuenta de las horas despierto y un reloj que lee la luz, el [[nucleo_supraquiasmatico|núcleo supraquiasmático]].[^1][^6]",
     "Está pensado para quien no ha estudiado neurociencia: cada parada nombra una estructura del atlas y dice qué hace y qué cambia en las demás.[^1] Al final, el caso de la narcolepsia pone a prueba el circuito, y unos ejercicios cortos te dicen si lo seguiste.[^1][^4]"
   ],
   "escena": {
@@ -48,13 +48,13 @@
         "verbo": "excita",
         "titulo": "Empuja a la neurona a disparar",
         "etiqueta": "glutamato",
-        "texto": "El glutamato acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio.[^10]"
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio.[^10]"
       },
       {
         "verbo": "inhibe",
         "titulo": "La aleja de disparar",
         "etiqueta": "GABA",
-        "texto": "El GABA la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^10]"
+        "texto": "El [[gaba|GABA]] la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^10]"
       },
       {
         "verbo": "modula",
@@ -111,8 +111,8 @@
         ]
       }
     },
-    "nota": "Una sustancia no es «de dormir» ni «de despertar» por sí misma: la acetilcolina participa en la alerta y en la [[memoria]], la noradrenalina en la vigilancia, la serotonina en el ánimo y el sueño, el GABA en el sueño y en todo el cerebro.[^11] Lo que importa es quién habla con quién.[^11]",
-    "fuera": "La dopamina también forma parte del sistema de alerta (desde la sustancia gris que rodea el acueducto) y en el prosencéfalo basal hay neuronas de acetilcolina y de GABA que participan en la vigilia y en la acumulación de la adenosina.[^1] Las nombramos aquí y no en el tren porque el mecanismo se sigue sin ellas."
+    "nota": "Una sustancia no es «de dormir» ni «de despertar» por sí misma: la acetilcolina participa en la alerta y en la [[memoria]], la [[noradrenalina]] en la vigilancia, la [[serotonina]] en el ánimo y el sueño, el [[gaba|GABA]] en el sueño y en todo el cerebro.[^11] Lo que importa es quién habla con quién.[^11]",
+    "fuera": "La dopamina también forma parte del sistema de alerta (desde la [[sustancia_gris_periacueductal|sustancia gris que rodea el acueducto]]) y en el prosencéfalo basal hay neuronas de acetilcolina y de GABA que participan en la vigilia y en la acumulación de la adenosina.[^1] Las nombramos aquí y no en el tren porque el mecanismo se sigue sin ellas."
   },
   "diagrama": {
     "ancho": 560,
@@ -130,7 +130,7 @@
         "id": "nsq",
         "nombre": "Supraquiasmático",
         "rol": "el reloj",
-        "ficha": "hipotalamo",
+        "ficha": "nucleo_supraquiasmatico",
         "color": "ocre",
         "x": 215,
         "y": 40
@@ -387,7 +387,7 @@
           }
         },
         {
-          "texto": "**Rama directa.** Noradrenalina del locus coeruleus, serotonina de los núcleos del rafe, histamina del hipotálamo posterior y dopamina llegan a la corteza, al hipotálamo y al prosencéfalo basal sin pasar por el tálamo, y cambian cuánto responde la corteza.[^1]",
+          "texto": "**Rama directa.** [[noradrenalina|Noradrenalina]] del [[locus_coeruleus]], [[serotonina]] de los [[nucleos_del_rafe|núcleos del rafe]], histamina del hipotálamo posterior y dopamina llegan a la corteza, al hipotálamo y al prosencéfalo basal sin pasar por el tálamo, y cambian cuánto responde la corteza.[^1]",
           "sinapsis": {
             "de": [
               "alerta"
@@ -494,7 +494,7 @@
         "vlpo_alerta"
       ],
       "lineas": [
-        "Un grupo de neuronas del hipotálamo anterior que está activo sobre todo durante el sueño y usa dos transmisores inhibidores, GABA y galanina.[^1]",
+        "Un grupo de neuronas del hipotálamo anterior que está activo sobre todo durante el sueño y usa dos transmisores inhibidores, [[gaba|GABA]] y galanina.[^1]",
         "Proyecta a los núcleos del sistema de alerta y los inhibe mientras duermes.[^1]",
         "Si se lesiona en animales, el sueño baja más de la mitad y el que queda es fragmentado; en la encefalitis letárgica, los pacientes con insomnio tenían lesiones en el hipotálamo anterior y los ganglios basales.[^1]"
       ],
@@ -777,7 +777,7 @@
       "lineas": [
         "Tras las tres fases del sueño de ondas lentas llega el sueño REM: los ojos se mueven bajo los párpados, el electroencefalograma se parece al de estar despierto, es cuando sueñas y los músculos voluntarios están paralizados, salvo los de respirar y la circulación; por eso se llama sueño paradójico.[^3]",
         "El [[puente]] regula el sueño REM.[^2]",
-        "En REM el sistema de alerta se parte en dos: las neuronas de acetilcolina del puente y el mesencéfalo disparan tan rápido como despierto, mientras las de noradrenalina y serotonina se callan del todo; la parte extendida del VLPO, que proyecta al locus coeruleus y al rafe, participa en abrir y cerrar el REM.[^1]"
+        "En REM el sistema de alerta se parte en dos: las neuronas de acetilcolina del puente y el mesencéfalo disparan tan rápido como despierto, mientras las de noradrenalina y serotonina se callan del todo; la parte extendida del VLPO, que proyecta al [[locus_coeruleus]] y al [[nucleos_del_rafe|rafe]], participa en abrir y cerrar el REM.[^1]"
       ],
       "nuevas": [
         {
