@@ -249,7 +249,7 @@
         }
       ],
       "mecanismo": {
-        "_": "Diagrama pequeño de mecanismo (sinapsis concretas). `color` de un nodo: un color de pieza, o un verbo (excita | inhibe | modula) para una neurona definida por lo que hace. `letrero` aparece al animarse. Una arista `silenciosa: true` se dibuja pero no cambia el estado del nodo destino al animarse.",
+        "_": "Diagrama pequeño de mecanismo (sinapsis concretas). `color` de un nodo: un color de pieza, o un verbo (excita | inhibe | modula) para una neurona definida por lo que hace. `letrero` aparece al animarse. Una arista `silenciosa: true` se dibuja pero no cambia el estado del nodo destino al animarse. `desvio` [dx, dy] curva la arista, igual que en las vías del diagrama: úsalo cuando dos aristas van entre los mismos nodos en sentidos opuestos (p. ej. inhibición mutua), con desvíos opuestos como [0, -18] y [0, 18].",
         "ancho": 600,
         "alto": 70,
         "nodos": [
