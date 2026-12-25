@@ -1,0 +1,80 @@
+{
+  "id": "sustancia_gris_periacueductal",
+  "tipo": "estructura",
+  "nombre": "Sustancia gris periacueductal",
+  "termino_latin": "Substantia grisea centralis mesencephali",
+  "sinonimos": [
+    "PAG",
+    "sustancia gris central del mesencéfalo",
+    "gris periacueductal"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Manguito de [[sustancia_gris]] que rodea el acueducto del [[mesencefalo]], en el tegmento, entre el tectum y los demás núcleos tegmentales.[^6][^7] Tiene columnas longitudinales; la ventrolateral es la que produce la inmovilidad defensiva.[^3] Z-Anatomy no la separa del mesencéfalo: no tiene lámina.[^8]"
+  ],
+  "fisiologia": [
+    "Es el centro del control descendente del dolor: estimularla, igual que a los núcleos del rafe, produce analgesia, que depende de la liberación de endorfinas y se bloquea con naloxona; tiene una de las densidades más altas de receptores opiáceos.[^1] No proyecta directa a la [[medula_espinal]]: activa al núcleo magno del rafe, al locus coeruleus y a la [[formacion_reticular]], que bajan por el funículo dorsolateral y frenan en el asta posterior la entrada dolorosa, con serotonina y noradrenalina.[^1] Recibe a su vez las fibras paleoespinotalámicas del dolor, que así encienden su propio freno, y los opiáceos endógenos que se liberan en el estrés actúan sobre ella.[^2][^1]",
+    "Es también la salida motora del miedo: el [[nucleo_central_amigdala|núcleo central]] de la [[amigdala|amígdala]] proyecta a su columna ventrolateral y produce la inmovilidad, la respuesta de quedarse quieto ante el peligro.[^4] Esa proyección es inhibidora: las neuronas de [[gaba|GABA]] de la amígdala frenan a las interneuronas locales, también gabaérgicas, y así se desinhiben las neuronas de [[glutamato]] que mandan al núcleo magnocelular del [[bulbo_raquideo]] la orden de inmovilidad; «frenar a un freno» enciende la conducta.[^3]",
+    "Queda fuera de esta ficha su papel en las respuestas cardiovasculares y en la vocalización, que las fuentes abiertas consultadas no detallan.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Frena el dolor desde arriba, por el rafe y el locus coeruleus, y ejecuta la inmovilidad del miedo que le ordena la amígdala.[^1][^3]",
+    "si_falla": "Sin su freno descendente, la analgesia por estimulación y por opiáceos desaparece.[^1]",
+    "conexiones": "Recibe de la amígdala, del hipotálamo y de las vías del dolor; envía al núcleo magno del rafe, al locus coeruleus y al bulbo.[^4][^2][^1][^3]",
+    "neurotransmisores": "Receptores opiáceos y endorfinas; su salida al rafe moviliza serotonina y la del locus coeruleus, noradrenalina; en el circuito del miedo, GABA y glutamato.[^1][^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Dafny N. Pain Modulation and Mechanisms. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 8",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§8.1 a 8.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter08.html"
+    },
+    {
+      "obra": "Dafny N. Pain Tracts and Sources. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 7",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§7.1 y 7.2",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter07.html"
+    },
+    {
+      "obra": "Tovote P, Esposito MS, Botta P, et al. Midbrain circuits for defensive behaviour. Nature",
+      "edicion": "2016; 534",
+      "paginas": "206-212",
+      "doi": "10.1038/nature17996"
+    },
+    {
+      "obra": "LeDoux JE. Emotion circuits in the brain. Annual Review of Neuroscience",
+      "edicion": "2000; 23",
+      "paginas": "155-184",
+      "doi": "10.1146/annurev.neuro.23.1.155"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartados The Brain Stem, The Midbrain, The Pons, The Medulla; figura 13.11",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5874 a 5920 (mesencéfalo); 5885 (tegmentum mesencephali), 5886 (substantia grisea tegmenti mesencephali) y 5896 (nuclei areae tegmentalis anterioris, el área tegmental ventral)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

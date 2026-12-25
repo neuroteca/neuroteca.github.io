@@ -17,13 +17,15 @@
   "escala_mm": 2.1164,
   "colores": {
     "ganglios_basales": "#A4422D",
-    "hipocampo": "#C76F5B",
-    "amigdala": "#D08776"
+    "hipocampo": "#CA563D",
+    "amigdala": "#CE8170",
+    "nucleos_septales": "#D08776"
   },
   "orden": [
     "ganglios_basales",
     "hipocampo",
-    "amigdala"
+    "amigdala",
+    "nucleos_septales"
   ],
   "partes": {
     "ganglios_basales": [
@@ -34,6 +36,9 @@
     ],
     "amigdala": [
       "M301.3 184.9 L298.1 186.5 L295.4 189.3 L293 193.3 L292.1 198.1 L292.6 204 L293.3 207.5 L294 208.9 L295.2 209.8 L296.8 210.3 L301.6 209 L309.5 205.8 L315.3 202.4 L319 198.7 L322.5 196.3 L325.7 195.2 L327.9 194 L329.2 192.7 L323.7 192.2 L311.2 192.5 L304.4 191.9 L303 190.6 L302.4 189.4 L302.4 188.4 L304 187 L307.1 185.4 L307.3 184.5 L304.4 184.3 Z"
+    ],
+    "nucleos_septales": [
+      "M292.9 183.3 L289.7 190.2 L289.2 193.4 L291.3 192.9 L294 190.1 L297.5 185.1 L299.1 181.9 L298.8 180.6 L297.6 179.9 L295.5 179.9 Z"
     ]
   },
   "sin_ficha": [
@@ -46,19 +51,26 @@
       "x": 323.0,
       "y": 158.0
     },
+    "nucleos_septales": {
+      "modo": "fuera",
+      "ancla": "end",
+      "x": 136,
+      "y": 190.8,
+      "guia": "M293.9 186.8 L140 186.8"
+    },
     "amigdala": {
       "modo": "fuera",
       "ancla": "end",
       "x": 136,
-      "y": 197.1,
-      "guia": "M310.8 193.1 L140 193.1"
+      "y": 212.8,
+      "guia": "M310.8 193.1 L140 208.8"
     },
     "hipocampo": {
       "modo": "fuera",
       "ancla": "end",
       "x": 136,
-      "y": 219.1,
-      "guia": "M344.7 199.5 L140 215.1"
+      "y": 234.8,
+      "guia": "M344.7 199.5 L140 230.8"
     }
   }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "nucleos_basolaterales",
+  "tipo": "estructura",
+  "nombre": "Núcleos basolaterales de la amígdala",
+  "termino_latin": "Nuclei basolaterales amygdalae",
+  "sinonimos": [
+    "complejo basolateral",
+    "BLA",
+    "núcleo lateral y núcleo basal de la amígdala"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Grupo de [[nucleo|núcleos]] de la [[amigdala|amígdala]], el lateral, el basal y el basal accesorio, que forman su parte mayor.[^6][^2] El núcleo lateral es la puerta de entrada sensorial; el basal proyecta al [[nucleo_central_amigdala]] y, entre ambos y él, se intercalan las [[celulas_intercaladas]].[^2][^3]"
+  ],
+  "fisiologia": [
+    "Reciben de todos los sentidos: la vía rápida y tosca que viene directa del [[talamo]] y la lenta y precisa que viene de la corteza, y además información del [[hipocampo]] sobre el contexto.[^1][^2] En el núcleo lateral coinciden el estímulo neutro y el aversivo durante el [[condicionamiento]] del miedo, y allí se refuerza la sinapsis que trae el estímulo neutro: el condicionamiento induce una [[potenciacion_a_largo_plazo]] asociativa en la amígdala.[^2][^4]",
+    "Su salida pasa al núcleo central, directamente y a través de las células intercaladas, que la frenan.[^3] Proyectan también a la corteza orbitofrontal y al [[nucleo_accumbens|estriado ventral]], por donde la emoción influye en la conducta: su lesión impide asociar un estímulo con el valor de recompensa de la comida.[^1] Con ello sostienen la [[memoria]] emocional, implícita: el paciente con lesión amigdalina no se condiciona pero recuerda el emparejamiento; el de lesión hipocampal, al revés.[^1][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "Aprenden qué estímulo anuncia peligro o recompensa: ahí se asocia la señal con lo que sigue.[^2][^1]",
+    "si_falla": "No se aprende el miedo condicionado ni el valor de recompensa de un estímulo, aunque se recuerde el hecho.[^1]",
+    "conexiones": "Reciben del tálamo, de la corteza y del hipocampo; envían al núcleo central, directamente y por las células intercaladas, y a la corteza orbitofrontal y el estriado ventral.[^2][^3][^1]",
+    "neurotransmisores": "Su proyección al núcleo central es excitadora, con glutamato; las células intercaladas que la frenan usan GABA.[^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "LeDoux JE. Emotion circuits in the brain. Annual Review of Neuroscience",
+      "edicion": "2000; 23",
+      "paginas": "155-184",
+      "doi": "10.1146/annurev.neuro.23.1.155"
+    },
+    {
+      "obra": "Paré D, Quirk GJ, LeDoux JE. New vistas on amygdala networks in conditioned fear. Journal of Neurophysiology",
+      "edicion": "2004; 92(1)",
+      "paginas": "1-9",
+      "doi": "10.1152/jn.00153.2004"
+    },
+    {
+      "obra": "Rogan MT, Stäubli UV, LeDoux JE. Fear conditioning induces associative long-term potentiation in the amygdala. Nature",
+      "edicion": "1997; 390",
+      "paginas": "604-607",
+      "doi": "10.1038/37601"
+    },
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5549 (corpus amygdaloideum) y 5551 (nuclei basolaterales amygdalae)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

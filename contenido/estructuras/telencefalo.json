@@ -11,7 +11,7 @@
   "anatomia": [
     "Es la porción mayor del encéfalo humano y su nivel más alto de organización neuronal.[^1][^2] Lo forman dos hemisferios cerebrales, separados en parte por la fisura longitudinal, que aloja la hoz del cerebro; otra fisura, la transversa, los separa del [[cerebelo]].[^3][^2][^7]",
     "En el embrión nace del prosencéfalo, que se divide en telencéfalo y [[diencefalo]]: el telencéfalo se convierte en el cerebro y su cavidad, en los [[ventriculo|ventrículos]] laterales.[^1] La TA2 agrupa telencéfalo y diencéfalo bajo el nombre latino de «cerebro» (cerebrum); en estas fichas «cerebro» se usa, como en el habla común, por telencéfalo.[^7]",
-    "Su superficie es la [[corteza_cerebral]], una capa continua de [[sustancia_gris]] plegada en [[circunvolucion|circunvoluciones]] y [[surco|surcos]]; debajo hay [[sustancia_blanca]] de fibras mielínicas y, dentro de ella, núcleos grises.[^3][^2] Cada hemisferio se divide en cuatro lóbulos, [[lobulo_frontal|frontal]], [[lobulo_parietal|parietal]], [[lobulo_temporal|temporal]] y [[lobulo_occipital|occipital]], más la [[insula|ínsula]], escondida en el fondo del surco lateral, y el llamado lóbulo límbico, de la cara medial, que no son lóbulos verdaderos.[^3][^2] El [[cuerpo_calloso]], un gran haz de sustancia blanca, comunica ambos hemisferios.[^3][^2]",
+    "Su superficie es la [[corteza_cerebral]], una capa continua de [[sustancia_gris]] plegada en [[circunvolucion|circunvoluciones]] y [[surco|surcos]]; debajo hay [[sustancia_blanca]] de fibras mielínicas y, dentro de ella, núcleos grises.[^3][^2] Cada hemisferio se divide en cuatro lóbulos, [[lobulo_frontal|frontal]], [[lobulo_parietal|parietal]], [[lobulo_temporal|temporal]] y [[lobulo_occipital|occipital]], más la [[insula|ínsula]], escondida en el fondo del surco lateral, y el llamado [[lobulo_limbico|lóbulo límbico]], de la cara medial, que no son lóbulos verdaderos.[^3][^2] El [[cuerpo_calloso]], un gran haz de sustancia blanca, comunica ambos hemisferios.[^3][^2]",
     "Entre las estructuras subcorticales de cada hemisferio están los [[ganglios_basales|ganglios basales]], la [[amigdala|amígdala]] y la formación del [[hipocampo]].[^2]"
   ],
   "fisiologia": [
@@ -79,7 +79,8 @@
         "lobulo_parietal",
         "lobulo_temporal",
         "lobulo_occipital",
-        "insula"
+        "insula",
+        "lobulo_limbico"
       ]
     },
     {
@@ -88,7 +89,8 @@
       "partes": [
         "corteza_cerebral",
         "cuerpo_calloso",
-        "capsula_interna"
+        "capsula_interna",
+        "fornix"
       ]
     },
     {
@@ -97,7 +99,8 @@
       "partes": [
         "ganglios_basales",
         "hipocampo",
-        "amigdala"
+        "amigdala",
+        "nucleos_septales"
       ]
     }
   ],

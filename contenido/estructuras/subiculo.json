@@ -1,0 +1,38 @@
+{
+  "id": "subiculo",
+  "tipo": "estructura",
+  "nombre": "Subículo",
+  "termino_latin": "Subiculum",
+  "sinonimos": [
+    "corteza subicular"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Zona de transición entre el [[asta_de_amon]] y la [[circunvolucion_parahipocampal]]: su corteza pasa poco a poco de las tres capas del hipocampo a las seis de la neocorteza.[^1][^2]"
+  ],
+  "fisiologia": [
+    "Es la salida del circuito del [[hipocampo]]: recibe de CA1 y sus axones pasan al álveo, la fimbria y el [[fornix|fórnix]].[^1] La vía perforante, que viene de la [[corteza_entorrinal]], lo atraviesa de camino a la [[circunvolucion_dentada]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Saca del hipocampo lo procesado y lo manda por el fórnix.[^1]",
+    "conexiones": "Recibe de CA1; envía al fórnix.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "término 5519 (subiculum)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
