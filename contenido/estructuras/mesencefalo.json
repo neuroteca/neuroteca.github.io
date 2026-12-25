@@ -10,7 +10,7 @@
   "anatomia": [
     "Es la parte más alta y más pequeña del [[tronco_encefalico]], de unos 2 cm de longitud, situada entre el [[talamo]] y el [[puente]].[^2][^1] Es la única de las tres vesículas primarias del embrión que no se subdivide, y conserva su nombre en el adulto.[^3]",
     "Lo atraviesa el acueducto, un conducto estrecho que comunica el tercer y el cuarto [[ventriculo]]; lo que queda por detrás del acueducto es el techo o tectum y lo que queda por delante, el tegmento, de las palabras latinas para «techo» y «suelo».[^1][^4]",
-    "El tectum está formado por cuatro abultamientos, los colículos: el par superior y el par inferior.[^1][^2][^5] El tegmento, continuo con la [[sustancia_gris]] del resto del tronco, aloja los [[nucleo|núcleos]] de los [[nervio_craneal|nervios craneales]] III y IV y parte del V, el [[nucleo_rojo]] y la [[sustancia_negra]].[^2][^1]",
+    "El tectum está formado por cuatro abultamientos, los colículos: el par superior y el par inferior.[^1][^2][^5] El tegmento, continuo con la [[sustancia_gris]] del resto del tronco, aloja los [[nucleo|núcleos]] de los [[nervio_craneal|nervios craneales]] III y IV y parte del V, el [[nucleo_rojo]] y la [[sustancia_negra]]; alrededor del acueducto está la [[sustancia_gris_periacueductal]] y junto a la sustancia negra, el [[area_tegmental_ventral]].[^2][^1]",
     "La base, la parte más anterior, la forman los pedúnculos cerebrales, dos gruesos haces de fibras que bajan desde la [[corteza_cerebral|corteza cerebral]].[^2][^5]"
   ],
   "fisiologia": [
@@ -77,7 +77,9 @@
       "principal": true,
       "partes": [
         "nucleo_rojo",
-        "sustancia_negra"
+        "sustancia_negra",
+        "area_tegmental_ventral",
+        "sustancia_gris_periacueductal"
       ]
     }
   ],

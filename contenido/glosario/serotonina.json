@@ -1,0 +1,34 @@
+{
+  "id": "serotonina",
+  "tipo": "fundacional",
+  "nombre": "Serotonina",
+  "termino_latin": "",
+  "sinonimos": [
+    "5-hidroxitriptamina",
+    "5-HT"
+  ],
+  "nivel_detalle": "N1",
+  "definicion": "Neurotransmisor de los núcleos del rafe que modula el ánimo, el sueño, el apetito y el dolor.",
+  "explicacion": [
+    "La producen los [[nucleos_del_rafe]] del [[tronco_encefalico]]: el grupo caudal proyecta a la [[medula_espinal]] y el rostral da más del 80 % de la serotonina del prosencéfalo, en buena parte por transmisión de volumen.[^1] Casi todos sus receptores están acoplados a proteína G; solo el 5-HT3 es un canal iónico.[^1]",
+    "Niveles bajos se asocian a la depresión, y los inhibidores selectivos de su recaptación están entre los fármacos más eficaces contra ella; su falta se relaciona también con el insomnio, y participa en el apetito y la agresividad.[^1] En la médula, la que libera el núcleo magno del rafe en el asta posterior inhibe la entrada del dolor: agotarla anula la analgesia por opiáceos y por estimulación de la [[sustancia_gris_periacueductal]].[^2]"
+  ],
+  "fuentes": [
+    {
+      "obra": "Waymire JC. Biogenic Amine Neurotransmitters. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 1, capítulo 12",
+      "edicion": "revisado el 28 de julio de 2020",
+      "paginas": "§12.5, 12.6, 12.8, 12.27 a 12.34",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter12.html"
+    },
+    {
+      "obra": "Dafny N. Pain Modulation and Mechanisms. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 8",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§8.1 a 8.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter08.html"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
