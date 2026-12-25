@@ -35,11 +35,11 @@
       "titulo": "La regla que evita confusiones",
       "texto": "Excitar e inhibir dicen qué le pasa a la *neurona siguiente*, no al dolor. Para saber qué le pasa al dolor hay que leer la cadena hasta el final. **Excitar a un freno, frena.** Frotarse excita fibras, y sin embargo alivia: porque lo que excitan es un freno.[^10]",
       "mecanismo": {
-        "ancho": 460, "alto": 70,
+        "ancho": 460, "alto": 96,
         "nodos": [
-          { "id": "a", "nombre": "Tacto", "sub": "fibra gruesa", "x": 60, "y": 35, "color": "turquesa" },
-          { "id": "f", "nombre": "Freno", "sub": "interneurona", "letrero": "se enciende el freno", "x": 230, "y": 35, "color": "inhibe" },
-          { "id": "s", "nombre": "Salida", "sub": "menos dolor", "letrero": "la salida baja", "x": 400, "y": 35, "color": "carmin" }
+          { "id": "a", "nombre": "Tacto", "sub": "fibra gruesa", "x": 60, "y": 40, "color": "turquesa" },
+          { "id": "f", "nombre": "Freno", "sub": "interneurona", "letrero": "se enciende el freno", "x": 230, "y": 40, "color": "inhibe" },
+          { "id": "s", "nombre": "Salida", "sub": "menos dolor", "letrero": "la salida baja", "x": 400, "y": 40, "color": "carmin" }
         ],
         "aristas": [
           { "de": "a", "a": "f", "verbo": "excita", "etiqueta": "enciende" },
@@ -244,12 +244,12 @@
         { "id": "d2", "texto": "Dispara menos: las fibras del tacto encienden interneuronas que frenan a la neurona de proyección. Misma quemadura, menos mensaje.[^10]" }
       ],
       "mecanismo": {
-        "ancho": 520, "alto": 130,
+        "ancho": 520, "alto": 190,
         "nodos": [
-          { "id": "ab", "nombre": "Fibra Aβ", "sub": "tacto: frotarse", "x": 70, "y": 30, "color": "turquesa" },
-          { "id": "c", "nombre": "Fibra C", "sub": "dolor", "x": 70, "y": 105, "color": "gris" },
-          { "id": "in", "nombre": "Interneurona", "sub": "el freno", "letrero": "se enciende", "x": 260, "y": 30, "color": "inhibe" },
-          { "id": "pr", "nombre": "Proyección", "sub": "sube al tálamo", "letrero": "dispara menos", "x": 440, "y": 70, "color": "carmin" }
+          { "id": "ab", "nombre": "Fibra Aβ", "sub": "tacto: frotarse", "x": 70, "y": 40, "color": "turquesa" },
+          { "id": "c", "nombre": "Fibra C", "sub": "dolor", "x": 70, "y": 130, "color": "gris" },
+          { "id": "in", "nombre": "Interneurona", "sub": "el freno", "letrero": "se enciende", "x": 260, "y": 40, "color": "inhibe" },
+          { "id": "pr", "nombre": "Proyección", "sub": "sube al tálamo", "letrero": "dispara menos", "x": 440, "y": 85, "color": "carmin" }
         ],
         "aristas": [
           { "de": "ab", "a": "in", "verbo": "excita", "etiqueta": "excita" },
