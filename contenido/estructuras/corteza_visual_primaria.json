@@ -1,0 +1,68 @@
+{
+  "id": "corteza_visual_primaria",
+  "tipo": "estructura",
+  "nombre": "Corteza visual primaria",
+  "termino_latin": "",
+  "sinonimos": [
+    "V1",
+    "corteza estriada",
+    "área 17 de Brodmann",
+    "corteza calcarina"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Está en el [[lobulo_occipital]], sobre todo en la cara medial, a los dos lados del [[surco]] calcarino, que separa la cuña por arriba de la [[circunvolucion|circunvolución]] lingual por abajo; rodea el polo occipital y asoma a la cara lateral.[^1][^4][^3][^5] Es el [[area_de_brodmann|área]] 17 de Brodmann, llamada también corteza estriada.[^1] En ella terminan la mayoría de los axones del [[cuerpo_geniculado_lateral]], las radiaciones ópticas.[^1]",
+    "La lámina la pinta con la cuña y la circunvolución lingual enteras, que alojan además las áreas 18 y 19: Z-Anatomy no separa el área 17.[^6]"
+  ],
+  "fisiologia": [
+    "Es el primer escalón cortical de la visión: todas sus neuronas responden a estímulos visuales y su destrucción produce ceguera.[^1] El campo visual está mapeado de forma retinotópica, y el centro, la fóvea, ocupa un área desproporcionada porque tiene más receptores, más fibras y más neuronas corticales.[^1][^3] Sus células se reparten en «burbujas», sensibles al color y monoculares, y zonas entre ellas, binoculares, con dominancia ocular y selectivas a la orientación, algunas al movimiento y a su dirección.[^1]",
+    "La rodean las áreas extraestriadas 18 y 19 (V2, V3 y V4), que añaden el color y el movimiento y reparten la información en dos corrientes: la ventral, al [[lobulo_temporal|lóbulo temporal]] inferior, reconoce la forma, el color y los objetos; la dorsal, a la [[corteza_parietal_posterior]], los sitúa y sigue su movimiento.[^1][^3] La lesión de la corteza calcarina izquierda produce hemianopsia homónima derecha con respeto macular; la de las áreas de asociación no quita la vista, sino el reconocimiento de objetos, colores, caras o movimiento.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Recibe la imagen de la retina a través del geniculado lateral y detecta sus bordes, orientaciones, colores y movimientos antes de pasarla a las áreas de asociación.[^1]",
+    "si_falla": "Ceguera del campo visual opuesto: la lesión de un lado deja una hemianopsia homónima.[^1]",
+    "conexiones": "Recibe del cuerpo geniculado lateral del tálamo; envía a V2, V3 y V4 y de ahí a las corrientes dorsal y ventral.[^1][^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Dragoi V. Visual Processing: Cortical Pathways. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 15",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§15.1 a 15.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter15.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartado The Cerebrum (Cerebral Cortex, Lobes of the Cerebral Cortex, Brodmann, Subcortical Structures); figuras 13.6 a 13.8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §14.2 Central Processing",
+      "paginas": "apartado Cortical Processing; figuras 14.22 a 14.26",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5485 (cuneus), 5486 (sulcus calcarinus) y 5487 (gyrus lingualis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
