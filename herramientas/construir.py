@@ -355,10 +355,27 @@ def validar(fichas, activos, paginas, idiomas):
                 if parte not in fichas:
                     problemas.append('lámina %s/%s: «%s» no es una ficha' % (region, lam.get('eje'), parte))
 
+    rutas = {''} | {'%s/' % idp for idp in paginas} | {ruta_de(fichas, idf) for idf in fichas}
     for idp, pagina in sorted(paginas.items()):
+        if 'menu' in pagina and not isinstance(pagina['menu'], int):
+            problemas.append('%s: `menu` debe ser un número entero (orden en la cabecera)' % pagina['_ruta'])
         for idioma in idiomas:
             if idioma not in pagina:
                 problemas.append('%s: falta el bloque del idioma «%s»' % (pagina['_ruta'], idioma))
+                continue
+            bloque = pagina[idioma]
+            if 'menu' in pagina and not bloque.get('titulo_corto'):
+                problemas.append('%s: una página con `menu` necesita `titulo_corto` en «%s»'
+                                 % (pagina['_ruta'], idioma))
+            for seccion in bloque.get('secciones', []):
+                for parrafo in seccion.get('parrafos', []):
+                    for destino, _t in RE_ENLACE.findall(parrafo):
+                        if destino not in fichas:
+                            problemas.append('%s: el enlace [[%s]] no tiene destino' % (pagina['_ruta'], destino))
+                    for _texto, ruta in RE_INTERNO.findall(parrafo):
+                        if ruta.split('#')[0] not in rutas:
+                            problemas.append('%s: el enlace interno /%s no lleva a ninguna página'
+                                             % (pagina['_ruta'], ruta))
 
     if problemas:
         raise ErrorDeContenido('\n  - '.join(['%d problema(s):' % len(problemas)] + problemas))
@@ -465,6 +482,8 @@ def _plantilla(nombre):
 
 
 RE_EXTERNO = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
+# [texto](/ruta/) enlaza a otra página del sitio, en el idioma actual: /metodologia/, /estructura/cerebelo/.
+RE_INTERNO = re.compile(r'\[([^\]]+)\]\(/([^)\s]*)\)')
 RE_CODIGO = re.compile(r'`([^`]+)`')
 
 
@@ -481,8 +500,9 @@ def _refs(m):
 def _marcado(texto, fichas, enlace, idioma):
     """Convierte el subconjunto permitido a HTML.
 
-    [[id|texto]] enlaza al glosario; [texto](https://…) a fuera; [^n] a la fuente n de la
-    ficha; **negrita**, *cursiva*, `código`. Nada más.
+    [[id|texto]] enlaza al glosario; [texto](/ruta/) a otra página del sitio en el mismo
+    idioma; [texto](https://…) a fuera; [^n] a la fuente n de la ficha; **negrita**,
+    *cursiva*, `código`. Nada más.
     """
     salida = _esc(texto)
 
@@ -493,6 +513,7 @@ def _marcado(texto, fichas, enlace, idioma):
                 % (enlace(ruta_de(fichas, destino)), _esc(visible or nombre.lower())))
 
     salida = RE_ENLACE.sub(glosario, salida)
+    salida = RE_INTERNO.sub(lambda m: '<a href="%s">%s</a>' % (enlace(m.group(2)), m.group(1)), salida)
     salida = RE_EXTERNO.sub(r'<a href="\2" rel="noopener">\1</a>', salida)
     salida = RE_REFS.sub(_refs, salida)
     salida = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', salida)
@@ -1215,22 +1236,25 @@ def escribir(fichas, activos, paginas, idiomas):
     def prefijo(idioma):
         return '' if idioma == IDIOMA_BASE else idioma + '/'
 
+    menu = sorted((p['menu'], idp) for idp, p in paginas.items() if 'menu' in p)
+
     def cabecera_idiomas(ruta, idioma, T, base):
-        """Inicio y Acerca de en este idioma, más la misma página en los demás idiomas.
+        """Inicio y las páginas sueltas con `menu` en este idioma, más la misma página en
+        los demás idiomas.
 
         Rutas relativas a la raíz del sitio, como todo lo demás: el sitio debe poder
         servirse desde cualquier carpeta.
         """
-        partes = []
+        partes = ['<a href="%s%s">%s</a>' % (base, prefijo(idioma), _esc(T['inicio']))]
+        for _orden, idp in menu:
+            partes.append('<a href="%s%s%s/">%s</a>'
+                          % (base, prefijo(idioma), idp, _esc(paginas[idp][idioma]['titulo_corto'])))
         for otro in codigos:
             if otro == idioma:
                 continue
             partes.append('<a href="%s%s%s" lang="%s" hreflang="%s">%s</a>'
                           % (base, prefijo(otro), ruta, otro, otro, _esc(idiomas[otro]['nombre'])))
-        return ('<nav class="sitio-nav" aria-label="%s"><a href="%s%s">%s</a>'
-                '<a href="%s%sacerca/">%s</a>%s</nav>'
-                % (_esc(T['idioma']), base, prefijo(idioma), _esc(T['inicio']),
-                   base, prefijo(idioma), _esc(T['acerca']), ''.join(partes)))
+        return '<nav class="sitio-nav" aria-label="%s">%s</nav>' % (_esc(T['idioma']), ''.join(partes))
 
     def alternas(ruta):
         etiquetas = ['<link rel="alternate" hreflang="%s" href="https://neuroteca.github.io/%s%s">'
