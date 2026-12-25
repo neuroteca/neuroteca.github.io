@@ -1,0 +1,59 @@
+{
+  "id": "corteza_auditiva_primaria",
+  "tipo": "estructura",
+  "nombre": "Corteza auditiva primaria",
+  "termino_latin": "Gyri temporales transversi",
+  "sinonimos": [
+    "A1",
+    "circunvolución de Heschl",
+    "áreas 41 y 42 de Brodmann"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Ocupa las [[circunvolucion|circunvoluciones]] temporales transversas de Heschl, en la cara superior de la circunvolución temporal superior, escondidas dentro del [[surco]] lateral.[^1][^4] Corresponde a las [[area_de_brodmann|áreas]] 41 y 42 de Brodmann.[^3] Como queda bajo el opérculo frontoparietal, la lámina la muestra a través de él.[^5]"
+  ],
+  "fisiologia": [
+    "Toda la vía auditiva releva en el [[cuerpo_geniculado_medial]] del [[talamo]], que proyecta a esta corteza por la parte sublenticular de la [[capsula_interna|cápsula interna]].[^2] Está organizada tonotópicamente: el mapa de frecuencias que nace en la cóclea se conserva hasta aquí, con las frecuencias graves más laterales.[^2] Como la vía es bilateral desde el núcleo olivar superior, la lesión de un solo lado no produce sordera de ningún oído.[^2] Desde ella la información pasa a otras áreas corticales y al [[area_de_wernicke|área de Wernicke]], donde se procesa el habla.[^2][^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Recibe el sonido que releva el geniculado medial, ordenado por frecuencias.[^2]",
+    "si_falla": "La lesión de un lado no deja sordo: la vía es bilateral.[^2]",
+    "conexiones": "Recibe del cuerpo geniculado medial del tálamo; envía a la corteza auditiva de asociación y al área de Wernicke.[^2][^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Auditory System: Pathways and Reflexes. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 13",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§13.1",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter13.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartado The Cerebrum (Cerebral Cortex, Lobes of the Cerebral Cortex, Brodmann, Subcortical Structures); figuras 13.6 a 13.8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5489 (gyrus temporalis superior), 5491 (gyri temporales transversi) y 5493 (planum temporale)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
