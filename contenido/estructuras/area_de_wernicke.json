@@ -1,0 +1,66 @@
+{
+  "id": "area_de_wernicke",
+  "tipo": "estructura",
+  "nombre": "Área de Wernicke",
+  "termino_latin": "",
+  "sinonimos": [
+    "área 22 de Brodmann",
+    "corteza auditiva de asociación",
+    "área receptiva del lenguaje"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Corteza auditiva de asociación del hemisferio izquierdo, en la parte posterior de la [[circunvolucion|circunvolución]] temporal superior, en la unión de los lóbulos [[lobulo_temporal|temporal]], [[lobulo_parietal|parietal]] y [[lobulo_occipital|occipital]]; la circunvolución parietal inferior se suele incluir en ella.[^1][^2] Corresponde al [[area_de_brodmann|área]] 22 de Brodmann.[^1] La lámina la pinta con el plano temporal, la cara superior de la circunvolución temporal superior detrás de la [[corteza_auditiva_primaria]].[^5][^6]"
+  ],
+  "fisiologia": [
+    "Recibe la salida de la corteza auditiva primaria y en ella se procesa el habla oída; importa también para la lectura.[^4][^2] En el modelo clásico, la representación de la palabra pasa de aquí al [[area_de_broca|área de Broca]] por el fascículo arqueado, y la circunvolución angular vecina juntaba lo oído con lo leído; hoy ese modelo se considera una simplificación.[^1]",
+    "Su lesión produce la [[afasia]] de Wernicke, receptiva: el habla es fluida, sin esfuerzo y melódica, pero el contenido está revuelto, con palabras inventadas y sustituciones de significado, y la comprensión falla.[^1][^3] La afasia de conducción, con la repetición muy alterada y comprensión y habla relativamente conservadas, se debe sobre todo a lesión de las áreas 39 y 40, no solo al corte del fascículo arqueado.[^1][^3] La región temporoparietal posterior derecha, su espejo, comprende la prosodia.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Da significado al lenguaje oído y leído.[^2][^1]",
+    "si_falla": "Afasia de Wernicke: habla fluida pero sin sentido, y no se entiende lo que se oye.[^1][^3]",
+    "conexiones": "Recibe de la corteza auditiva primaria; envía al área de Broca por el fascículo arqueado.[^4][^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Higher Cortical Functions: Language. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 8",
+      "edicion": "revisado el 1 de marzo de 2025",
+      "paginas": "§8.1 a 8.15",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter08.html"
+    },
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.2 The Mental Status Exam",
+      "paginas": "apartados The Cerebrum, Orientation and Memory, Language and Speech, Sensorium, Judgment and Abstract Reasoning",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam"
+    },
+    {
+      "obra": "Auditory System: Pathways and Reflexes. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 13",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§13.1",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter13.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5489 (gyrus temporalis superior), 5493 (planum temporale) y 5471 (lobulus parietalis inferior)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
