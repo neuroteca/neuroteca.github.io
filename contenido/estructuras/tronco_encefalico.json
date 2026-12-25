@@ -85,6 +85,13 @@
         "puente",
         "bulbo_raquideo"
       ]
+    },
+    {
+      "eje": "nucleos",
+      "nombre_visible": "Por núcleos",
+      "partes": [
+        "nucleos_del_rafe"
+      ]
     }
   ],
   "activos": []
