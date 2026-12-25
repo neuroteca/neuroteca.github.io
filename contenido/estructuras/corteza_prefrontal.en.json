@@ -1,0 +1,27 @@
+{
+  "id": "corteza_prefrontal",
+  "idioma": "en",
+  "nombre": "Prefrontal cortex",
+  "sinonimos": [
+    "anterior association area",
+    "dorsolateral prefrontal cortex",
+    "orbitofrontal cortex",
+    "medial prefrontal cortex"
+  ],
+  "anatomia": [
+    "It is the part of the [[lobulo_frontal]] in front of the motor areas: the anterior association area.[^1] It is divided into a dorsal or dorsolateral region, a medial one and a ventral or orbitofrontal one, over the superior, middle and inferior frontal [[circunvolucion|gyri]], the orbital gyri and the gyrus rectus.[^1][^7] Its main thalamic input comes from the dorsomedial nucleus of the [[talamo]].[^1]",
+    "The plate paints it with those whole gyri: their posterior third actually corresponds to the [[corteza_premotora]], which the Z-Anatomy mesh does not separate.[^8]"
+  ],
+  "fisiologia": [
+    "It selects the action suited to the context and evaluates its consequences: judgement, abstract reasoning, planning and working [[memoria|memory]] are located here.[^3][^2][^1] The dorsolateral region (area 46) takes part in attention, planning, rule learning and memory; it is active while a sequence is being learnt and falls silent once it becomes automatic.[^1] Its dorsal neurons hold where an object is, with input from the [[corteza_parietal_posterior]]; the ventral ones, what it is, with input from the inferior [[lobulo_temporal|temporal lobe]]; in the monkey they keep firing during the delay, which is working memory in action.[^1]",
+    "The orbitofrontal and medial regions connect directly with the [[amigdala|amygdala]] and the cingulate cortex and contribute the emotional component to planned behaviour.[^1] When the medial prefrontal cortex is stimulated, the response of the output neurons of the central nucleus of the amygdala falls: it is the cortical brake on fear.[^6]",
+    "Its dominant [[neurotransmisor]] is [[dopamina]], and its depletion reproduces symptoms of a lesion; prefrontal hypofunction is associated with schizophrenia.[^1] With the [[ganglios_basales|basal ganglia]] it forms loops like the motor ones, which select cognitive programmes.[^4]",
+    "Its lesion changes personality: Phineas Gage, after losing a large part of his prefrontal cortex, became impulsive and heedless of consequences; his companions said that “Gage was no longer Gage”.[^1][^2] Prefrontal lobotomy removed the ability to relate events in time and abstract reasoning, and left a flattened affect by cutting the prefrontal input to the amygdala.[^1][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "It plans and decides: judgement, abstract reasoning, working memory and control of goal-directed behaviour.[^2][^1]",
+    "si_falla": "Impulsivity and personality change, as in Phineas Gage; without its brake, the output of the amygdala responds more.[^1][^6]",
+    "conexiones": "It receives from the dorsomedial nucleus of the thalamus and from the association cortices; it connects with the amygdala and the cingulate cortex, and forms loops with the basal ganglia.[^1][^4]",
+    "neurotransmisores": "Dopamine is its dominant neurotransmitter.[^1]"
+  }
+}

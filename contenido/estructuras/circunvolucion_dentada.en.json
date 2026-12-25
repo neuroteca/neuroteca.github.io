@@ -1,0 +1,18 @@
+{
+  "id": "circunvolucion_dentada",
+  "idioma": "en",
+  "nombre": "Dentate gyrus",
+  "sinonimos": [
+    "fascia dentata"
+  ],
+  "anatomia": [
+    "A sheet of three-layered cortex, rolled up with the [[asta_de_amon]] like two interlocking “C”s, which forms the toothed edge of the [[hipocampo|hippocampal]] formation.[^1][^3] Its principal neurons are the granule cells.[^1]"
+  ],
+  "fisiologia": [
+    "It is the first station of the hippocampal circuit: it receives the perforant path from the [[corteza_entorrinal]] and its granule cells send mossy fibres to the pyramidal cells of CA3.[^1] With the rest of the hippocampal formation it is critical for forming new [[memoria|memories]] of facts and events.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "It receives what arrives from the entorhinal cortex and passes it to CA3: the first station of the hippocampal circuit.[^1]",
+    "conexiones": "It receives the perforant path from the entorhinal cortex; it sends mossy fibres to CA3.[^1]"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "potenciacion_a_largo_plazo",
+  "idioma": "en",
+  "nombre": "Long-term potentiation",
+  "sinonimos": [
+    "LTP"
+  ],
+  "definicion": "A lasting increase in the strength of a synapse after intense activity, proposed as the cellular mechanism of memory.",
+  "explicacion": [
+    "It was discovered while studying [[memoria]] in the [[hipocampo]]: a brief train of high-frequency stimuli produces first a transient potentiation and then an increase in the response that lasts hours or more.[^1][^3] At the [[sinapsis|synapse]] between CA3 and CA1 it depends on the NMDA receptor of [[glutamato]]: strong depolarisation removes the magnesium that plugs the channel, calcium enters and kinases are activated; part of the change is the insertion of new AMPA receptors in the postsynaptic membrane.[^1][^2] It is regarded as a likely mechanism of declarative memory.[^1]",
+    "It is not only hippocampal: fear [[condicionamiento|conditioning]] induces an associative potentiation in the lateral nucleus of the [[amigdala|amygdala]], where the neutral cue comes to provoke a larger response.[^4]"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "condicionamiento",
+  "idioma": "en",
+  "nombre": "Classical conditioning",
+  "sinonimos": [
+    "Pavlovian conditioning",
+    "fear conditioning"
+  ],
+  "definicion": "Learning in which a neutral stimulus, paired with another that already provokes a response, comes to provoke it on its own.",
+  "explicacion": [
+    "The stimulus that provokes the response without learning is the unconditioned one; the neutral one that acquires it, the conditioned one; what is essential is the pairing of the two.[^1][^2] It is a form of non-declarative [[memoria]]: a know-how that does not require remembering the event.[^1]",
+    "In fear conditioning, a sound or a light paired with a mild shock come to provoke freezing, a rise in heart rate and blood pressure, and startle.[^2] It depends on the [[amigdala|amygdala]]: the stimulus reaches its [[nucleos_basolaterales]] through a fast, coarse thalamic pathway and a slow, precise cortical one, and the cortex is needed only to discriminate between similar stimuli.[^2][^3] The patient with an amygdala lesion does not become conditioned, although he remembers which colour was followed by the horn; the one with a hippocampal lesion becomes conditioned without remembering it.[^2] The opposite, ceasing to respond when the cue no longer announces anything, is [[extincion|extinction]].[^3]"
+  ]
+}

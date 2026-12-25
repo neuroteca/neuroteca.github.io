@@ -1,0 +1,24 @@
+{
+  "id": "sustancia_gris_periacueductal",
+  "idioma": "en",
+  "nombre": "Periaqueductal grey",
+  "sinonimos": [
+    "PAG",
+    "central grey of the midbrain",
+    "periaqueductal gray"
+  ],
+  "anatomia": [
+    "A sleeve of [[sustancia_gris]] that surrounds the aqueduct of the [[mesencefalo]], in the tegmentum, between the tectum and the other tegmental nuclei.[^6][^7] It has longitudinal columns; the ventrolateral column is the one that produces defensive freezing.[^3] Z-Anatomy does not separate it from the midbrain: it has no plate.[^8]"
+  ],
+  "fisiologia": [
+    "It is the centre of the descending control of pain: stimulating it, like stimulating the raphe nuclei, produces analgesia, which depends on the release of endorphins and is blocked by naloxone; it has one of the highest densities of opiate receptors.[^1] It does not project directly to the [[medula_espinal]]: it activates the nucleus raphe magnus, the locus coeruleus and the [[formacion_reticular]], which descend through the dorsolateral funiculus and restrain the painful input in the posterior horn, with serotonin and noradrenaline.[^1] It receives in turn the paleospinothalamic fibres of pain, which thus switch on their own brake, and the endogenous opiates released under stress act on it.[^2][^1]",
+    "It is also the motor output of fear: the [[nucleo_central_amigdala|central nucleus]] of the [[amigdala|amygdala]] projects to its ventrolateral column and produces freezing, the response of staying still in the face of danger.[^4] That projection is inhibitory: the [[gaba|GABA]] neurons of the amygdala restrain the local interneurons, also GABAergic, and so the [[glutamato]] neurons that send the magnocellular nucleus of the [[bulbo_raquideo]] the command to freeze are disinhibited; “braking a brake” switches the behaviour on.[^3]",
+    "Left out of this entry is its role in cardiovascular responses and in vocalisation, which the open sources consulted do not detail.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It restrains pain from above, through the raphe and the locus coeruleus, and executes the freezing of fear that the amygdala orders.[^1][^3]",
+    "si_falla": "Without its descending brake, analgesia from stimulation and from opiates disappears.[^1]",
+    "conexiones": "It receives from the amygdala, the hypothalamus and the pain pathways; it sends to the nucleus raphe magnus, the locus coeruleus and the medulla.[^4][^2][^1][^3]",
+    "neurotransmisores": "Opiate receptors and endorphins; its output to the raphe mobilises serotonin and that to the locus coeruleus, noradrenaline; in the fear circuit, GABA and glutamate.[^1][^3]"
+  }
+}

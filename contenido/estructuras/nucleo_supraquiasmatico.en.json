@@ -1,0 +1,21 @@
+{
+  "id": "nucleo_supraquiasmatico",
+  "idioma": "en",
+  "nombre": "Suprachiasmatic nucleus",
+  "sinonimos": [
+    "SCN",
+    "biological clock"
+  ],
+  "anatomia": [
+    "A small [[nucleo|nucleus]] of the anterior region of the [[hipotalamo]], just above the optic chiasm, to which it owes its name.[^1][^4] Z-Anatomy does not separate it from the hypothalamus: it has no plate.[^5]"
+  ],
+  "fisiologia": [
+    "It is the master clock of the body: it coordinates daily and yearly timing, and in it sits the mechanism of the [[ritmo_circadiano]], the cycle of about 24 hours of which sleep and wakefulness are the most visible example.[^1][^2] The axons of light-sensitive neurons of the retina tell it how much light there is, and with that it keeps the internal clock synchronised with the outside.[^2]",
+    "Through it, light restrains the production of melatonin in the [[glandula_pineal]]: darkness stimulates it and light inhibits it.[^2][^3] With other nuclei of the hypothalamus, the [[talamo]] and the [[puente]] it controls the switch between sleep and wakefulness; the pons matters above all for REM sleep.[^3] When the internal cycle and the environment do not match, as after a long flight, jet lag appears: tiredness, irritability and insomnia.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "It is the 24-hour clock: set by the light from the retina, it marks when to sleep and when to release melatonin.[^1][^2]",
+    "si_falla": "If the clock and the environment do not match, jet lag: tiredness and insomnia.[^2]",
+    "conexiones": "It receives from the retina; it commands the pineal gland and the hypothalamic nuclei of sleep.[^2][^3]"
+  }
+}

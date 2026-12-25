@@ -1,0 +1,24 @@
+{
+  "id": "corteza_somatosensitiva_primaria",
+  "idioma": "en",
+  "nombre": "Primary somatosensory cortex",
+  "sinonimos": [
+    "S1",
+    "SI",
+    "Brodmann areas 1, 2 and 3",
+    "postcentral gyrus"
+  ],
+  "anatomia": [
+    "It occupies the postcentral [[circunvolucion|gyrus]], behind the central [[surco|sulcus]], and the posterior part of the paracentral lobule on the medial surface.[^2][^3][^7] It corresponds to Brodmann [[area_de_brodmann|areas]] 1, 2 and 3.[^1] In it end the axons of the ventral posterolateral and ventral posteromedial nuclei of the [[talamo]], which arrive through the posterior limb of the [[capsula_interna|internal capsule]].[^2][^3]"
+  ],
+  "fisiologia": [
+    "It processes touch, pressure, pain, itch, vibration, [[propiocepcion]] and kinaesthesia.[^1] The body is mapped point by point: foot and leg in the paracentral lobule, trunk, arm and hand in the upper part of the gyrus and the face in its lower half; fingers and lips take up a disproportionate space, the [[homunculo]].[^2][^4] That map makes it possible to locate the stimulus and to know what kind it is.[^2]",
+    "Its neurons combine discriminative touch and proprioception from the same area; as the information moves on, receptive fields grow and responses become more complex.[^3] Those that respond to sharp pain serve to locate it: this is the sensory part of pain, not the emotional one, which depends on the cingulate cortex and the [[insula]].[^3][^5] It also gives rise to part of the fibres of the corticospinal [[tracto]].[^6]",
+    "Its lesion produces, on the opposite side, loss of stimulus localisation and of the recognition of objects by shape, texture and size, loss of vibration sense, and fine motor clumsiness.[^3][^2]"
+  ],
+  "vistazo": {
+    "que_hace": "It receives the body's sensation relayed by the thalamus and orders it in a map, the homunculus: where and what is being touched.[^1][^2]",
+    "si_falla": "On the opposite side the stimulus cannot be located and an object cannot be recognised by touch.[^3]",
+    "conexiones": "It receives from the ventral posterolateral and posteromedial nuclei of the thalamus; its information converges on the posterior parietal cortex.[^2][^3]"
+  }
+}

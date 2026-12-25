@@ -1,0 +1,21 @@
+{
+  "id": "circunvolucion_parahipocampal",
+  "idioma": "en",
+  "nombre": "Parahippocampal gyrus",
+  "sinonimos": [
+    "hippocampal gyrus"
+  ],
+  "anatomia": [
+    "A gyrus on the medial surface of the [[lobulo_temporal]], between the collateral sulcus and the [[hipocampo]], which in front bends into a hook, the uncus.[^1][^5] Its anterior cortex is the six-layered [[corteza_entorrinal]], and the [[subiculo]] is the gradual transition between it and the three-layered cortex of the hippocampus.[^2] Behind, it continues into the isthmus of the [[circunvolucion_cingulada]] and forms the [[lobulo_limbico]] with it.[^1][^5] In Z-Anatomy it is the “medial occipitotemporal gyrus”, the name the TA2 gives its posterior continuation, and the plate is drawn with that mesh.[^6][^5]"
+  ],
+  "fisiologia": [
+    "It takes part in learning and [[memoria]]: it is the gateway of the hippocampus.[^1][^2] The entorhinal cortex is the main source of input to the hippocampus, through the perforant path, and receives in return the output of the cingulate cortex, thereby closing the [[circuito_de_papez|Papez circuit]].[^2] With the anterior and ventral part of the temporal lobe it forms the limbic association area, which joins emotion and memory; patient H. M., without those regions, could not form new explicit memories.[^3] The [[amigdala|amygdala]] projects directly to the entorhinal cortex.[^4]"
+  ],
+  "vistazo": {
+    "que_hace": "It is the entrance and exit gate of the hippocampus: what is going to be remembered passes through its entorhinal cortex.[^2][^1]",
+    "conexiones": "It receives from the cingulate cortex and the amygdala; it sends to the hippocampus through the perforant path.[^2][^4]"
+  },
+  "ejes": {
+    "partes": "By part"
+  }
+}

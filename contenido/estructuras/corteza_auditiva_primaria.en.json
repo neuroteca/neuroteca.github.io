@@ -1,0 +1,21 @@
+{
+  "id": "corteza_auditiva_primaria",
+  "idioma": "en",
+  "nombre": "Primary auditory cortex",
+  "sinonimos": [
+    "A1",
+    "Heschl's gyrus",
+    "Brodmann areas 41 and 42"
+  ],
+  "anatomia": [
+    "It occupies the transverse temporal [[circunvolucion|gyri]] of Heschl, on the upper surface of the superior temporal gyrus, hidden inside the lateral [[surco|sulcus]].[^1][^4] It corresponds to Brodmann [[area_de_brodmann|areas]] 41 and 42.[^3] Since it lies beneath the frontoparietal operculum, the plate shows it through it.[^5]"
+  ],
+  "fisiologia": [
+    "The whole auditory pathway relays in the [[cuerpo_geniculado_medial]] of the [[talamo]], which projects to this cortex through the sublenticular part of the [[capsula_interna|internal capsule]].[^2] It is tonotopically organised: the map of frequencies that arises in the cochlea is preserved up to here, with low frequencies more lateral.[^2] Since the pathway is bilateral from the superior olivary nucleus onwards, a lesion on one side alone produces no deafness in either ear.[^2] From it the information passes to other cortical areas and to [[area_de_wernicke|Wernicke's area]], where speech is processed.[^2][^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It receives the sound relayed by the medial geniculate body, ordered by frequency.[^2]",
+    "si_falla": "A lesion on one side does not cause deafness: the pathway is bilateral.[^2]",
+    "conexiones": "It receives from the medial geniculate body of the thalamus; it sends to the auditory association cortex and Wernicke's area.[^2][^1]"
+  }
+}

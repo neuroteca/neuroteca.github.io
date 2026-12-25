@@ -1,0 +1,23 @@
+{
+  "id": "nucleos_basolaterales",
+  "idioma": "en",
+  "nombre": "Basolateral nuclei of the amygdala",
+  "sinonimos": [
+    "basolateral complex",
+    "BLA",
+    "lateral and basal nuclei of the amygdala"
+  ],
+  "anatomia": [
+    "A group of [[nucleo|nuclei]] of the [[amigdala|amygdala]], the lateral, the basal and the accessory basal, which form its largest part.[^6][^2] The lateral nucleus is the sensory entrance gate; the basal nucleus projects to the [[nucleo_central_amigdala]] and, between the two and it, lie the [[celulas_intercaladas]].[^2][^3]"
+  ],
+  "fisiologia": [
+    "They receive from all the senses: the fast, coarse pathway that comes directly from the [[talamo]] and the slow, precise one that comes from the cortex, plus information from the [[hipocampo]] about context.[^1][^2] In the lateral nucleus the neutral and the aversive stimulus coincide during fear [[condicionamiento|conditioning]], and there the synapse that brings the neutral stimulus is strengthened: conditioning induces an associative [[potenciacion_a_largo_plazo]] in the amygdala.[^2][^4]",
+    "Their output passes to the central nucleus, directly and through the intercalated cells, which restrain it.[^3] They also project to the orbitofrontal cortex and the [[nucleo_accumbens|ventral striatum]], through which emotion influences behaviour: their lesion prevents associating a stimulus with the reward value of food.[^1] They thereby support emotional, implicit [[memoria]]: the patient with an amygdala lesion does not become conditioned but remembers the pairing; the one with a hippocampal lesion, the reverse.[^1][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "They learn which stimulus announces danger or reward: there the cue is associated with what follows.[^2][^1]",
+    "si_falla": "Conditioned fear and the reward value of a stimulus are not learnt, although the event is remembered.[^1]",
+    "conexiones": "They receive from the thalamus, the cortex and the hippocampus; they send to the central nucleus, directly and through the intercalated cells, and to the orbitofrontal cortex and the ventral striatum.[^2][^3][^1]",
+    "neurotransmisores": "Their projection to the central nucleus is excitatory, with glutamate; the intercalated cells that restrain it use GABA.[^3]"
+  }
+}

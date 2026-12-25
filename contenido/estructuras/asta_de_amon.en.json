@@ -1,0 +1,23 @@
+{
+  "id": "asta_de_amon",
+  "idioma": "en",
+  "nombre": "Ammon's horn",
+  "sinonimos": [
+    "hippocampus proper",
+    "fields CA1, CA2 and CA3",
+    "cornu ammonis"
+  ],
+  "anatomia": [
+    "It is the hippocampus proper: three-layered cortex rolled up on the medial surface of the [[lobulo_temporal]], inside the temporal horn of the lateral [[ventriculo]], divided into fields CA1 to CA3 (from cornu ammonis).[^1][^4] CA3 is the part that the [[circunvolucion_dentada]] embraces; its principal neurons are the pyramidal cells, with dendrites parallel to one another and perpendicular to the layer.[^1]"
+  ],
+  "fisiologia": [
+    "It is the core of the circuit of the [[hipocampo]]: the pyramidal cells of CA3 receive the mossy fibres from the dentate gyrus and project through the Schaffer collaterals to those of CA1, whose output passes through the [[subiculo]] to the [[fornix]].[^1] At the [[sinapsis|synapse]] between CA3 and CA1 is where [[potenciacion_a_largo_plazo]] is studied, the lasting increase in synaptic strength proposed as the mechanism of declarative [[memoria]]; it depends on the NMDA receptor of [[glutamato]].[^2][^3]",
+    "Its pyramidal cells are the engine of temporal lobe epilepsy: their arrangement makes them prone to fire in synchrony, and the basket cells, which restrain them with [[gaba|GABA]], are the brake whose loss unleashes it; picrotoxin, which blocks that brake, reproduces the seizure activity.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It processes in a chain, from CA3 to CA1, what enters through the dentate gyrus; at its synapses the connections that store what is learnt are strengthened.[^1][^2]",
+    "si_falla": "Without it no new memories are formed; if its pyramidal cells lose their brake, temporal lobe epilepsy.[^2][^1]",
+    "conexiones": "It receives from the dentate gyrus and the entorhinal cortex; it sends through the subiculum to the fornix.[^1]",
+    "neurotransmisores": "Its pyramidal cells signal with glutamate; the basket cells that restrain them, with GABA.[^3][^1]"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "area_de_broca",
+  "idioma": "en",
+  "nombre": "Broca's area",
+  "sinonimos": [
+    "Brodmann areas 44 and 45",
+    "motor speech area"
+  ],
+  "anatomia": [
+    "It occupies the opercular and triangular parts of the inferior frontal [[circunvolucion|gyrus]], in the posterior region of the [[lobulo_frontal]], almost always of the left hemisphere.[^2][^1][^4] It corresponds to Brodmann [[area_de_brodmann|areas]] 44 and 45.[^1]"
+  ],
+  "fisiologia": [
+    "It handles the motor mechanisms of speech formulation.[^2] In Wernicke's classic model, the representation of the word arrives here from [[area_de_wernicke|Wernicke's area]] through the arcuate fasciculus and is turned into a motor representation that makes speaking possible; today that model is regarded as a simplification.[^1]",
+    "Its lesion produces Broca's [[afasia|aphasia]], which is expressive: slow, non-fluent speech, impaired articulation and no prosody, with comprehension apparently preserved in conversation.[^1][^3] That comprehension is partly an illusion: sentences whose grammar matters fail, such as “the boy whom the girl is chasing is tall”.[^1] It is almost always accompanied by apraxia of speech, tied to the neighbouring [[insula]].[^1]",
+    "Language is [[lateralizacion_hemisferica|lateralised]] to the left in close to 96 % of people, somewhat less among left-handers; the right inferior frontal gyrus, its mirror, produces prosody, the emotional intonation of speech.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It turns what one wants to say into the movements of speech.[^2][^1]",
+    "si_falla": "Broca's aphasia: slow, halting speech, with comprehension nearly preserved.[^1][^3]",
+    "conexiones": "It receives from Wernicke's area through the arcuate fasciculus.[^1]"
+  }
+}

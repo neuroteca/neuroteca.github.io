@@ -1,0 +1,23 @@
+{
+  "id": "lobulo_limbico",
+  "idioma": "en",
+  "nombre": "Limbic lobe",
+  "sinonimos": [
+    "limbic cortex",
+    "fornicate gyrus",
+    "limbic gyrus"
+  ],
+  "anatomia": [
+    "A ring of cortex on the medial surface of the hemisphere that surrounds the [[cuerpo_calloso]] and the [[diencefalo]]: it is formed by the [[circunvolucion_cingulada]], above the corpus callosum, and the [[circunvolucion_parahipocampal]], on the medial surface of the [[lobulo_temporal]], joined behind by the isthmus.[^1][^5] At its edge, rolled up inside the temporal horn of the lateral [[ventriculo]], lies the [[hipocampo]].[^2][^5] It is not a true lobe but a functional grouping of parts of the other lobes.[^1][^3]"
+  ],
+  "fisiologia": [
+    "Its cortex is the part of the [[corteza_cerebral]] that belongs to the [[sistema_limbico]]: it takes part in [[memoria]] and learning, in motivated behaviour and in emotion.[^1][^3] It is the limbic association area, the one that joins emotion with memory: patient H. M., without his medial temporal regions, could not form new explicit memories.[^4] With the [[cuerpos_mamilares]] of the [[hipotalamo]] and the anterior nucleus of the [[talamo]] it closes the [[circuito_de_papez|Papez circuit]].[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "It joins emotion with memory: its cortex is the limbic part of the cerebral cortex.[^3][^4]",
+    "conexiones": "It receives from the anterior nucleus of the thalamus and sends to the entorhinal cortex and the hippocampus; with the mammillary bodies it closes the Papez circuit.[^2]"
+  },
+  "ejes": {
+    "partes": "By part"
+  }
+}

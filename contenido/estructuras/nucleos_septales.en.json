@@ -1,0 +1,20 @@
+{
+  "id": "nucleos_septales",
+  "idioma": "en",
+  "nombre": "Septal nuclei",
+  "sinonimos": [
+    "septal area",
+    "septal region",
+    "septum"
+  ],
+  "anatomia": [
+    "A group of [[nucleo|nuclei]] of the basal forebrain, on the medial surface of the hemisphere, which the TA2 lists together with the diagonal band.[^5] The septal region also includes the basal nucleus of Meynert.[^1]"
+  ],
+  "fisiologia": [
+    "They receive the output of the [[hipocampo]] through the precommissural [[fornix]] and return input to it, together with the basal nucleus of Meynert, by the same route.[^1] The stria terminalis and the ventral amygdalofugal pathway join them with the [[amigdala|amygdala]], which receives visceral information from them, and the medial forebrain bundle joins them with the [[hipotalamo]].[^2][^3][^4] Those pathways are essential for the normal expression and control of emotion, learning and reproductive behaviour.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "A crossroads between the hippocampus, the amygdala and the hypothalamus in the circuits of emotion and memory.[^1][^2]",
+    "conexiones": "With the hippocampus through the fornix, with the amygdala through the stria terminalis and with the hypothalamus through the medial forebrain bundle.[^1][^2][^4]"
+  }
+}

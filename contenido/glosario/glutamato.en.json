@@ -1,0 +1,14 @@
+{
+  "id": "glutamato",
+  "idioma": "en",
+  "nombre": "Glutamate",
+  "sinonimos": [
+    "glutamic acid"
+  ],
+  "definicion": "The amino acid that is the main excitatory neurotransmitter of the central nervous system: it moves the neuron that receives it closer to its firing threshold.",
+  "explicacion": [
+    "Most excitatory postsynaptic potentials in the nervous system are produced by glutamate opening its non-NMDA ionotropic receptors (AMPA and kainate), permeable to sodium and potassium.[^1][^2] The [[sinapsis|synapse]] between the sensory neuron and the [[motoneurona]] of the stretch [[reflejo|reflex]] is glutamatergic; each excitatory potential there measures barely 1 mV, so the temporal and spatial summation of many is needed to reach threshold.[^2]",
+    "The NMDA receptor is special: its channel is plugged by magnesium and opens only if, besides glutamate, the membrane is already depolarised; it lets calcium in, and that double condition makes it a coincidence detector.[^1] Its activation is necessary to induce [[potenciacion_a_largo_plazo]] at the synapse between CA3 and CA1 of the [[hipocampo]].[^1][^3] Glial cells take up the surplus glutamate and return it to the neuron as glutamine; [[gaba|GABA]] is also made from it.[^1]",
+    "Its excess kills: after a stroke or a head injury, the massive release of glutamate overstimulates the receptors and the sustained entry of calcium through the NMDA receptor damages the neuron; this is excitotoxicity.[^1]"
+  ]
+}

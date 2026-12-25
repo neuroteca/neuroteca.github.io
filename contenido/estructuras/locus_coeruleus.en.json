@@ -1,0 +1,21 @@
+{
+  "id": "locus_coeruleus",
+  "idioma": "en",
+  "nombre": "Locus coeruleus",
+  "sinonimos": [
+    "locus caeruleus",
+    "nucleus coeruleus"
+  ],
+  "anatomia": [
+    "A small pigmented [[nucleo|nucleus]] of the tegmentum of the [[puente]], beneath the floor of the fourth [[ventriculo]]: fewer than 2,000 neurons per side.[^1][^4] Z-Anatomy does not model it: it has no plate.[^5]"
+  ],
+  "fisiologia": [
+    "It is the most influential group of [[noradrenalina]] cells in the brain: with so few neurons, its axons innervate almost the whole [[telencefalo]] and [[diencefalo]], as well as the [[cerebelo]] and the [[medula_espinal]].[^1] Much of that noradrenaline is released by volume transmission, from terminals without a classic synapse, and diffuses through the tissue.[^1]",
+    "It regulates vigilance: it is silent during sleep and states of low alertness, and fires strongly at intense stimuli; it thus filters out weak stimuli and enhances moderate ones, with alpha-2 receptors as a key piece.[^1] Its descending, adrenergic fibres run down the dorsolateral funiculus and form part, with the [[sustancia_gris_periacueductal]] and the [[nucleos_del_rafe]], of the pathway that restrains pain in the posterior horn.[^2] The [[hipotalamo]] receives fibres carrying noradrenaline and serotonin from the brainstem.[^3]"
+  ],
+  "vistazo": {
+    "que_hace": "It distributes noradrenaline throughout the brain and sets the level of alertness: silent in sleep, firing at anything intense.[^1]",
+    "conexiones": "It sends to almost all the cortex, to the thalamus and hypothalamus, to the cerebellum and to the spinal cord; it receives from the periaqueductal grey.[^1][^2]",
+    "neurotransmisores": "Noradrenaline.[^1]"
+  }
+}

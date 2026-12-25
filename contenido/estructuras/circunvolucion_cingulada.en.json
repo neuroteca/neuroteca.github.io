@@ -1,0 +1,21 @@
+{
+  "id": "circunvolucion_cingulada",
+  "idioma": "en",
+  "nombre": "Cingulate gyrus",
+  "sinonimos": [
+    "cingulate cortex",
+    "anterior and posterior cingulate cortex"
+  ],
+  "anatomia": [
+    "An arch of cortex on the medial surface of the hemisphere that runs just above the [[cuerpo_calloso]], separated from the rest of the [[lobulo_frontal]] and the [[lobulo_parietal]] by the cingulate [[surco|sulcus]]; behind, it narrows into the isthmus and continues into the [[circunvolucion_parahipocampal]].[^6][^7] With the latter it forms the [[lobulo_limbico]].[^6] Beneath it runs the cingulum, a bundle of [[sustancia_blanca]] that bears its name.[^7]"
+  ],
+  "fisiologia": [
+    "It is the cortical station of the [[circuito_de_papez|Papez circuit]]: it receives from the anterior nucleus of the [[talamo]], which the [[cuerpos_mamilares]] reach through the mammillothalamic tract, and projects to the [[corteza_entorrinal]], which returns to the [[hipocampo]]; that loop is related to learning, memory, emotion and social behaviour.[^1][^2] It also receives fibres from the precommissural [[fornix]] and projects to temporal, orbital and olfactory areas.[^1]",
+    "Its anterior part is tied to emotion: it sends auditory, visual and somatic sensory information to the [[amigdala|amygdala]], and receives from it, through the ventral amygdalofugal pathway, part of the conscious perception of emotion.[^4] With the orbital and medial prefrontal cortex it takes part in attention, planning and rule learning, and its activation is abnormal in schizophrenia.[^3]",
+    "It is where pain hurts: with the [[insula]], it receives from the intralaminar nuclei of the thalamus the emotional component of pain, while the primary somatosensory cortex receives the sensory one.[^5] Under hypnotic suggestion, changing how unpleasant a stimulus feels changes the activity of the anterior cingulate cortex without changing that of the somatosensory cortex: the emotion of pain is independent of the sensation.[^5]"
+  ],
+  "vistazo": {
+    "que_hace": "It puts emotion into memory and into pain: a station of the Papez circuit and the seat of the affective component of pain.[^1][^5]",
+    "conexiones": "It receives from the anterior nucleus of the thalamus, from the intralaminar nuclei and from the amygdala; it sends to the entorhinal cortex, the amygdala and the prefrontal cortex.[^1][^5][^4][^3]"
+  }
+}

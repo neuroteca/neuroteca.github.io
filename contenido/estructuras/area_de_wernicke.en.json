@@ -1,0 +1,22 @@
+{
+  "id": "area_de_wernicke",
+  "idioma": "en",
+  "nombre": "Wernicke's area",
+  "sinonimos": [
+    "Brodmann area 22",
+    "auditory association cortex",
+    "receptive language area"
+  ],
+  "anatomia": [
+    "Auditory association cortex of the left hemisphere, in the posterior part of the superior temporal [[circunvolucion|gyrus]], at the junction of the [[lobulo_temporal|temporal]], [[lobulo_parietal|parietal]] and [[lobulo_occipital|occipital]] lobes; the inferior parietal gyrus is usually included in it.[^1][^2] It corresponds to Brodmann [[area_de_brodmann|area]] 22.[^1] The plate paints it with the planum temporale, the upper surface of the superior temporal gyrus behind the [[corteza_auditiva_primaria]].[^5][^6]"
+  ],
+  "fisiologia": [
+    "It receives the output of the primary auditory cortex, and heard speech is processed in it; it also matters for reading.[^4][^2] In the classic model, the representation of the word passes from here to [[area_de_broca|Broca's area]] through the arcuate fasciculus, and the neighbouring angular gyrus joined what was heard with what was read; today that model is regarded as a simplification.[^1]",
+    "Its lesion produces Wernicke's [[afasia|aphasia]], which is receptive: speech is fluent, effortless and melodic, but the content is jumbled, with invented words and substitutions of meaning, and comprehension fails.[^1][^3] Conduction aphasia, with severely impaired repetition and relatively preserved comprehension and speech, is due mostly to lesions of areas 39 and 40, not only to a cut of the arcuate fasciculus.[^1][^3] The right posterior temporoparietal region, its mirror, understands prosody.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It gives meaning to heard and read language.[^2][^1]",
+    "si_falla": "Wernicke's aphasia: fluent but meaningless speech, and what is heard is not understood.[^1][^3]",
+    "conexiones": "It receives from the primary auditory cortex; it sends to Broca's area through the arcuate fasciculus.[^4][^1]"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "corteza_motora_primaria",
+  "idioma": "en",
+  "nombre": "Primary motor cortex",
+  "sinonimos": [
+    "M1",
+    "Brodmann area 4",
+    "precentral gyrus"
+  ],
+  "anatomia": [
+    "It occupies the precentral [[circunvolucion|gyrus]], just in front of the central [[surco|sulcus]], and continues on the medial surface of the hemisphere in the anterior part of the paracentral lobule.[^1][^5] It corresponds to Brodmann [[area_de_brodmann|area]] 4.[^1] Its [[corteza]] is agranular, without a layer 4, and its layer 5, the output layer, contains the giant cells of Betz.[^1]"
+  ],
+  "fisiologia": [
+    "It is organised somatotopically, as a [[homunculo]]: the leg lies on the medial surface and the face in the most lateral part, and hands and face take up a disproportionate space.[^1][^2] The map represents movements of body parts rather than individual muscles: the contraction of a single muscle corresponds to activity over a wide zone.[^1]",
+    "Its neurons are the upper [[motoneurona|motor neurons]]: their axons descend through the corticospinal [[tracto]] to the [[medula_espinal]] and command the neurons that contract skeletal muscle.[^2][^3] It contributes about 30 % of the corticospinal fibres; fibres also leave from the [[corteza_premotora|premotor]] and the [[corteza_somatosensitiva_primaria|somatosensory]] cortex.[^1]",
+    "It encodes the force and direction of the movement as a whole, not the force of each muscle, which is what the alpha motor neurons encode; also its amplitude and speed.[^1] It receives from other cortical areas and, always through the [[talamo]], from the [[cerebelo]] and the [[ganglios_basales|basal ganglia]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It executes voluntary movement: its upper motor neurons command the spinal cord with the force and direction of each movement.[^1][^2]",
+    "conexiones": "It receives from the premotor and somatosensory cortices and, through the thalamus, from the cerebellum and the basal ganglia; it sends the corticospinal tract to the spinal cord.[^1][^3]"
+  }
+}
