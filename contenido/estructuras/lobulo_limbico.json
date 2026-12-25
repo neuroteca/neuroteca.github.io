@@ -1,0 +1,69 @@
+{
+  "id": "lobulo_limbico",
+  "tipo": "estructura",
+  "nombre": "Lóbulo límbico",
+  "termino_latin": "Lobus limbicus",
+  "sinonimos": [
+    "corteza límbica",
+    "circunvolución fornicada",
+    "circunvolución límbica"
+  ],
+  "nivel_detalle": "N2",
+  "anatomia": [
+    "Anillo de corteza de la cara medial del hemisferio que rodea el [[cuerpo_calloso]] y el [[diencefalo]]: lo forman la [[circunvolucion_cingulada]], por encima del cuerpo calloso, y la [[circunvolucion_parahipocampal]], en la cara medial del [[lobulo_temporal]], unidas por detrás por el istmo.[^1][^5] En su borde, enrollado dentro del asta temporal del [[ventriculo]] lateral, está el [[hipocampo]].[^2][^5] No es un lóbulo verdadero, sino una agrupación funcional de partes de los otros lóbulos.[^1][^3]"
+  ],
+  "fisiologia": [
+    "Su corteza es la parte de la [[corteza_cerebral]] que pertenece al [[sistema_limbico]]: participa en la [[memoria]] y el aprendizaje, en la conducta motivada y en la emoción.[^1][^3] Es el área de asociación límbica, la que une la emoción con la memoria: el paciente H. M., sin sus regiones temporales mediales, no pudo formar recuerdos explícitos nuevos.[^4] Con los [[cuerpos_mamilares]] del [[hipotalamo]] y el núcleo anterior del [[talamo]] cierra el [[circuito_de_papez|circuito de Papez]].[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Une la emoción con la memoria: su corteza es la parte límbica de la corteza cerebral.[^3][^4]",
+    "conexiones": "Recibe del núcleo anterior del tálamo y envía a la corteza entorrinal y al hipocampo; con los cuerpos mamilares cierra el circuito de Papez.[^2]"
+  },
+  "fuentes": [
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartado The Cerebrum (Cerebral Cortex, Lobes of the Cerebral Cortex, Brodmann, Subcortical Structures); figuras 13.6 a 13.8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "Wright A. Higher Cortical Functions: Association and Executive Processing. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 9",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§9.1 a 9.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5507 (lobus limbicus), 5508 (gyrus limbicus), 5512 (gyrus fornicatus), 5513 (gyrus cinguli), 5514 (isthmus gyri cinguli), 5515 (gyrus parahippocampalis) y 5518 (hippocampus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [
+    {
+      "eje": "partes",
+      "nombre_visible": "Por partes",
+      "principal": true,
+      "partes": [
+        "circunvolucion_cingulada",
+        "circunvolucion_parahipocampal",
+        "hipocampo"
+      ]
+    }
+  ],
+  "activos": []
+}

@@ -9,12 +9,17 @@
   ],
   "nivel_detalle": "N2",
   "anatomia": [
-    "Estructura cortical enrollada en la parte medial del [[lobulo_temporal]], medial al asta inferior del [[ventriculo]] lateral.[^1][^2][^4] Su nombre significa «caballito de mar» en griego; también se llama asta de Amón.[^1] La formación del hipocampo reúne la circunvolución dentada, el hipocampo propiamente dicho, con sus campos CA1 y CA3, y el subículo, zona de paso hacia la circunvolución parahipocampal.[^1][^4] A diferencia de la neocorteza de seis capas, es corteza de tres capas, y la circunvolución dentada y el hipocampo forman dos «C» encajadas.[^1]"
+    "Estructura cortical enrollada en la parte medial del [[lobulo_temporal]], medial al asta inferior del [[ventriculo]] lateral.[^1][^2][^4] Su nombre significa «caballito de mar» en griego; también se llama asta de Amón.[^1] La formación del hipocampo reúne la [[circunvolucion_dentada]], el hipocampo propiamente dicho o [[asta_de_amon]], con sus campos CA1 y CA3, y el [[subiculo]], zona de paso hacia la [[circunvolucion_parahipocampal]].[^1][^4] A diferencia de la neocorteza de seis capas, es corteza de tres capas, y la circunvolución dentada y el hipocampo forman dos «C» encajadas.[^1]"
   ],
   "fisiologia": [
-    "Su entrada principal viene de la corteza entorrinal, por la vía perforante, a las células granulares de la circunvolución dentada; estas envían fibras musgosas a las piramidales de CA3, que proyectan por las colaterales de Schaffer a CA1, y la salida pasa por el subículo al fórnix.[^1] El fórnix lleva fibras a los núcleos septales, el estriado ventral y la corteza cingulada y, tras la comisura anterior, a los cuerpos mamilares del [[hipotalamo]] y a los núcleos anteriores del [[talamo]]; con la corteza cingulada y la entorrinal cierra el circuito de Papez.[^1]",
-    "Es crítico para formar [[memoria|recuerdos]] nuevos de hechos y acontecimientos: el paciente H. M., tras perder ambos hipocampos, no pudo formar memorias nuevas, aunque conservó las antiguas y siguió aprendiendo destrezas.[^1][^3][^2] Consolida la memoria a corto plazo en memoria a largo plazo, que se guarda en otra parte, como la corteza.[^2][^3] La destrucción de los cuerpos mamilares, en el síndrome de Korsakoff, produce la misma dificultad para formar recuerdos.[^1] En él se describió la potenciación a largo plazo, el cambio de fuerza de las sinapsis con la actividad que se propone como mecanismo de almacenamiento.[^1]"
+    "Su entrada principal viene de la [[corteza_entorrinal]], por la vía perforante, a las células granulares de la circunvolución dentada; estas envían fibras musgosas a las piramidales de CA3, que proyectan por las colaterales de Schaffer a CA1, y la salida pasa por el subículo al [[fornix|fórnix]].[^1] El fórnix lleva fibras a los [[nucleos_septales]], el [[nucleo_accumbens|estriado ventral]] y la corteza cingulada y, tras la comisura anterior, a los cuerpos mamilares del [[hipotalamo]] y a los núcleos anteriores del [[talamo]]; con la corteza cingulada y la entorrinal cierra el [[circuito_de_papez|circuito de Papez]].[^1]",
+    "Es crítico para formar [[memoria|recuerdos]] nuevos de hechos y acontecimientos: el paciente H. M., tras perder ambos hipocampos, no pudo formar memorias nuevas, aunque conservó las antiguas y siguió aprendiendo destrezas.[^1][^3][^2] Consolida la memoria a corto plazo en memoria a largo plazo, que se guarda en otra parte, como la corteza.[^2][^3] La destrucción de los cuerpos mamilares, en el síndrome de Korsakoff, produce la misma dificultad para formar recuerdos.[^1] En él se describió la [[potenciacion_a_largo_plazo]], el cambio de fuerza de las sinapsis con la actividad que se propone como mecanismo de almacenamiento.[^1]"
   ],
+  "vistazo": {
+    "que_hace": "Forma los recuerdos nuevos de hechos y acontecimientos y los consolida en memoria a largo plazo, que se guarda en la corteza.[^1][^3][^2]",
+    "si_falla": "Sin los dos hipocampos no se forman recuerdos nuevos, aunque se conserven los antiguos y se aprendan destrezas, como en H. M.[^1][^3]",
+    "conexiones": "Entra por la corteza entorrinal (vía perforante) y sale por el fórnix a los núcleos septales, el estriado ventral, la corteza cingulada, los cuerpos mamilares y el tálamo anterior.[^1]"
+  },
   "fuentes": [
     {
       "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
@@ -43,6 +48,18 @@
   ],
   "autoria": "agente",
   "estado": "borrador",
-  "divisiones": [],
+  "divisiones": [
+    {
+      "eje": "partes",
+      "nombre_visible": "Por partes",
+      "principal": true,
+      "partes": [
+        "circunvolucion_dentada",
+        "asta_de_amon",
+        "subiculo",
+        "fornix"
+      ]
+    }
+  ],
   "activos": []
 }
