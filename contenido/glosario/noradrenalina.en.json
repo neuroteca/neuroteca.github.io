@@ -6,5 +6,10 @@
     "norepinephrine",
     "NA",
     "NE"
+  ],
+  "definicion": "A neurotransmitter of the catecholamine group that regulates the level of alertness in the brain and mediates the sympathetic response in the body.",
+  "explicacion": [
+    "In the brain it is produced mostly by neurons of the medulla and the pons; the most influential group is the [[locus_coeruleus]], which with fewer than 2,000 cells per side innervates almost the whole [[telencefalo]] and [[diencefalo]], the [[cerebelo]] and the [[medula_espinal]], largely by volume transmission.[^1] It regulates vigilance: the locus coeruleus is silent in sleep and fires at intense stimuli, filters out weak ones and enhances moderate ones.[^1] In the central nervous system alpha-1 receptors are excitatory, alpha-2 inhibitory, and beta receptors act through cyclic AMP.[^1]",
+    "It is linked to mood disorders: antidepressants that act on it work, and its metabolites are low in depression and high in mania.[^1] In the periphery it is the [[neurotransmisor]] of the sympathetic division of the [[sistema_nervioso_autonomo]], and the adrenal medulla releases it into the blood together with adrenaline, the key molecule of the fight-or-flight response.[^2]"
   ]
 }

@@ -5,5 +5,10 @@
   "sinonimos": [
     "intercalated cell masses",
     "ITC"
+  ],
+  "definicion": "Groups of inhibitory, GABAergic neurons located between the basolateral nuclei and the central nucleus of the amygdala, which restrain the output of fear.",
+  "explicacion": [
+    "They receive the excitatory projection from the [[nucleos_basolaterales]] and from the medial prefrontal cortex, and inhibit with [[gaba|GABA]] the output neurons of the [[nucleo_central_amigdala]].[^1][^3] They are the piece that explains the [[extincion|extinction]] of fear: stimulating the medial prefrontal cortex reduces the response of the central nucleus, and destroying them after extinction makes conditioned fear return.[^3][^2]",
+    "In plain words: the prefrontal cortex excites a brake, and exciting a brake brakes; that is why more prefrontal activity means less fear.[^1]"
   ]
 }

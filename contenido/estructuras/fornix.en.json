@@ -4,5 +4,15 @@
   "nombre": "Fornix",
   "sinonimos": [
     "cerebral trigone"
-  ]
+  ],
+  "anatomia": [
+    "An arch-shaped bundle of [[sustancia_blanca]] that joins the [[hipocampo]] to the [[hipotalamo]] and the septal area.[^1][^2][^3] It arises as the alveus over the hippocampus, gathers into the fimbria, rises as the crus on each side, the two crura join at the hippocampal commissure and form the body of the fornix beneath the [[cuerpo_calloso]]; in front it descends as the column and, on reaching the anterior commissure, divides.[^1][^3]"
+  ],
+  "fisiologia": [
+    "It carries, in both directions, the output and the input of the hippocampus.[^1] Its precommissural part goes to the [[nucleos_septales]], the [[nucleo_accumbens|ventral striatum]] and the [[circunvolucion_cingulada|cingulate cortex]]; some fibres cross through the anterior commissure to the hippocampus of the other side; the postcommissural part goes to the [[cuerpos_mamilares]] and the anterior nuclei of the [[talamo]].[^1][^2] Through it the input from the basal nucleus of Meynert, in the septal region, and from the mammillary bodies returns to the hippocampus.[^1] It is the first stretch of the [[circuito_de_papez|Papez circuit]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It is the cable of the hippocampus: it carries its output to the septum, the hypothalamus and the thalamus, and brings its input back.[^1]",
+    "conexiones": "From the subiculum to the septal nuclei, the ventral striatum, the cingulate cortex, the mammillary bodies and the anterior thalamus.[^1][^2]"
+  }
 }

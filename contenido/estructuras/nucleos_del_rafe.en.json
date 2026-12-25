@@ -6,5 +6,18 @@
     "raphe",
     "nucleus raphe magnus",
     "dorsal raphe nucleus"
-  ]
+  ],
+  "anatomia": [
+    "A chain of [[nucleo|nuclei]] in the midline of the [[tronco_encefalico]], within the [[formacion_reticular]], from the [[mesencefalo]] to the [[bulbo_raquideo]]; the TA2 lists them by level: of the pons (median and posterior or dorsal) and of the medulla (pallidus, obscurus and magnus).[^3] They are grouped in two sets: a caudal, medullary one, which projects to the [[medula_espinal]], and a rostral, midbrain and pontine one, which provides more than 80 % of the [[serotonina]] of the forebrain.[^1] Z-Anatomy does not model them: they have no plate.[^4]"
+  ],
+  "fisiologia": [
+    "The rostral group, with the dorsal raphe nucleus, distributes serotonin throughout the forebrain, largely by volume transmission, like the catecholamines.[^1] Low levels of serotonin are associated with depression, and the inhibitors of its reuptake are among the most effective drugs against it; its lack is also related to insomnia.[^1]",
+    "The caudal group restrains pain: the nucleus raphe magnus, in the rostral ventral medulla, receives from the [[sustancia_gris_periacueductal]] and descends through the dorsolateral funiculus to the posterior horn, where serotonin inhibits the painful input.[^2] Stimulating it produces analgesia that is blocked by naloxone, and depleting serotonin abolishes both that analgesia and that of opiates.[^2]"
+  ],
+  "vistazo": {
+    "que_hace": "They distribute serotonin: the rostral ones throughout the forebrain (mood, sleep), the magnus towards the cord to restrain pain.[^1][^2]",
+    "si_falla": "Little serotonin is associated with depression and insomnia; without it there is no analgesia from opiates or from stimulation.[^1][^2]",
+    "conexiones": "They receive from the periaqueductal grey; they send to the cortex, the limbic system and the hypothalamus (rostral) and to the posterior horn of the cord (caudal).[^2][^1]",
+    "neurotransmisores": "Serotonin.[^1]"
+  }
 }

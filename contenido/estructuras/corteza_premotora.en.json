@@ -6,5 +6,16 @@
     "Brodmann area 6",
     "supplementary motor area",
     "SMA"
-  ]
+  ],
+  "anatomia": [
+    "A strip of cortex of the [[lobulo_frontal]] just in front of the [[corteza_motora_primaria]]: the premotor cortex, more lateral, and the supplementary motor area, more medial and superior.[^2] It occupies the posterior part of the superior and middle frontal [[circunvolucion|gyri]], which Z-Anatomy models whole and without separating this zone; that is why on the plate it is painted together with the [[corteza_prefrontal]].[^4]"
+  ],
+  "fisiologia": [
+    "The premotor cortex selects the motor plan appropriate for a voluntary movement, while the primary motor cortex executes it; its “motor set” neurons fire during the wait, before the go signal.[^1][^2] Some of them, the mirror neurons, respond both when the animal performs an action and when it sees or hears another perform it.[^1] Its stimulation produces more complex postures than that of the primary motor cortex, and it projects both to it and directly to the [[medula_espinal]].[^1]",
+    "The supplementary motor area programmes complex sequences of movements and coordinates the movements of both sides of the body; it chooses movements from remembered sequences, while the premotor cortex chooses them from visual cues.[^1][^2] It is also active when a sequence is mentally rehearsed, while the primary motor cortex stays silent.[^1] In front lie the frontal eye fields, which move the eyes towards a stimulus.[^2][^3]"
+  ],
+  "vistazo": {
+    "que_hace": "It prepares movement before it happens: the premotor cortex chooses the plan according to what is seen, and the supplementary motor area programmes learnt sequences and coordinates the two hands.[^1][^2]",
+    "conexiones": "It receives from other cortical areas and, through the thalamus, from the cerebellum and the basal ganglia; it sends to the primary motor cortex and directly to the spinal cord.[^1]"
+  }
 }

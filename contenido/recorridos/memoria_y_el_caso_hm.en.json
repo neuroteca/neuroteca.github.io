@@ -6,5 +6,852 @@
     "declarative memory",
     "memory consolidation",
     "patient H.M."
+  ],
+  "resumen": [
+    "This tour follows an afternoon of study: why a definition you have just read slips away as soon as you look at your phone, why it stays when you tie it to something of your own, why you remember it better after sleeping and why, years later, you keep the idea but not the night you learnt it.[^7][^13][^12] The pieces are the [[corteza_cerebral|cortex]], the [[corteza_prefrontal|prefrontal cortex]], the [[corteza_entorrinal|entorhinal cortex]] and the [[hipocampo|hippocampus]] of the [[lobulo_temporal|temporal lobe]], the [[amigdala|amygdala]], the [[cuerpos_mamilares|mammillary bodies]] and, by another route, the [[ganglios_basales|basal ganglia]] and the [[cerebelo|cerebellum]].[^5][^6]",
+    "The case that puts it to the test is that of H.M., the patient who in 1953 lost both hippocampi in an operation against epilepsy and never again formed a new memory of facts, although he kept the old ones, his intelligence and the ability to learn skills without knowing he had practised them.[^1][^2] Almost everything the train tells came from him.[^2]"
+  ],
+  "escena": {
+    "titulo": "The afternoon before the exam",
+    "texto": "You read a definition and five seconds later you repeat it without looking. The phone rings, you answer, and when you come back you no longer remember it. You read it again and tie it to an example from your own life: that one stays. You sleep. The next day you remember it better than last night. Years later you still know the idea, but you do not remember the afternoon you studied it; and riding a bike, which you learnt as a child without studying, you never forgot.",
+    "pregunta": "Where was the definition during the five seconds you were repeating it without looking? And where is the idea you keep years later now?",
+    "momentos": [
+      {
+        "texto": "You repeat the definition five seconds later without looking.",
+        "pista": "holding it, not storing it"
+      },
+      {
+        "texto": "You answer the phone and it slips away.",
+        "pista": "what is not rehearsed is lost"
+      },
+      {
+        "texto": "You tie it to an example of your own and it stays.",
+        "pista": "binding pieces"
+      },
+      {
+        "texto": "The next day you remember it better than last night.",
+        "pista": "the night works"
+      },
+      {
+        "texto": "Years later you know the idea, not the afternoon; and the bike is never forgotten.",
+        "pista": "two stores, two routes"
+      }
+    ],
+    "nota": "Five moments. The train explains them one by one; the case of H.M. shows what happens when the central piece is missing, and at the end we return to the scene with each piece named."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the map talk to each other with substances released at the [[sinapsis|synapse]]; three actions are enough for this tour, and each will always have the same drawing.[^15]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold: excitatory postsynaptic potential. Almost all of this tour runs on glutamate synapses.[^15]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold: inhibitory postsynaptic potential; if several signals arrive at once, they add up.[^15]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "noradrenaline",
+        "texto": "It does not decide on its own whether the neuron fires: it turns up or down the gain with which it responds to everything else. This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule of this tour: a synapse can change its strength",
+      "texto": "Here the novelty is not a brake but an **adjustment**: if two neurons fire together repeatedly, the synapse between them stays stronger for hours or more, and the next time the first switches on the second more easily.[^10][^5] A memory is, in this reading, a set of synapses that became stronger together.[^5]",
+      "mecanismo": {
+        "ancho": 330,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "sub": "“definition”",
+            "x": 40,
+            "y": 35,
+            "color": "azul"
+          },
+          {
+            "id": "b",
+            "nombre": "B",
+            "sub": "“your example”",
+            "letrero": "together, repeated",
+            "x": 160,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "s",
+            "nombre": "A → B",
+            "sub": "stronger",
+            "letrero": "next time, easier",
+            "x": 282,
+            "y": 35,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "b",
+            "verbo": "excita",
+            "etiqueta": "glutamate"
+          },
+          {
+            "de": "b",
+            "a": "s",
+            "verbo": "modula",
+            "etiqueta": "potentiated"
+          }
+        ]
+      }
+    },
+    "nota": "Glutamate appears in the table of [[neurotransmisor|neurotransmitters]] linked to memory and learning, and acetylcholine to memory and arousal; the source adds that the exact role of each is still debated.[^8]",
+    "fuera": "The molecular machinery of synaptic strengthening (NMDA and AMPA receptors, calcium, kinases, protein synthesis) is named at the hippocampus stop and not developed: the tour needs that the synapse strengthens, not how.[^5]"
+  },
+  "diagrama": {
+    "piezas": {
+      "experiencia": {
+        "nombre": "What you live",
+        "rol": "words, place"
+      },
+      "prefrontal": {
+        "nombre": "Prefrontal c.",
+        "rol": "hold"
+      },
+      "corteza": {
+        "nombre": "Cortex",
+        "rol": "processes and stores"
+      },
+      "entorrinal": {
+        "nombre": "Entorhinal c.",
+        "rol": "the gate"
+      },
+      "hipocampo": {
+        "nombre": "Hippocampus",
+        "rol": "binds the pieces"
+      },
+      "amigdala": {
+        "nombre": "Amygdala",
+        "rol": "turns up the volume"
+      },
+      "mamilares": {
+        "nombre": "Mammillary",
+        "rol": "Papez circuit"
+      },
+      "noche": {
+        "nombre": "Night",
+        "rol": "replay"
+      },
+      "estriado": {
+        "nombre": "Striatum",
+        "rol": "skills, habits"
+      },
+      "cerebelo": {
+        "nombre": "Cerebellum",
+        "rol": "learnt reflexes"
+      }
+    },
+    "vias": {
+      "exp_cor": "the senses",
+      "cor_pfc": "hold",
+      "ent_hip": "perforant path",
+      "hip_mam": "fornix",
+      "mam_ent": "via the cingulate",
+      "amig_hip": "emotion",
+      "noche_hip": "slow waves",
+      "hip_cor": "replay",
+      "pfc_hip": "control when recalling",
+      "exp_est": "doing"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "three ways of encoding",
+      "lineas": [
+        "**By meaning.** Encoding is shaping what comes in so as to store it; it can be semantic (what it means), visual (how it looks) or acoustic (how it sounds), and for verbal material semantic encoding works best.[^7] This is the case we are going to follow: a definition.[^7]",
+        "**With effort or without it.** Studying is effortful processing; remembering what you ate today is automatic.[^7]",
+        "**By doing.** What you learn with your hands, like riding a bike, comes in by another route that does not pass through the hippocampus; we will see it at the end of the train.[^7][^5]"
+      ],
+      "letreros": [
+        {
+          "pieza": "experiencia",
+          "texto": "a definition, a page, a time"
+        }
+      ],
+      "pie": "Everything starts with something you live. Today: a definition on a page, at six in the evening."
+    },
+    {
+      "id": "via_sentidos",
+      "titulo": "From the senses to the cortex",
+      "rol": "sensory memory lasts seconds",
+      "lineas": [
+        {
+          "texto": "What you see and hear stays for an instant in sensory memory, up to a couple of seconds, and what does not matter is discarded.[^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "corteza"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        },
+        "It travels as excitation: each link pushes the next to fire.[^15]"
+      ],
+      "pie": "What you live → cortex."
+    },
+    {
+      "id": "prefrontal",
+      "titulo": "Prefrontal cortex",
+      "rol": "hold, not store",
+      "lineas": [
+        "Short-term memory holds information for about 15 to 30 seconds, and not much fits: seven plus or minus two items in the classic proposal, four plus or minus one in more recent measurements.[^7]",
+        "Repeating it (rehearsal) is what keeps it and passes it to long-term memory; elaborative rehearsal, tying it to what you already know, works better than repeating.[^7]",
+        "It is a system separate from the hippocampus: H.M., without hippocampi, held a three-digit number for minutes while he repeated it, and lost it as soon as his attention went elsewhere.[^2][^1]",
+        "In brain imaging, encoding activates the left prefrontal cortex more and retrieval the right.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "repeat it… repeat it…"
+        }
+      ],
+      "fuera": "The model of working memory as a system with several components (phonological loop, visuospatial sketchpad, central executive): the source speaks of short-term memory and rehearsal, and that is enough for the train.[^7]",
+      "pie": "A new structure: it holds the definition for five seconds; it does not store it."
+    },
+    {
+      "id": "via_perforante",
+      "titulo": "The perforant path",
+      "rol": "the cortex speaks to the hippocampus",
+      "lineas": [
+        {
+          "texto": "What the cortex processed converges on the [[corteza_entorrinal|entorhinal cortex]], on the medial face of the [[lobulo_temporal|temporal lobe]], and from there enters the hippocampus through the perforant path, to the granule cells of the [[circunvolucion_dentada|dentate gyrus]].[^6]",
+          "sinapsis": {
+            "de": [
+              "corteza"
+            ],
+            "a": [
+              "entorrinal"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        },
+        {
+          "texto": "Inside, three relays: the dentate gyrus sends mossy fibres to the pyramidal cells of CA3 ([[asta_de_amon|Ammon's horn]]), and these, through the Schaffer collaterals, to CA1; the output passes through the [[subiculo|subiculum]] to the [[fornix]].[^6]",
+          "sinapsis": {
+            "de": [
+              "entorrinal"
+            ],
+            "a": [
+              "hipocampo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites · three relays"
+          }
+        }
+      ],
+      "llano": "The cortex does not store what is new on its own: it sends it to the hippocampus through a single door, the entorhinal cortex. If that door is missing, the definition never arrives.",
+      "pie": "Cortex → entorhinal → hippocampus (dentate → CA3 → CA1).",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "e",
+            "nombre": "Entorhinal",
+            "sub": "perforant path",
+            "x": 70,
+            "y": 35,
+            "color": "teja"
+          },
+          {
+            "id": "g",
+            "nombre": "Dentate g.",
+            "sub": "granule cells",
+            "letrero": "comes in",
+            "x": 210,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "c3",
+            "nombre": "CA3",
+            "sub": "mossy fibres",
+            "x": 340,
+            "y": 35,
+            "color": "verde"
+          },
+          {
+            "id": "c1",
+            "nombre": "CA1",
+            "sub": "Schaffer coll.",
+            "letrero": "goes out to the subiculum and fornix",
+            "x": 470,
+            "y": 35,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "e",
+            "a": "g",
+            "verbo": "excita",
+            "etiqueta": ""
+          },
+          {
+            "de": "g",
+            "a": "c3",
+            "verbo": "excita",
+            "etiqueta": ""
+          },
+          {
+            "de": "c3",
+            "a": "c1",
+            "verbo": "excita",
+            "etiqueta": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "hipocampo",
+      "titulo": "Hippocampus",
+      "rol": "binds what, where and when",
+      "lineas": [
+        "The medial [[lobulo_temporal|temporal lobe]], with the hippocampus, takes part in [[memoria|memories]] of facts and events, the “knowing what”; skills, the “knowing how”, go through another system.[^5]",
+        "Before H.M. memory was thought to be spread across the whole cortex: Lashley lesioned the cortex of rats trained in a maze and could not find where the trace was; they kept solving it.[^8]"
+      ],
+      "estado": [
+        {
+          "id": "h1",
+          "texto": "It receives through the entorhinal cortex what the cortex has already processed: the definition, the page, the time.[^6]"
+        },
+        {
+          "id": "h2",
+          "texto": "It binds those pieces into a new memory of facts and events (declarative memory): what, where, when.[^5][^7]"
+        },
+        {
+          "id": "h3",
+          "texto": "It is needed to form the memory, not to store it: in time the memory will live elsewhere.[^5]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "definition + page + time"
+        }
+      ],
+      "pie": "First the base on its own: the hippocampus with what reached it."
+    },
+    {
+      "id": "hipocampo_ltp",
+      "titulo": "Hippocampus: the synapse strengthens",
+      "rol": "how it is recorded",
+      "lineas": [
+        "In 1973, in rabbits, brief trains of stimuli to the perforant path left the responses of the granule cells of the dentate gyrus potentiated for hours: [[potenciacion_a_largo_plazo|long-term potentiation]].[^10]",
+        "The proposed mechanism: the NMDA glutamate receptor is plugged by magnesium; when the neuron is already active, the magnesium leaves, calcium enters and activates kinases that put more AMPA receptors in the synapse; so the synapse stays stronger, above all between CA3 and CA1.[^5]",
+        "Blocking that receptor with AP5 prevents potentiation in the hippocampus and, in rats, prevents learning where a hidden platform is, but not telling two visual stimuli apart: potentiation supports some forms of learning, not all.[^11]"
+      ],
+      "efecto": [
+        {
+          "id": "h2",
+          "texto": "The synapses that brought “the definition” and “your example” together became stronger: that is how the binding is recorded.[^10][^5]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "together, repeated: stronger"
+        }
+      ],
+      "llano": "Tying the definition to an example of your own works because the two signals reach the same neurons together, and what arrives together and repeatedly leaves the synapse stronger. Remembering is that next time they switch on more easily.",
+      "fuera": "The rest of the molecular machinery (protein synthesis, structural changes) that sets apart the memory of hours from that of years: the source names it and this tour stays with the synapse strengthening.[^5]",
+      "pie": "We recover the state of the base and modify it on top.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 120,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "“Definition”",
+            "sub": "entorhinal",
+            "x": 80,
+            "y": 30,
+            "color": "teja"
+          },
+          {
+            "id": "b",
+            "nombre": "“Your example”",
+            "sub": "entorhinal",
+            "x": 80,
+            "y": 95,
+            "color": "azul"
+          },
+          {
+            "id": "h",
+            "nombre": "Hippocampal neuron",
+            "sub": "already active: NMDA unplugged",
+            "letrero": "calcium enters: the synapse grows",
+            "x": 330,
+            "y": 62,
+            "color": "verde"
+          },
+          {
+            "id": "r",
+            "nombre": "Memory",
+            "sub": "the binding",
+            "letrero": "next time one is enough",
+            "x": 530,
+            "y": 62,
+            "color": "verde"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "h",
+            "verbo": "excita",
+            "etiqueta": "at the same time"
+          },
+          {
+            "de": "b",
+            "a": "h",
+            "verbo": "excita",
+            "etiqueta": "at the same time"
+          },
+          {
+            "de": "h",
+            "a": "r",
+            "verbo": "modula",
+            "etiqueta": "potentiated"
+          }
+        ]
+      }
+    },
+    {
+      "id": "amigdala",
+      "titulo": "Amygdala",
+      "rol": "the emotional is recorded deeper",
+      "lineas": [
+        "If the moment carried emotion, the amygdala helps it be encoded more deeply; that is why emotional events are remembered better, and under stress the brain releases more glutamate, which helps to remember the stressful.[^8]",
+        "It is another memory system: the amygdala handles emotional memories, such as learnt fear.[^5]",
+        "“Flashbulb” memories, those vivid memories of where you were when something important happened, come from here; and even so they can be inaccurate: memory is not a recording.[^8]"
+      ],
+      "nuevas": [
+        {
+          "id": "h4",
+          "texto": "If the moment carried emotion, the amygdala turns up the volume of the recording.[^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "this matters: stronger"
+        }
+      ],
+      "pie": "A new piece: it does not store the definition, it turns up the volume. The tour on fear tells the rest."
+    },
+    {
+      "id": "mamilares",
+      "titulo": "Mammillary bodies and anterior thalamus",
+      "rol": "the Papez circuit",
+      "lineas": [
+        "The output of the hippocampus travels through the fornix; its postcommissural branch reaches the [[cuerpos_mamilares|mammillary bodies]] of the [[hipotalamo|hypothalamus]] and the anterior nucleus of the [[talamo|thalamus]], which projects to the [[circunvolucion_cingulada|cingulate cortex]], and this returns to the entorhinal cortex: the [[circuito_de_papez|Papez circuit]], which was proposed for emotion and today is understood mostly as part of the memory system.[^6]",
+        "In Korsakoff syndrome, from alcoholism and thiamine deficiency, the mammillary bodies are destroyed and patients have profound difficulty forming new memories: the loop matters, not only the hippocampus.[^6]"
+      ],
+      "nuevas": [
+        {
+          "id": "h5",
+          "texto": "Its output through the fornix to the mammillary bodies and the anterior thalamus is also needed: without them (Korsakoff) no new memories are formed either.[^6]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "mamilares",
+          "texto": "the loop closes"
+        }
+      ],
+      "fuera": "The [[circunvolucion_cingulada|cingulate cortex]], which closes the loop between the anterior thalamus and the entorhinal cortex, is not drawn: the arrow from the thalamus to the entorhinal cortex stands for it.[^6]",
+      "pie": "The output of the hippocampus goes round and comes back."
+    },
+    {
+      "id": "noche",
+      "titulo": "Night",
+      "rol": "replay in slow waves",
+      "lineas": [
+        "Sleeping after learning improves what was learnt: slow-wave sleep after a task improves performance on it and seems essential for forming memory well; studying all night can be counterproductive.[^14]",
+        "The active consolidation hypothesis: the slow oscillations of deep sleep make the hippocampus reactivate again and again what it encoded by day, and together with the thalamocortical spindles that gradually redistributes the memory towards the cortex; the REM sleep that follows might stabilise what was transformed.[^13]",
+        "Another hypothesis, synaptic homeostasis, proposes that in slow-wave sleep synapses are scaled down overall so as not to saturate; both are debated.[^13]"
+      ],
+      "nuevas": [
+        {
+          "id": "h6",
+          "texto": "At night it replays the day's content and gradually passes it to the cortex.[^13]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "noche",
+          "texto": "replay, replay, replay"
+        }
+      ],
+      "llano": "The next day you remember better than last night because the hippocampus spent the night repeating the lesson to the cortex. The tour on sleep tells how those slow waves are switched on.",
+      "pie": "Not a structure but a state; it modifies the state of the base."
+    },
+    {
+      "id": "corteza_almacen",
+      "titulo": "Cortex, again",
+      "rol": "the final store",
+      "lineas": [
+        "According to the standard model of systems consolidation, the hippocampus is a temporary store: in time the memory is reorganised and comes to depend on distributed cortical networks, ever more independent of the hippocampus.[^12]",
+        "The classic evidence is graded retrograde amnesia: after a lesion of the medial temporal lobe, recent memories are lost more than remote ones.[^12] H.M. remembered and recognised what came before his operation, so the medial temporal lobe is not the final repository.[^2]",
+        "The model has competition: multiple trace theory holds that the hippocampus is always still needed to retrieve detailed episodic memories.[^12]"
+      ],
+      "efecto": [
+        {
+          "id": "h3",
+          "texto": "Weeks or years later, the memory lives in the cortex and no longer needs it to be retrieved (standard model; debated for detailed episodic memories).[^12]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "corteza",
+          "texto": "years later: here"
+        }
+      ],
+      "llano": "Years later you know the idea but not the afternoon: the idea passed to the cortex; the detail of that afternoon, which depended on the hippocampus, faded.",
+      "pie": "End of the “knowing what” route: the state of the base, with the memory no longer inside."
+    },
+    {
+      "id": "via_hacer",
+      "titulo": "Another route: knowing how",
+      "rol": "does not pass through the hippocampus",
+      "lineas": [
+        {
+          "texto": "Non-declarative (implicit) memory is the kind that cannot be told but shows in doing: skills and habits, conditioning, priming, habituation.[^5][^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "estriado"
+            ],
+            "verbo": "excita",
+            "etiqueta": "doing · repeating"
+          }
+        },
+        {
+          "texto": "Riding a bike or driving are procedural memory; the word “plate” coming to you faster after reading about a picnic is priming.[^7]",
+          "sinapsis": {
+            "de": [
+              "experiencia"
+            ],
+            "a": [
+              "cerebelo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "stimulus + response"
+          }
+        }
+      ],
+      "llano": "There are two inputs from what you live: one goes to the hippocampus and produces memories you can tell; another goes to the striatum and the cerebellum and produces things you know how to do without being able to tell them.",
+      "pie": "What you live → striatum and cerebellum: the “knowing how” route."
+    },
+    {
+      "id": "estriado",
+      "titulo": "Striatum",
+      "rol": "skills and habits",
+      "lineas": [
+        "The striatum of the [[ganglios_basales|basal ganglia]] takes part in memories of skills and habits.[^5]",
+        "H.M. learnt new skills after his operation and improved from one day to the next, but did not know he had them.[^5][^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "estriado",
+          "texto": "the hands already know"
+        }
+      ],
+      "pie": "A new structure, by the other route. The tour on reward shows how a habit is formed."
+    },
+    {
+      "id": "cerebelo",
+      "titulo": "Cerebellum",
+      "rol": "learnt reflexes",
+      "lineas": [
+        "The [[cerebelo|cerebellum]] takes part in simple forms of associative learning: rabbits with a damaged cerebellum do not learn the eyeblink conditioned to a tone.[^5][^8]",
+        "It is part of implicit memory: motor learning, classical conditioning, procedures.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "cerebelo",
+          "texto": "tone → blink"
+        }
+      ],
+      "pie": "It is added to the striatum; they do not modify each other. The system “cerebellar control of movement” tells how it adjusts."
+    },
+    {
+      "id": "via_recuperar",
+      "titulo": "Retrieving",
+      "rol": "recall, recognise, relearn",
+      "lineas": [
+        {
+          "texto": "Retrieving is bringing information to awareness, in three ways: recalling without cues (an essay exam), recognising among options (a multiple-choice one) or relearning, which is faster than the first time.[^7]",
+          "sinapsis": {
+            "de": [
+              "corteza"
+            ],
+            "a": [
+              "prefrontal"
+            ],
+            "verbo": "excita",
+            "etiqueta": "the cue wakes the network"
+          }
+        },
+        {
+          "texto": "Much is forgotten, and soon: according to the Ebbinghaus curve, after 20 minutes half of what was memorised is lost, and sometimes what is not remembered was never encoded.[^9]",
+          "sinapsis": {
+            "de": [
+              "prefrontal"
+            ],
+            "a": [
+              "hipocampo"
+            ],
+            "verbo": "modula",
+            "etiqueta": "control: do not re-encode what is already known"
+          }
+        },
+        "When a remote memory is successfully retrieved, the prefrontal cortex seems to integrate what different cortical modules hold and to exert top-down control over the hippocampus, limiting its re-encoding of what is redundant.[^12]"
+      ],
+      "llano": "A multiple-choice exam asks whether you recognise; an essay exam, whether you recall. Studying with your own examples prepares for both, because it leaves more paths to the same network.",
+      "pie": "Cortex → prefrontal, prefrontal → hippocampus: retrieving is a circuit too."
+    }
+  ],
+  "caso": {
+    "titulo": "The man who lived in the present",
+    "subtitulo": "the patient H.M.",
+    "parrafos": [
+      "In 1953, to treat epileptic seizures that no drug controlled, a surgeon removed from H.M., aged 27, both medial temporal lobes in an operation he himself called frankly experimental: the hippocampal formation, most of the amygdala and the entorhinal cortex, over about 8 cm from the tip of the lobe according to the surgical report.[^1] Later MRI scans measured just over 5 cm, with the posterior part of the [[circunvolucion_parahipocampal|parahippocampal gyrus]] preserved, and the study of his brain after his death, in 2014, found hippocampal tissue preserved behind the lesion, almost no entorhinal cortex and a small left frontal lesion.[^2][^4]",
+      "From the operation on he could not remember what happened to him: he did not recognise someone he had met the day before and reread the same magazine as new.[^1][^9] He also had partial retrograde amnesia, of about three years before the operation in the first reports and of up to eleven years in later studies; his childhood memories, his intelligence and his personality were intact.[^1][^3]",
+      "He held a three-digit number for minutes while he repeated it and lost it when distracted.[^1] He learnt to draw while looking in a mirror: he improved over three days without remembering ever having practised, and over the years he showed perceptual learning and priming, but almost no new words or names.[^2][^3]",
+      "In the same series of patients, memory loss appeared only when the bilateral removal included the hippocampus; removing only the uncus and the amygdala did not produce it.[^1]"
+    ],
+    "pregunta": "If the hippocampus were the place where memories are stored, what should have happened to H.M.'s childhood memories? And to his ability to learn to draw in front of a mirror?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "His old memories were still there: the hippocampus is needed to **form** new memories of facts and events, not to store them; the final store is elsewhere, the cortex.[^5][^2]",
+        "He learnt skills without knowing it: there is more than one memory system, and the “knowing how” one does not pass through the hippocampus.[^2][^5] And he held three digits while he repeated them: immediate memory is yet another system.[^2]",
+        "Memory turned out to be a brain function in its own right, separable from perception and intelligence, with a region that supports it.[^2] Almost all of this train is in the biography of a single person.[^2]"
+      ]
+    },
+    "apagar": [
+      "hipocampo",
+      "entorrinal",
+      "amigdala"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Amnesias",
+    "subtitulo": "when a piece of the circuit is missing",
+    "parrafos": [
+      "Anterograde amnesia is the inability to form new memories, with earlier ones preserved; it is usually due to trauma and usually affects the hippocampus, so that consolidation fails.[^9] Retrograde amnesia is losing memories from before the damage, mostly episodic ones.[^9]",
+      "Korsakoff syndrome, from alcoholism and thiamine deficiency, destroys the mammillary bodies and produces the same profound difficulty in forming new memories.[^6]",
+      "Forgetting is not always losing: sometimes the detail was never encoded (few know exactly what is on a coin), and sometimes the trace fades with time.[^9]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Does not remember who they met yesterday",
+        "pieza": "hipocampo",
+        "etiqueta": "the new memory is not formed"
+      },
+      {
+        "texto": "Remembers their childhood in detail",
+        "pieza": "corteza",
+        "etiqueta": "the final store was intact"
+      },
+      {
+        "texto": "Improves at a skill without knowing they practised",
+        "pieza": "estriado",
+        "etiqueta": "the “knowing how” route"
+      },
+      {
+        "texto": "Repeats a number as long as they are not distracted",
+        "pieza": "prefrontal",
+        "etiqueta": "immediate memory intact"
+      },
+      {
+        "texto": "Alcoholism and thiamine deficiency: no new memories either",
+        "pieza": "mamilares",
+        "etiqueta": "the loop broken"
+      },
+      {
+        "texto": "Remembers the day of the attack, but with errors",
+        "pieza": "amigdala",
+        "etiqueta": "emotion: stronger, not more accurate"
+      }
+    ],
+    "nota": "Symptoms taken from OpenStax Psychology 2e §8.3, Neuroscience Online section 4 chapter 5 and Squire 2009; their assignment to pieces is this tour's teaching reading, except for H.M. and Korsakoff, where the sources make it explicit.",
+    "fuera": "Alzheimer's disease, which begins in the medial temporal lobe and is the most frequent cause of amnesia in old age: Neuroscience Online devotes chapter 10 of section 4 to it and it deserves its own tour. Also false memories and suggestion, which the source covers and which change how testimony is assessed.[^8][^9]"
+  },
+  "vuelta": {
+    "titulo": "The same five moments, now with names",
+    "texto": "This is what is worth taking away: remembering is not recording in a single place. It is holding (prefrontal), binding (hippocampus), replaying at night (hippocampus → cortex) and, in the end, storing in the cortex; and apart from that, a whole route for what one knows how to do without being able to tell it.",
+    "pregunta": "Design a way of studying the next definition that uses at least three pieces of the train, and say which part of the exam (essay or multiple choice) each one prepares for.",
+    "momentos": [
+      {
+        "texto": "You repeat the definition five seconds later without looking.",
+        "pieza": "prefrontal",
+        "etiqueta": "prefrontal cortex: short-term memory, 15 to 30 s"
+      },
+      {
+        "texto": "You answer the phone and it slips away.",
+        "pieza": "prefrontal",
+        "etiqueta": "without rehearsal, it does not pass to the hippocampus"
+      },
+      {
+        "texto": "You tie it to an example of your own and it stays.",
+        "pieza": "hipocampo",
+        "etiqueta": "entorhinal → hippocampus: synapses strengthened together"
+      },
+      {
+        "texto": "The next day you remember it better than last night.",
+        "pieza": "noche",
+        "etiqueta": "slow waves: the hippocampus repeats it to the cortex"
+      },
+      {
+        "texto": "Years later you know the idea, not the afternoon; and the bike is never forgotten.",
+        "pieza": "corteza",
+        "etiqueta": "cortex (final store) · striatum and cerebellum (knowing how)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "H.M. kept his childhood memories after losing both hippocampi. What does that tell us?",
+      "pieza": "corteza",
+      "opciones": [
+        {
+          "texto": "That the hippocampus stores memories and the childhood ones were in the one he had left.",
+          "correcta": false,
+          "porque": "The removal was bilateral, and memory loss appeared precisely when the hippocampus was removed on both sides.[^1]"
+        },
+        {
+          "texto": "That the hippocampus is needed to form new memories, but the final store is in the cortex.",
+          "correcta": true,
+          "porque": "It is the central lesson of the case: the medial temporal lobe is not the permanent repository; memories consolidate in the cortex over time.[^2][^5]"
+        },
+        {
+          "texto": "That childhood memories are not true memories.",
+          "correcta": false,
+          "porque": "They are remote memories; that they look more like known facts than lived episodes is just what consolidation towards the cortex predicts.[^3][^12]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Why does tying a definition to an example from your life make it stay?",
+      "pieza": "hipocampo",
+      "opciones": [
+        {
+          "texto": "Because the example is shorter than the definition.",
+          "correcta": false,
+          "porque": "It is not a matter of length: it is semantic encoding and elaborative rehearsal that work better than repeating.[^7]"
+        },
+        {
+          "texto": "Because the two signals reach the same hippocampal neurons together and repeatedly, and synapses that fire together become stronger.",
+          "correcta": true,
+          "porque": "It is long-term potentiation: what arrives together and repeatedly leaves the synapse stronger for hours or more, and next time one signal is enough to switch on the other.[^10][^5]"
+        },
+        {
+          "texto": "Because the amygdala records everything personal.",
+          "correcta": false,
+          "porque": "The amygdala turns up the volume when there is emotion, but the binding of the pieces is done by the hippocampus.[^8][^5]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "H.M. improved day by day drawing in front of a mirror without remembering having practised. Which piece explains it?",
+      "pieza": "estriado",
+      "opciones": [
+        {
+          "texto": "A partially preserved hippocampus.",
+          "correcta": false,
+          "porque": "Hippocampal tissue remained behind the lesion, but it did not help him remember having practised; the skill goes through another system.[^4][^2]"
+        },
+        {
+          "texto": "The “knowing how” route: striatum and cerebellum, which does not pass through the hippocampus.",
+          "correcta": true,
+          "porque": "Non-declarative memory (skills, habits, conditioning) depends on the striatum and the cerebellum, and H.M. had it intact.[^5][^2]"
+        },
+        {
+          "texto": "The prefrontal cortex, which held the drawing between sessions.",
+          "correcta": false,
+          "porque": "The prefrontal cortex holds information for a few seconds while it is rehearsed; H.M.'s improvement held between days.[^7][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "A patient with Korsakoff syndrome has intact hippocampi and still forms no new memories. Why?",
+      "pieza": "mamilares",
+      "opciones": [
+        {
+          "texto": "Because alcohol erased the cortex.",
+          "correcta": false,
+          "porque": "What is destroyed in Korsakoff, from thiamine deficiency, is the mammillary bodies.[^6]"
+        },
+        {
+          "texto": "Because the output of the hippocampus through the fornix to the mammillary bodies and the anterior thalamus is part of the circuit, and without it the loop does not close.",
+          "correcta": true,
+          "porque": "Destroyed mammillary bodies produce the same profound difficulty in forming new memories: the Papez circuit matters, not only the hippocampus.[^6]"
+        },
+        {
+          "texto": "Because without thiamine no glutamate is produced.",
+          "correcta": false,
+          "porque": "The sources of this tour do not say that; they place the damage in the mammillary bodies.[^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Why do you remember the definition better the next day than the night before, if you did not study it again?",
+      "pieza": "noche",
+      "opciones": [
+        {
+          "texto": "Because at night the cortex rests and in the morning it has more energy.",
+          "correcta": false,
+          "porque": "The source on why we sleep says the idea of saving energy has little support; what has been measured is the effect of slow-wave sleep on what was learnt.[^14]"
+        },
+        {
+          "texto": "Because in slow-wave sleep the hippocampus reactivates what was encoded and redistributes it towards the cortex.",
+          "correcta": true,
+          "porque": "It is active systems consolidation: slow oscillations, spindles and hippocampal reactivation that passes the memory to the cortex.[^13][^14]"
+        },
+        {
+          "texto": "Because when dreaming new memories are invented.",
+          "correcta": false,
+          "porque": "REM might stabilise what was transformed, but the reactivation that redistributes the memory is associated with slow-wave sleep.[^13]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "A classmate studies by reading the same page ten times the night before, without sleeping. Using the train, tell them which pieces they are using well, which badly, and what you would change.",
+      "respuesta": "One possible answer: repeating ten times holds the information in short-term memory and some of it passes to the hippocampus, but repeating without binding (maintenance rehearsal) encodes worse than relating it to what they already know.[^7] Without sleep, they skip the slow-wave reactivation that passes what was learnt to the cortex; the source says that studying all night can be counterproductive.[^13][^14] I would change: read fewer times, tie each idea to an example of their own (elaborative rehearsal), sleep, and test themselves the next day by recalling without looking, which is the form of retrieval an essay exam asks for.[^7]"
+    }
   ]
 }

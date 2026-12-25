@@ -4,6 +4,815 @@
   "nombre": "How sleep works",
   "sinonimos": [
     "sleep and wakefulness",
-    "sleep-wake cycle"
+    "sleep–wake cycle"
+  ],
+  "resumen": [
+    "This tour follows a whole night: why at eleven your head drops on its own, why you fall asleep all at once and not little by little, what changes in the brain between deep sleep and the sleep in which you dream, and why you wake at the same time even if you slept little.[^1][^3][^5] The pieces are an arousal system in the [[tronco_encefalico|brainstem]] and the [[hipotalamo|hypothalamus]], a sleep switch in the same hypothalamus, a substance that keeps count of the hours awake and a clock that reads the light, the [[nucleo_supraquiasmatico|suprachiasmatic nucleus]].[^1][^6]",
+    "It is written for those who have not studied neuroscience: each stop names a structure of the atlas and says what it does and what it changes in the others.[^1] At the end, the case of narcolepsy puts the circuit to the test, and a few short exercises tell you whether you followed it.[^1][^4]"
+  ],
+  "escena": {
+    "titulo": "Eleven at night, the third night of little sleep",
+    "texto": "You have been awake since seven in the morning. At eleven your head drops onto the book, you go to bed and, before finishing a thought, you are already asleep. At seven the alarm goes off and, although you slept little, you get up clearer-headed than at four, when a noise woke you. In the middle of the afternoon, in a class, you nod off again.",
+    "pregunta": "Why did you fall asleep all at once, without a “half asleep” that lasted minutes? And why were you less sleepy at seven than at four, if you had gone more hours without sleep?",
+    "momentos": [
+      {
+        "texto": "Sixteen hours awake and your head drops on its own.",
+        "pista": "the day's count"
+      },
+      {
+        "texto": "You fall asleep all at once, not little by little.",
+        "pista": "a switch, not a dial"
+      },
+      {
+        "texto": "During the night you pass through a sleep that is hard to wake from and through spells in which you dream and cannot move.",
+        "pista": "two kinds of sleep"
+      },
+      {
+        "texto": "At seven you wake on your own, although you slept little.",
+        "pista": "the clock, not the hours"
+      },
+      {
+        "texto": "In the middle of the afternoon you nod off in class; you get up, walk, and it passes.",
+        "pista": "activity sustains wakefulness"
+      }
+    ],
+    "nota": "Five moments. The train explains them one by one and at the end we return to the scene with each piece named."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the map talk to each other with substances released at the [[sinapsis|synapse]]; three actions are enough for this tour, and each will always have the same drawing.[^10]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold: excitatory postsynaptic potential.[^10]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold: inhibitory postsynaptic potential; if several signals arrive at once, they add up.[^10]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "histamine",
+        "texto": "It does not decide on its own whether the neuron fires: it turns up or down the gain with which it responds to everything else. This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule that avoids confusion",
+      "texto": "Exciting and inhibiting speak of the *next neuron*, not of whether you are awake. To know what happens to sleep you have to read the chain to the end. **Exciting a brake brakes. Inhibiting a brake accelerates.** In this tour the phrase becomes literal: the sleep switch is a brake, and what brakes it wakes you up.",
+      "mecanismo": {
+        "ancho": 330,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "x": 28,
+            "y": 35
+          },
+          {
+            "id": "f",
+            "nombre": "Brake",
+            "sub": "GABA neuron",
+            "letrero": "the brake switches on",
+            "x": 158,
+            "y": 35,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Arousal",
+            "sub": "switches off",
+            "letrero": "the output switches off",
+            "x": 282,
+            "y": 35,
+            "color": "pizarra"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "excita",
+            "etiqueta": "switches on"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "brakes"
+          }
+        ]
+      }
+    },
+    "nota": "A substance is not “for sleeping” or “for waking” by itself: acetylcholine takes part in arousal and in [[memoria|memory]], [[noradrenalina|noradrenaline]] in vigilance, [[serotonina|serotonin]] in mood and sleep, [[gaba|GABA]] in sleep and throughout the brain.[^11] What matters is who talks to whom.[^11]",
+    "fuera": "Dopamine is also part of the arousal system (from the [[sustancia_gris_periacueductal|grey matter around the aqueduct]]) and in the basal forebrain there are acetylcholine and GABA neurons that take part in wakefulness and in the build-up of adenosine.[^1] We name them here and not on the train because the mechanism can be followed without them."
+  },
+  "diagrama": {
+    "piezas": {
+      "luz": {
+        "nombre": "Light",
+        "rol": "the time"
+      },
+      "nsq": {
+        "nombre": "Suprachiasmatic",
+        "rol": "the clock"
+      },
+      "pineal": {
+        "nombre": "Pineal",
+        "rol": "melatonin"
+      },
+      "orexina": {
+        "nombre": "Lateral hypothalamus",
+        "rol": "orexin"
+      },
+      "vlpo": {
+        "nombre": "VLPO",
+        "rol": "sleep brake"
+      },
+      "alerta": {
+        "nombre": "Arousal system",
+        "rol": "brainstem and hypothalamus"
+      },
+      "adenosina": {
+        "nombre": "Adenosine",
+        "rol": "the day's count"
+      },
+      "talamo": {
+        "nombre": "Thalamus",
+        "rol": "the gate"
+      },
+      "corteza": {
+        "nombre": "Cortex",
+        "rol": "awake or asleep"
+      },
+      "puente": {
+        "nombre": "Pons",
+        "rol": "REM sleep"
+      }
+    },
+    "vias": {
+      "luz_nsq": "retina",
+      "nsq_pineal": "by day, indirect route",
+      "nsq_orexina": "by day",
+      "nsq_vlpo": "by day",
+      "orexina_alerta": "orexin",
+      "vlpo_alerta": "GABA",
+      "adenosina_alerta": "brakes",
+      "alerta_talamo": "acetylcholine",
+      "alerta_corteza": "monoamines",
+      "talamo_corteza": "the senses",
+      "puente_corteza": "REM"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "three different counts",
+      "lineas": [
+        "**The hours awake.** While the brain works it uses up ATP, and that use leaves adenosine, which builds up in the basal forebrain the longer you have been awake.[^1] This is the count we are going to follow: sixteen hours.[^1]",
+        "**The time of day.** A clock in the hypothalamus reads the light and decides at which hours it is easier to sleep and at which to wake, regardless of how long you have been awake.[^6][^5]",
+        "**What you are doing.** The orexin neurons of the lateral hypothalamus are more active when you are awake and moving; that is why walking perks you up.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "adenosina",
+          "texto": "the day's count rises"
+        }
+      ],
+      "pie": "Everything starts with a count: sixteen hours awake."
+    },
+    {
+      "id": "alerta",
+      "titulo": "Arousal system",
+      "rol": "what keeps you awake",
+      "lineas": [
+        "It is not a single nucleus but a set spread between the brainstem and the hypothalamus, in what was described as the activating [[formacion_reticular|reticular formation]].[^1]",
+        "In the encephalitis lethargica of 1918, the patients who slept twenty hours a day had lesions just where the midbrain joins the [[diencefalo|diencephalon]]: this system's path upwards.[^1]"
+      ],
+      "estado": [
+        {
+          "id": "a1",
+          "texto": "Switched on: its [[nucleo|nuclei]] in the brainstem and the posterior hypothalamus bathe the thalamus and the cortex in acetylcholine, noradrenaline, serotonin and histamine.[^1]"
+        },
+        {
+          "id": "a2",
+          "texto": "It receives a constant push from the orexin of the lateral hypothalamus, which keeps it switched on.[^1]"
+        },
+        {
+          "id": "a3",
+          "texto": "While it is on, it brakes the sleep switch (the VLPO), which falls silent.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "alerta",
+          "texto": "switched on"
+        }
+      ],
+      "pie": "First the base on its own: the arousal system switched on, as at nine in the morning."
+    },
+    {
+      "id": "via_arriba",
+      "titulo": "Two branches upwards",
+      "rol": "one through the thalamus, one direct",
+      "lineas": [
+        {
+          "texto": "**Thalamic branch.** Acetylcholine neurons of the pons and the midbrain excite the [[talamo|thalamus]], which then lets the senses through to the cortex.[^1]",
+          "sinapsis": {
+            "de": [
+              "alerta"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "acetylcholine · excites"
+          }
+        },
+        {
+          "texto": "**Direct branch.** [[noradrenalina|Noradrenaline]] from the [[locus_coeruleus]], [[serotonina|serotonin]] from the [[nucleos_del_rafe|raphe nuclei]], histamine from the posterior hypothalamus and dopamine reach the cortex, the hypothalamus and the basal forebrain without passing through the thalamus, and change how much the cortex responds.[^1]",
+          "sinapsis": {
+            "de": [
+              "alerta"
+            ],
+            "a": [
+              "corteza"
+            ],
+            "verbo": "modula",
+            "etiqueta": "monoamines · modulates"
+          }
+        },
+        "The histamine projection from the tuberal region of the hypothalamus to the thalamus and the cortex regulates the sleep–wake cycle; that is why the old antihistamines make you drowsy.[^6][^1]"
+      ],
+      "llano": "To be awake you need both branches: one opens the door to the senses and the other turns up the volume of the cortex.",
+      "pie": "Arousal → thalamus (excites) and arousal → cortex (modulates)."
+    },
+    {
+      "id": "talamo",
+      "titulo": "Thalamus",
+      "rol": "the door to the cortex",
+      "lineas": [
+        "Awake, with the acetylcholine of the arousal system on it, it passes what you see and hear to the cortex.[^1]",
+        "In slow-wave sleep, the nuclei of the thalamus and the hypothalamus regulate that sleep: the door stops letting the senses through and the cortex is left talking to itself.[^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "talamo",
+          "texto": "the door open"
+        }
+      ],
+      "fuera": "How the thalamus and the cortex make between them the sleep spindles and the K complexes of stage 2: the source names them as electroencephalogram signals, but the mechanism is not in the open sources of this tour.[^3]",
+      "pie": "A new structure, without touching what came before."
+    },
+    {
+      "id": "corteza",
+      "titulo": "Cerebral cortex",
+      "rol": "awake or in slow waves",
+      "lineas": [
+        "Awake, its electroencephalogram shows beta waves, fast and small.[^3]",
+        "As you fall asleep, alpha waves appear and then theta waves, slower (stage 1); in stage 2 theta waves dominate, with sleep spindles and K complexes; in stage 3, deep sleep, delta waves dominate, slow and large, and it is very hard to wake you.[^3]",
+        "That slow activity is the measure of sleep pressure: it is greater the longer you had been awake and it is used up over the course of the night.[^5]"
+      ],
+      "letreros": [
+        {
+          "pieza": "corteza",
+          "texto": "beta: awake"
+        }
+      ],
+      "pie": "End of the first lap: the awake brain, from top to bottom."
+    },
+    {
+      "id": "adenosina",
+      "titulo": "Adenosine",
+      "rol": "the day's count weighs",
+      "lineas": [
+        "The longer you have been awake, the more adenosine builds up in the basal forebrain, and adenosine injected there in cats induces sleep.[^1]",
+        "This is the proposal for what “keeps count” of the need to sleep: the homeostatic process, which rises during wakefulness and falls during sleep.[^1][^5]",
+        "That is why, after a sleepless night, you fall asleep earlier the next day: the sleep rebound is the proof that there is a [[homeostasis|homeostatic regulation]].[^2]"
+      ],
+      "efecto": [
+        {
+          "id": "a1",
+          "texto": "It has been on for sixteen hours and adenosine brakes it: it gets harder and harder to keep it going.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "alerta",
+          "texto": "weighs"
+        }
+      ],
+      "llano": "Adenosine does not put you to sleep: it weakens what keeps you awake. It is the head dropping onto the book.",
+      "fuera": "Caffeine, which the source names as a stimulant to limit in insomnia: how it acts on these pieces is not in the open sources of this tour, so it stays off the train.[^4]",
+      "pie": "We recover the state of the base and modify it on top."
+    },
+    {
+      "id": "vlpo",
+      "titulo": "Ventrolateral preoptic area (VLPO)",
+      "rol": "the sleep switch",
+      "lineas": [
+        "A group of neurons in the anterior hypothalamus that is active mostly during sleep and uses two inhibitory transmitters, [[gaba|GABA]] and galanin.[^1]",
+        "It projects to the nuclei of the arousal system and inhibits them while you sleep.[^1]",
+        "If it is damaged in animals, sleep drops by more than half and what remains is fragmented; in encephalitis lethargica, the patients with insomnia had lesions in the anterior hypothalamus and the basal ganglia.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a3",
+          "texto": "Switched off: the VLPO inhibits it, it stops bathing the thalamus and the cortex, and the cortex goes over to slow waves.[^1][^3]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "vlpo",
+          "texto": "to sleep!"
+        }
+      ],
+      "llano": "Sleeping is not the brain “switching off”: it is one piece switching on and braking the one that kept you awake.",
+      "pie": "Exciting a brake brakes: the VLPO is the brake of the arousal system."
+    },
+    {
+      "id": "via_interruptor",
+      "titulo": "A two-position switch",
+      "rol": "each side brakes the other",
+      "lineas": [
+        {
+          "texto": "The VLPO inhibits the arousal nuclei, and those same nuclei inhibit the VLPO: whichever gains the upper hand switches off the other.[^1]",
+          "sinapsis": {
+            "de": [
+              "vlpo"
+            ],
+            "a": [
+              "alerta"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · brakes"
+          }
+        },
+        {
+          "texto": "The inhibition is mutual, as in a two-position electrical circuit (flip-flop): that is why the transitions are abrupt and only 1 or 2 % of the day is spent in intermediate states.[^1]",
+          "sinapsis": {
+            "de": [
+              "alerta"
+            ],
+            "a": [
+              "vlpo"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "monoamines · brake the brake"
+          }
+        },
+        "The same design explains the bad side: when the balance is nearly even, the switch can trip without warning, like falling asleep at the wheel.[^1]"
+      ],
+      "llano": "When the VLPO is in charge, the arousal system falls silent and the cortex switches off; when arousal is in charge, the VLPO falls silent. Never halfway: that is why you fall asleep all at once and wake all at once.",
+      "fuera": "The VLPO does not keep count of the hours: adenosine weighs on the arousal system, and so tips the balance towards the VLPO without itself being the switch.[^1]",
+      "pie": "Two brakes facing each other: a switch, not a dial.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 150,
+        "nodos": [
+          {
+            "id": "v",
+            "nombre": "VLPO",
+            "sub": "GABA, galanin",
+            "letrero": "wins: to sleep",
+            "x": 110,
+            "y": 40,
+            "color": "azul"
+          },
+          {
+            "id": "al",
+            "nombre": "Arousal system",
+            "sub": "monoamines, acetylcholine",
+            "letrero": "loses: falls silent",
+            "x": 110,
+            "y": 110,
+            "color": "pizarra"
+          },
+          {
+            "id": "c",
+            "nombre": "Cortex",
+            "sub": "slow waves",
+            "letrero": "switches off",
+            "x": 470,
+            "y": 110,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "v",
+            "a": "al",
+            "verbo": "inhibe",
+            "etiqueta": "brakes",
+            "desvio": [
+              -22,
+              0
+            ]
+          },
+          {
+            "de": "al",
+            "a": "v",
+            "verbo": "inhibe",
+            "etiqueta": "brakes",
+            "silenciosa": true,
+            "desvio": [
+              22,
+              0
+            ]
+          },
+          {
+            "de": "al",
+            "a": "c",
+            "verbo": "modula",
+            "etiqueta": "turns up the volume"
+          }
+        ]
+      }
+    },
+    {
+      "id": "orexina",
+      "titulo": "Lateral hypothalamus: orexin",
+      "rol": "the finger that holds the switch",
+      "lineas": [
+        "Orexin (also called hypocretin) is made only by some neurons of the posterior lateral hypothalamus, which are more active when awake and moving.[^1]",
+        "They project to the nuclei of the arousal system and excite them; the VLPO has no orexin receptors, so orexin does not brake the brake: it reinforces the awake side.[^1]",
+        "A switch made of two brakes is unstable by design; orexin stabilises it, like a finger holding the lever so that it does not move by accident.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "Orexin pushes it and keeps it on for hours at a stretch; without it, the switch becomes unstable and trips on its own (narcolepsy).[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "orexina",
+          "texto": "holds the lever"
+        }
+      ],
+      "llano": "Orexin neither wakes you nor puts you to sleep: it makes you awake in one stretch and asleep in one stretch, instead of in fits and starts.",
+      "pie": "A new piece that modifies the state of the base."
+    },
+    {
+      "id": "nsq",
+      "titulo": "Suprachiasmatic nucleus",
+      "rol": "the clock",
+      "lineas": [
+        "A nucleus of the hypothalamus, just above the crossing of the optic nerves, which is the body's main pacemaker: its neurons keep oscillating without light, with a period of about 25 hours.[^6][^2]",
+        "Light sets it every day through the retinohypothalamic tract, which arises in retinal ganglion cells containing melanopsin, not in the cones or rods; that pathway is not for seeing, and that is why it can be preserved in blind people.[^6]",
+        "This is the circadian process: a 24-hour wave that decides at what time the propensity to sleep is highest or lowest, added to the count of hours awake.[^5]"
+      ],
+      "nuevas": [
+        {
+          "id": "a4",
+          "texto": "The clock decides at which hours the balance tips towards sleeping and at which towards waking, whatever adenosine is counting.[^5][^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "nsq",
+          "texto": "seven o'clock: time to wake"
+        }
+      ],
+      "llano": "At four in the morning you had been awake fewer hours than at seven and you were sleepier: it was not the count, it was the time.",
+      "pie": "Second count, independent of the first."
+    },
+    {
+      "id": "via_reloj",
+      "titulo": "The clock moves the balance",
+      "rol": "almost always through intermediaries",
+      "lineas": [
+        {
+          "texto": "The suprachiasmatic nucleus projects little to the sleep areas; most of its output goes to the subparaventricular zone and the dorsomedial hypothalamus, and this sends a large input, mostly GABA, to the VLPO and another to the orexin neurons.[^1]",
+          "sinapsis": {
+            "de": [
+              "nsq"
+            ],
+            "a": [
+              "vlpo"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · by day brakes the brake"
+          }
+        },
+        {
+          "texto": "So, by day, the clock brakes the sleep switch and pushes orexin: inhibiting a brake accelerates.[^1]",
+          "sinapsis": {
+            "de": [
+              "nsq"
+            ],
+            "a": [
+              "orexina"
+            ],
+            "verbo": "excita",
+            "etiqueta": "by day · sustains wakefulness"
+          }
+        },
+        {
+          "texto": "Light, through the suprachiasmatic and the paraventricular nucleus, activates a sympathetic pathway that inhibits the release of melatonin in the pineal gland; as it gets dark, that inhibition lifts.[^6]",
+          "sinapsis": {
+            "de": [
+              "nsq"
+            ],
+            "a": [
+              "pineal"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "sympathetic pathway · by day brakes melatonin"
+          }
+        }
+      ],
+      "llano": "By day the clock holds the lever at “awake”; by night it lets go and lets melatonin out. Hence jet lag: the clock is still on the old time.",
+      "fuera": "The intermediate relays (subparaventricular zone, dorsomedial hypothalamus, paraventricular nucleus) have no entry in the atlas and are not drawn: the arrows go from the clock to its destinations as if they were direct, and the source says they are not.[^1][^6]",
+      "pie": "Clock → VLPO (brakes), → orexin (pushes), → pineal (brakes by day)."
+    },
+    {
+      "id": "pineal",
+      "titulo": "Pineal gland",
+      "rol": "melatonin, the signal of night",
+      "lineas": [
+        "A small gland of the [[epitalamo|epithalamus]] that releases melatonin during sleep; it is credited with taking part in the regulation of several biological rhythms and of the immune system.[^2]",
+        "Its melatonin, secreted during darkness, in turn sets the suprachiasmatic nucleus: the clock and the gland talk to each other in both directions.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "pineal",
+          "texto": "it is night"
+        }
+      ],
+      "fuera": "Melatonin is the signal that it is night, not the cause of sleep in this tour: the sources describe it as a messenger of rhythms and not as the piece that switches off the arousal system, so we do not draw it on the switch.[^2][^1]",
+      "pie": "The gland does not decide: it announces."
+    },
+    {
+      "id": "puente",
+      "titulo": "Pons: REM sleep",
+      "rol": "you dream and cannot move",
+      "lineas": [
+        "After the three stages of slow-wave sleep comes REM sleep: the eyes move under the eyelids, the electroencephalogram looks like that of being awake, it is when you dream and the voluntary muscles are paralysed, except those of breathing and circulation; that is why it is called paradoxical sleep.[^3]",
+        "The [[puente|pons]] regulates REM sleep.[^2]",
+        "In REM the arousal system splits in two: the acetylcholine neurons of the pons and the midbrain fire as fast as when awake, while those of noradrenaline and serotonin fall completely silent; the extended part of the VLPO, which projects to the [[locus_coeruleus]] and the [[nucleos_del_rafe|raphe]], takes part in opening and closing REM.[^1]"
+      ],
+      "nuevas": [
+        {
+          "id": "a5",
+          "texto": "In REM, half of arousal on (acetylcholine: the active cortex, the dreams) and half off (monoamines silent).[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "puente",
+          "texto": "REM: cortex on, body still"
+        }
+      ],
+      "llano": "Dreaming is having the cortex almost as awake as by day but with half the arousal system silent and the body disconnected.",
+      "fuera": "The circuit that produces the paralysis of REM (from the pons to the spinal cord) and the melanin-concentrating hormone neurons, active in REM, are named in the source but not explained here: knowing that the paralysis exists is enough to understand the cataplexy of the case.[^1][^3]",
+      "pie": "It is added to the cortex; it modifies the state of the base."
+    },
+    {
+      "id": "alerta_amanece",
+      "titulo": "Arousal system, again",
+      "rol": "dawn breaks",
+      "lineas": [
+        "At seven, the adenosine count has fallen during the night and the clock is at its waking time: the balance tips and the switch trips.[^5][^1]",
+        "Arousal brakes the VLPO again, orexin holds it on, the thalamus opens the door and the cortex returns to beta waves.[^1][^3]"
+      ],
+      "efecto": [
+        {
+          "id": "a1",
+          "texto": "Switched on again: adenosine fell during the night and the clock pushes towards awake.[^5][^1]"
+        },
+        {
+          "id": "a3",
+          "texto": "It brakes the VLPO again; the switch stays at “awake” until night.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "alerta",
+          "texto": "up!"
+        }
+      ],
+      "llano": "You did not wake up because you had “slept enough”: you woke up because the clock said seven. That is why the long afternoon nap is so hard to shake off and why at four in the morning you fell asleep again.",
+      "pie": "Last stop: the state of the base, switched on again."
+    }
+  ],
+  "caso": {
+    "titulo": "Falling asleep from laughing",
+    "subtitulo": "narcolepsy with cataplexy",
+    "parrafos": [
+      "A person with narcolepsy suffers irresistible sleep attacks at inconvenient times, and often episodes of cataplexy: a sudden loss of [[tono_muscular|muscle tone]], from knees giving way to complete paralysis of the voluntary muscles, triggered by emotions such as laughter or surprise.[^4][^1]",
+      "In 1999 the cause was found in Doberman and Labrador dogs with hereditary narcolepsy: a mutation in the gene for hypocretin receptor 2, hypocretin being orexin.[^9] The following year, in people with narcolepsy, hypocretin proved undetectable in the cerebrospinal fluid of seven of nine patients, and in the brains of four deceased patients between 85 and 95 % of the hypocretin neurons of the hypothalamus were missing, with glial scarring in their place.[^8][^7]",
+      "The loss is very selective: the neighbouring neurons, which make another substance, are intact; an autoimmune cause is suspected, although the definitive proof is lacking.[^1]"
+    ],
+    "pregunta": "With what you have seen of the switch and of the “finger that holds it”, what do you predict: that these people sleep more hours in total, or that they sleep the same but at the wrong times?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "They do not sleep more than others: they fall asleep easily during the day and wake more often during the night.[^1] They behave as if their switch had lost stability: without orexin, the lever trips on its own in both directions.[^1]",
+        "Cataplexy is the other side of the same thing: the muscle paralysis that normally only occurs in REM sleep appears while awake, triggered by an emotion.[^3][^4] Orexin does not make sleep or wakefulness; it makes the **stability** between them.[^1]",
+        "The usual treatment is stimulants, which do not act on hypocretin; hence the new drugs aim at that system.[^4]"
+      ]
+    },
+    "apagar": [
+      "orexina"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Insomnia, apnoea, jet lag and those who act out their dreams",
+    "subtitulo": "when a piece of the circuit does not do its part",
+    "parrafos": [
+      "Insomnia, the persistent difficulty in falling or staying asleep, is the most frequent sleep disorder; one of its criteria is that it occurs at least three nights a week for a month, and cognitive behavioural therapy proves fairly effective.[^4]",
+      "In REM sleep behaviour disorder the normal paralysis of REM fails and the person acts out their dreams, sometimes with injuries; it is associated with neurodegenerative diseases such as Parkinson's.[^4] In sleep apnoea breathing stops for 10 or 20 seconds or more, because of airway obstruction or because the brain signals that regulate it fail, and the next day is spent in fatigue.[^4] Sleepwalking occurs mostly in slow-wave sleep.[^4]",
+      "Clock disorders are another family: jet lag, with sleepiness by day and insomnia by night, and the delayed phase (frequent in adolescents) or advanced phase (falling asleep at dusk) syndromes.[^6]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Falls asleep suddenly in the middle of activity and wakes several times a night",
+        "pieza": "orexina",
+        "etiqueta": "switch without stabiliser"
+      },
+      {
+        "texto": "Loses muscle tone when laughing",
+        "pieza": "puente",
+        "etiqueta": "REM paralysis out of place"
+      },
+      {
+        "texto": "Acts out their dreams, hitting",
+        "pieza": "puente",
+        "etiqueta": "REM without paralysis"
+      },
+      {
+        "texto": "Exhausted, cannot fall asleep",
+        "pieza": "vlpo",
+        "etiqueta": "the brake does not win"
+      },
+      {
+        "texto": "After a long flight, sleepy by day and sleepless by night",
+        "pieza": "nsq",
+        "etiqueta": "the clock on another time"
+      },
+      {
+        "texto": "Walks in their sleep in the first half of the night",
+        "pieza": "corteza",
+        "etiqueta": "slow waves"
+      }
+    ],
+    "nota": "Symptoms taken from OpenStax Psychology 2e §4.4 and from Neuroscience Online, section 4, chapter 1; their assignment to pieces of the diagram is this tour's teaching reading, except for narcolepsy, where the source makes it explicit.",
+    "fuera": "The drugs: hypnotics, stimulants, antihistamines and melatonin act on these pieces, but what works in which patient is another class.[^1][^4] Also left out is what sleep is for: the source says that the idea of saving energy has little support, that there may be no single function, and that what has been measured is that lack of sleep worsens attention, decisions and recall.[^2] What sleep does for memory (the hippocampus replays at night what was learnt and passes it to the cortex) is in the sources, but it is told in the tour on memory.[^12][^2]"
+  },
+  "vuelta": {
+    "titulo": "The same five moments, now with names",
+    "texto": "This is what is worth taking away: sleeping is not switching off. It is two counts (hours awake and time of day) that tip a balance between two brakes facing each other, with a finger holding it so that it does not trip on its own.",
+    "pregunta": "After a sleepless night, many people say that at ten in the morning they feel better than at five. Using the two counts of the tour, explain why, and say what will happen in the middle of the afternoon.",
+    "momentos": [
+      {
+        "texto": "Sixteen hours awake and your head drops on its own.",
+        "pieza": "adenosina",
+        "etiqueta": "adenosine → brakes the arousal system"
+      },
+      {
+        "texto": "You fall asleep all at once, not little by little.",
+        "pieza": "vlpo",
+        "etiqueta": "VLPO ↔ arousal: two-position switch"
+      },
+      {
+        "texto": "Deep sleep that is hard to wake from; spells in which you dream and do not move.",
+        "pieza": "puente",
+        "etiqueta": "slow waves (thalamus and cortex) and REM (pons)"
+      },
+      {
+        "texto": "At seven you wake on your own, although you slept little.",
+        "pieza": "nsq",
+        "etiqueta": "suprachiasmatic nucleus → tips the balance"
+      },
+      {
+        "texto": "In the middle of the afternoon you nod off; you get up, walk, and it passes.",
+        "pieza": "orexina",
+        "etiqueta": "orexin, active when moving → holds the switch"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "Why do you fall asleep “all at once” and not in a fade lasting several minutes?",
+      "pieza": "vlpo",
+      "opciones": [
+        {
+          "texto": "Because the VLPO and the arousal system inhibit each other: whichever gains the upper hand switches off the other.",
+          "correcta": true,
+          "porque": "It is the two-position switch; that is why only 1 or 2 % of the day is spent in intermediate states.[^1]"
+        },
+        {
+          "texto": "Because melatonin anaesthetises the cortex.",
+          "correcta": false,
+          "porque": "The sources describe melatonin as the signal of night that sets the clock, not as the piece that switches off the arousal system.[^2][^1]"
+        },
+        {
+          "texto": "Because adenosine suddenly blocks the thalamus.",
+          "correcta": false,
+          "porque": "Adenosine builds up little by little and weighs on the arousal system; the abruptness comes from the switch, not from it.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "What keeps count of the “sleep pressure” that rises during the day?",
+      "pieza": "adenosina",
+      "opciones": [
+        {
+          "texto": "The time the suprachiasmatic nucleus marks.",
+          "correcta": false,
+          "porque": "That is the circadian process, the other count: it says at what time it is easier to sleep, not how much sleep you have built up.[^5]"
+        },
+        {
+          "texto": "The adenosine built up over the hours awake, which shows as more slow waves when you sleep.",
+          "correcta": true,
+          "porque": "It is the homeostatic process: it rises with wakefulness, falls with sleep, and slow-wave activity is its marker.[^1][^5]"
+        },
+        {
+          "texto": "The amount of light received that day.",
+          "correcta": false,
+          "porque": "Light sets the clock through the retinohypothalamic tract, but it does not build up a need to sleep.[^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Does a person with narcolepsy sleep more hours in total than others?",
+      "pieza": "orexina",
+      "opciones": [
+        {
+          "texto": "Yes: without orexin there is nothing to keep them awake.",
+          "correcta": false,
+          "porque": "Orexin is not “wakefulness”: it is stability. Without it the switch trips in both directions.[^1]"
+        },
+        {
+          "texto": "No: they sleep about the same, but fall asleep by day and wake by night.",
+          "correcta": true,
+          "porque": "That is what the source says: they do not sleep more, but they doze by day and wake more often at night.[^1]"
+        },
+        {
+          "texto": "Less: the lack of hypocretin is a form of insomnia.",
+          "correcta": false,
+          "porque": "Insomnia looks more like a VLPO that does not win; narcolepsy is an unstable switch.[^1][^4]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Can a blind person who has lost cones and rods keep their clock set by daylight?",
+      "pieza": "nsq",
+      "opciones": [
+        {
+          "texto": "No: if they cannot see the light, the clock runs free and falls behind every day.",
+          "correcta": false,
+          "porque": "Seeing and setting the clock are different pathways; the source says the retinohypothalamic tract has nothing to do with vision.[^6]"
+        },
+        {
+          "texto": "Yes, if they keep the melanopsin ganglion cells, which form the retinohypothalamic tract.",
+          "correcta": true,
+          "porque": "That pathway arises in ganglion cells that respond to light on their own, without cones or rods, and that is why it can be preserved in blind people.[^6]"
+        },
+        {
+          "texto": "Yes, because the clock is set by temperature, not by light.",
+          "correcta": false,
+          "porque": "In the sources of this tour what sets the suprachiasmatic nucleus is light through the retina, and melatonin from the pineal.[^6][^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "During REM sleep, which part of the arousal system stays on?",
+      "pieza": "puente",
+      "opciones": [
+        {
+          "texto": "All of it: REM is basically being awake with your eyes closed.",
+          "correcta": false,
+          "porque": "The electroencephalogram looks like that of being awake, but the noradrenaline and serotonin neurons are silent and the body is paralysed.[^3][^1]"
+        },
+        {
+          "texto": "None: in REM the brainstem is switched off.",
+          "correcta": false,
+          "porque": "The acetylcholine neurons of the pons and the midbrain fire in REM as fast as when awake.[^1]"
+        },
+        {
+          "texto": "The acetylcholine part (pons and midbrain), while the noradrenaline and serotonin parts fall silent.",
+          "correcta": true,
+          "porque": "The system splits in two: acetylcholine on, monoamines off; hence an active cortex with a still body.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "After a sleepless night, at ten in the morning you feel better than at five. Explain it with the two counts of the tour and predict what will happen in the middle of the afternoon and why it is better not to take a three-hour nap.",
+      "respuesta": "At five, adenosine was very high and the clock was at its sleeping time: both counts pushed towards the VLPO.[^1][^5] At ten, adenosine is still high, but the clock pushes towards awake and orexin holds the switch, so the balance evens out.[^1] In the middle of the afternoon, with more adenosine built up and the clock on its natural dip, you will nod off again.[^5] A three-hour nap would use up part of the accumulated adenosine, and at night, at the time the clock marks, the homeostatic count would be lower: it would be hard to fall asleep.[^5][^2]"
+    }
   ]
 }

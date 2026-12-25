@@ -3,7 +3,1123 @@
   "idioma": "en",
   "nombre": "How fear works",
   "sinonimos": [
-    "fear circuit",
-    "fear response"
+    "Fear circuit",
+    "Fear response"
+  ],
+  "resumen": [
+    "A tour of the fear circuit in the order the body lives it: first the fright, then the explanation, then the learning and finally the brake; and what happens when the brake fails.[^1][^2] The [[amigdala|amygdala]] sits in the middle of it all: it receives from the senses and commands the body.[^1]",
+    "It is written for readers with no previous training in neuroscience. Each stop links to the entry of its structure, and every statement carries its source, open and verifiable, in the list at the end.[^1][^2]"
+  ],
+  "escena": {
+    "titulo": "Eleven at night, an empty street",
+    "texto": "You are walking home. There is nobody around. Suddenly, behind you, something moves among the rubbish bags.",
+    "pregunta": "Before reading the list, reconstruct what happened to you, in order. Which came first: the startle, or knowing what it was that moved?",
+    "momentos": [
+      {
+        "texto": "You startle and freeze for an instant.",
+        "pista": "before knowing what it was"
+      },
+      {
+        "texto": "You turn your head. It was a cat.",
+        "pista": "now you know what it was"
+      },
+      {
+        "texto": "Your heart is still racing a minute later, although the danger has passed.",
+        "pista": "the body goes its own way"
+      },
+      {
+        "texto": "The next day, without thinking, you take another street.",
+        "pista": "something was learnt"
+      },
+      {
+        "texto": "In time you walk past there again and feel nothing.",
+        "pista": "the fear switched off"
+      }
+    ],
+    "nota": "Five moments. We are going to travel the circuit like a train, stop by stop, in this order."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the diagram talk to each other with chemicals released at the [[sinapsis|synapse]], the [[neurotransmisor|neurotransmitters]].[^10] Three actions are enough for this tour, and each will always have the same drawing in the stops that follow.",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold (excitatory postsynaptic potential).[^10]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold (inhibitory postsynaptic potential). If several signals arrive at once, they add up.[^10]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "noradrenaline",
+        "texto": "It does not decide on its own whether B fires: it turns up or down the gain with which B responds to everything else. [[noradrenalina|Noradrenaline]] will do that in this tour. This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule that avoids confusion",
+      "texto": "Exciting and inhibiting say what happens to the *next neuron*, not to the fear. To know what happens to the fear you have to read the chain to the end. Pressing the brake pedal is an action, just like pressing the accelerator; what changes is what the pedal is connected to. **Exciting a brake brakes. Inhibiting a brake accelerates.**",
+      "mecanismo": {
+        "ancho": 360,
+        "alto": 120,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "A",
+            "x": 30,
+            "y": 40
+          },
+          {
+            "id": "f",
+            "nombre": "Brake",
+            "sub": "GABA neuron",
+            "letrero": "the brake switches on",
+            "x": 170,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Output",
+            "sub": "less fear",
+            "letrero": "the output switches off",
+            "x": 305,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "excita",
+            "etiqueta": "switches on"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "brakes"
+          }
+        ]
+      }
+    },
+    "nota": "A substance is neither “good” nor “bad”: the GABA that brakes the amygdala and the glutamate that switches it on are the same ones found throughout the brain. What matters is who talks to whom.[^11]",
+    "fuera": "[[dopamina|Dopamine]], serotonin and acetylcholine also act on the pieces of this circuit, but they are not needed to follow the mechanism of the tour. Acetylcholine will reappear on the way to the body."
+  },
+  "diagrama": {
+    "piezas": {
+      "estimulo": {
+        "nombre": "Stimulus",
+        "rol": "noise, shadow"
+      },
+      "talamo": {
+        "nombre": "Thalamus",
+        "rol": "switchboard"
+      },
+      "corteza": {
+        "nombre": "Sensory cortex",
+        "rol": "“it's a cat”"
+      },
+      "amigdala": {
+        "nombre": "Amygdala",
+        "rol": "the alarm"
+      },
+      "hipocampo": {
+        "nombre": "Hippocampus",
+        "rol": "where, when"
+      },
+      "prefrontal": {
+        "nombre": "Prefrontal c.",
+        "rol": "the brake"
+      },
+      "hipotalamo": {
+        "nombre": "Hypothalamus",
+        "rol": "sympathetic"
+      },
+      "tronco": {
+        "nombre": "Brainstem",
+        "rol": "pulse, stillness"
+      },
+      "cuerpo": {
+        "nombre": "Body",
+        "rol": "heart, lungs, muscles"
+      }
+    },
+    "vias": {
+      "tal_ami": "fast",
+      "cor_ami": "slow",
+      "hic_ami": "context",
+      "pre_ami": "brake"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "three entrance doors",
+      "lineas": [
+        "**Through the senses.** A noise, a shadow, a face. The [[amigdala|amygdala]] receives from all the senses.[^1] This is the case we are going to follow: the street at night.",
+        "**From inside the body.** The feeling of suffocation (CO₂) comes in through another door, without passing through the amygdala. We will see it with the patient S.M.[^6]",
+        "**Through a learnt signal.** Last night's street, which is no longer neutral. By the end of the tour we will know how it was learnt.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "estimulo",
+          "texto": "something moved!"
+        }
+      ],
+      "pie": "Everything starts with a stimulus. Today: something moved behind you."
+    },
+    {
+      "id": "via_talamo",
+      "titulo": "From the ear to the thalamus",
+      "rol": "the signal comes in",
+      "lineas": [
+        {
+          "texto": "The signal from the ear and the eye reaches the **sensory [[talamo|thalamus]]** first, before any other piece of the circuit.[^1]",
+          "sinapsis": {
+            "de": [
+              "estimulo"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        },
+        {
+          "texto": "It travels as **excitation**: each link pushes the next to fire (glutamate).[^10]",
+          "sinapsis": {
+            "de": [
+              "estimulo"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        }
+      ],
+      "pie": "Stimulus → thalamus."
+    },
+    {
+      "id": "talamo",
+      "titulo": "Thalamus",
+      "rol": "the switchboard",
+      "lineas": [
+        "It receives the **raw** signal, unanalysed: “something moved”.[^1]",
+        "It **sends it out at once** along two paths: one straight to the amygdala and another towards the sensory [[corteza_cerebral|cortex]].[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "talamo",
+          "texto": "sends it along two paths"
+        }
+      ],
+      "pie": "The thalamus does not decide: it distributes."
+    },
+    {
+      "id": "via_dos",
+      "titulo": "Two pathways to the amygdala",
+      "rol": "one fast, one detailed",
+      "lineas": [
+        {
+          "texto": "**Fast pathway:** thalamus → amygdala. A single link, a coarse perception of the world, arrives first.[^1][^3]",
+          "sinapsis": {
+            "de": [
+              "talamo"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        },
+        {
+          "texto": "**Slow pathway:** thalamus → cortex → amygdala. Several links, a detailed and exact representation, arrives later.[^1]",
+          "sinapsis": {
+            "de": [
+              "talamo",
+              "corteza"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites · two links"
+          }
+        },
+        {
+          "texto": "Both come in through the **same door**, the lateral [[nucleo|nucleus]] of the amygdala, and both **excite** (glutamate).[^3][^12]",
+          "sinapsis": {
+            "de": [
+              "talamo",
+              "corteza"
+            ],
+            "a": [
+              "amigdala"
+            ],
+            "verbo": "excita",
+            "etiqueta": "glutamate · excites"
+          }
+        }
+      ],
+      "llano": "The design makes sense: mistaking a branch for a snake costs little; mistaking a snake for a branch costs a great deal.[^3]",
+      "fuera": "The prefrontal cortex also projects to the amygdala from the start, and so does the hippocampus. They come later in the train, once there is a fear to record or to brake.[^1]",
+      "pie": "Same stimulus, two paths, two speeds.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 96,
+        "nodos": [
+          {
+            "id": "t",
+            "nombre": "Thalamus",
+            "sub": "auditory",
+            "x": 80,
+            "y": 40,
+            "color": "ocre"
+          },
+          {
+            "id": "la",
+            "nombre": "Lateral amygdala",
+            "sub": "input",
+            "letrero": "the signal comes in",
+            "x": 300,
+            "y": 40,
+            "color": "carmin"
+          },
+          {
+            "id": "ce",
+            "nombre": "Central nucleus",
+            "sub": "output",
+            "letrero": "the order goes out",
+            "x": 520,
+            "y": 40,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "t",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "glutamate"
+          },
+          {
+            "de": "la",
+            "a": "ce",
+            "verbo": "excita",
+            "etiqueta": "glutamate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "amigdala",
+      "titulo": "Amygdala",
+      "rol": "the alarm",
+      "estado": [
+        {
+          "id": "a1",
+          "texto": "It receives “something moved” through the fast pathway, before anyone else.[^1]"
+        },
+        {
+          "id": "a2",
+          "texto": "It decides with that minimal information: possible threat.[^2]"
+        },
+        {
+          "id": "a3",
+          "texto": "It sounds the alarm: from the [[nucleo_central_amigdala|central nucleus]] the orders go out to the body.[^1][^12]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "alarm! I don't know what it was yet"
+        }
+      ],
+      "pie": "First on its own: the amygdala with what reached it through the fast pathway."
+    },
+    {
+      "id": "corteza",
+      "titulo": "Sensory cortex",
+      "rol": "the fine analysis",
+      "lineas": [
+        "It analyses the signal **in detail**: it was a cat.[^1]",
+        "It tells the dangerous from the harmless, which the fast pathway cannot do.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "It corrects: it was a cat, false alarm.[^1]"
+        },
+        {
+          "id": "a3",
+          "texto": "The alarm has already gone out. Now it has to be switched off.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "false alarm… but I already fired"
+        }
+      ],
+      "pie": "The cortex arrives late, but it corrects the amygdala."
+    },
+    {
+      "id": "via_salidas",
+      "titulo": "Outputs of the amygdala",
+      "rol": "two orders at once",
+      "lineas": [
+        {
+          "texto": "From the **[[nucleo_central_amigdala|central nucleus]]** two orders go out at the same time: to the lateral [[hipotalamo|hypothalamus]] and to the [[tronco_encefalico|brainstem]].[^1]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · brakes a brake"
+          }
+        },
+        {
+          "texto": "The order to the brainstem is **inhibitory**: it brakes a brake in the [[sustancia_gris_periacueductal|periaqueductal grey]], in the [[mesencefalo|midbrain]], and so freezing is released. Inhibiting a brake accelerates.[^18]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · brakes a brake"
+          }
+        },
+        {
+          "texto": "These are the outputs that produce the **bodily components** of emotion: pulse, blood pressure, breathing.[^1]",
+          "sinapsis": {
+            "de": [
+              "amigdala"
+            ],
+            "a": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · brakes a brake"
+          }
+        }
+      ],
+      "fuera": "The transmitter of the branch to the hypothalamus does not appear in the open sources of this tour; the drawing assumes the same inhibitory output of the central nucleus that the source documents for the brainstem.[^18]",
+      "pie": "The alarm goes out through two doors."
+    },
+    {
+      "id": "hipotalamo",
+      "titulo": "Hypothalamus",
+      "rol": "switches the body on",
+      "lineas": [
+        "It activates the **[[sistema_nervioso_autonomo|sympathetic nervous system]]**.[^2]",
+        "Through a nerve pathway it orders the **adrenal medulla** to release adrenaline into the blood.[^13]",
+        "If the stress lasts, it starts the slow **cortisol** axis through the [[hipofisis|pituitary]] (CRH → ACTH → cortisol).[^13]"
+      ],
+      "letreros": [
+        {
+          "pieza": "hipotalamo",
+          "texto": "sympathetic, up!"
+        }
+      ],
+      "fuera": "The parasympathetic system, which does the opposite (rest and digest) and returns the body to calm.[^4] We leave it out because it explains the return, not the response.",
+      "pie": "A new structure, without touching what came before."
+    },
+    {
+      "id": "tronco",
+      "titulo": "Brainstem",
+      "rol": "carries it out",
+      "lineas": [
+        "The **[[sustancia_gris_periacueductal|periaqueductal grey]]** produces freezing: staying still is a response too.[^3]",
+        "It adjusts **pulse and breathing**.[^1]"
+      ],
+      "letreros": [
+        {
+          "pieza": "tronco",
+          "texto": "still; pulse and air ↑"
+        }
+      ],
+      "pie": "It is added to the hypothalamus; they do not modify each other."
+    },
+    {
+      "id": "via_cuerpo",
+      "titulo": "Nerves and hormones, towards the body",
+      "rol": "three clocks",
+      "lineas": [
+        {
+          "texto": "**Sympathetic nerve:** acetylcholine in the [[ganglio|ganglion]], noradrenaline at the organ. It acts in seconds and switches off when it falls silent.[^4]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo",
+              "tronco"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "acetylcholine → noradrenaline · accelerates"
+          }
+        },
+        {
+          "texto": "**Adrenal medulla:** adrenaline into the blood, which is why it counts as a [[hormona|hormone]]. It takes longer to withdraw: the heart is still racing a minute after seeing the cat.[^4][^13]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "adrenaline · through the blood · accelerates"
+          }
+        },
+        {
+          "texto": "**Cortisol:** the slow clock, only if the stress continues.[^13]",
+          "sinapsis": {
+            "de": [
+              "hipotalamo"
+            ],
+            "a": [
+              "cuerpo"
+            ],
+            "verbo": "modula",
+            "etiqueta": "cortisol · through the blood · slow"
+          }
+        }
+      ],
+      "llano": "The mind has already calmed down; the body has not yet. It is the lag between a nerve signal and a hormone in the blood.",
+      "pie": "The chemistry changes along the way; the order does not: it is all “accelerate”.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 165,
+        "nodos": [
+          {
+            "id": "h",
+            "nombre": "Hypothalamus",
+            "x": 80,
+            "y": 80,
+            "color": "turquesa"
+          },
+          {
+            "id": "n",
+            "nombre": "Sympathetic nerve",
+            "sub": "seconds",
+            "letrero": "nerve order: now",
+            "x": 300,
+            "y": 22,
+            "color": "pizarra"
+          },
+          {
+            "id": "m",
+            "nombre": "Adrenal medulla",
+            "sub": "minutes",
+            "letrero": "in seconds, lasts minutes",
+            "x": 300,
+            "y": 80,
+            "color": "teja"
+          },
+          {
+            "id": "p",
+            "nombre": "Pituitary and adrenal cortex",
+            "sub": "slower: cortisol",
+            "letrero": "if the stress lasts",
+            "x": 300,
+            "y": 138,
+            "color": "teja"
+          },
+          {
+            "id": "c",
+            "nombre": "Body",
+            "letrero": "three orders to accelerate",
+            "x": 530,
+            "y": 80,
+            "color": "teja"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "h",
+            "a": "n",
+            "verbo": "excita"
+          },
+          {
+            "de": "h",
+            "a": "m",
+            "verbo": "excita"
+          },
+          {
+            "de": "h",
+            "a": "p",
+            "verbo": "modula",
+            "etiqueta": "CRH"
+          },
+          {
+            "de": "n",
+            "a": "c",
+            "verbo": "excita",
+            "etiqueta": "noradrenaline"
+          },
+          {
+            "de": "m",
+            "a": "c",
+            "verbo": "modula",
+            "etiqueta": "adrenaline"
+          },
+          {
+            "de": "p",
+            "a": "c",
+            "verbo": "modula",
+            "etiqueta": "cortisol"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cuerpo",
+      "titulo": "Body",
+      "rol": "fight or flight",
+      "lineas": [
+        "**Heart:** beats faster and with more pressure.[^4]",
+        "**Lungs:** faster breathing, more oxygen is needed.[^4]",
+        "**Muscles:** receive more blood, ready to move.[^4]",
+        "**Digestion:** stops; this is no time to absorb nutrients.[^4]",
+        "**Posture:** brief freezing.[^3]"
+      ],
+      "letreros": [
+        {
+          "pieza": "cuerpo",
+          "texto": "heart, air, muscles"
+        }
+      ],
+      "pie": "End of the first lap: the whole fright."
+    },
+    {
+      "id": "amigdala_aprende",
+      "titulo": "Amygdala, again",
+      "rol": "learns",
+      "lineas": [
+        "When the signal (the street) and the fright arrive **together** at the lateral nucleus, the synapse that brings the signal is **strengthened**, as in [[potenciacion_a_largo_plazo|long-term potentiation]] (LTP). The change appears together with the fear behaviour and lasts.[^14]",
+        "The **[[noradrenalina|noradrenaline]]** in circulation turns up the volume of that recording: blocking it with propranolol worsens memory for the emotional, not for the neutral.[^15]"
+      ],
+      "efecto": [
+        {
+          "id": "a1",
+          "texto": "It recorded the pairing street + fright: the connection that brings the street was reinforced.[^14]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "a4",
+          "texto": "The recording came out stronger because of the body's noradrenaline.[^15]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "street + fright: recorded"
+        }
+      ],
+      "fuera": "The molecular machinery of LTP (receptors, calcium, second messengers). What this tour needs is that the synapse strengthens and that that strength is the memory.[^14]",
+      "pie": "We recover the state of the amygdala and modify it on top.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "t",
+            "nombre": "Sound",
+            "sub": "auditory thalamus",
+            "x": 80,
+            "y": 35,
+            "color": "ocre"
+          },
+          {
+            "id": "d",
+            "nombre": "Shock",
+            "sub": "pain",
+            "x": 80,
+            "y": 118,
+            "color": "gris"
+          },
+          {
+            "id": "la",
+            "nombre": "Lateral amygdala",
+            "sub": "reinforced synapse",
+            "letrero": "the connection strengthens",
+            "x": 300,
+            "y": 35,
+            "color": "carmin"
+          },
+          {
+            "id": "na",
+            "nombre": "Noradrenaline",
+            "sub": "on the amygdala",
+            "x": 300,
+            "y": 118,
+            "color": "teja"
+          },
+          {
+            "id": "ce",
+            "nombre": "Response",
+            "sub": "central nucleus",
+            "letrero": "now the sound is enough",
+            "x": 520,
+            "y": 35,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "t",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "potentiated"
+          },
+          {
+            "de": "d",
+            "a": "la",
+            "verbo": "excita",
+            "etiqueta": "at the same time"
+          },
+          {
+            "de": "la",
+            "a": "ce",
+            "verbo": "excita"
+          },
+          {
+            "de": "na",
+            "a": "la",
+            "verbo": "modula",
+            "etiqueta": "reinforces"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hipocampo",
+      "titulo": "Hippocampus",
+      "rol": "where and when",
+      "lineas": [
+        "It stores the **context**: this street, at night, and integrates it with what you know.[^2]",
+        "It is a [[memoria|memory]] system distinct from the amygdala's: with a lesion of the [[hipocampo|hippocampus]] fear is conditioned but the pairing is not remembered; with a lesion of the amygdala, the reverse.[^1]"
+      ],
+      "efecto": [
+        {
+          "id": "a2",
+          "texto": "Now the street alone, with no cat, is enough to set off the alarm.[^1]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "a5",
+          "texto": "With the context from the hippocampus: that street, at night. That is why the next day you take another.[^2]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "it was on this street, at night"
+        }
+      ],
+      "pie": "The hippocampus does not record the fear; it gives it a place and a date."
+    },
+    {
+      "id": "prefrontal",
+      "titulo": "Prefrontal cortex",
+      "rol": "the brake",
+      "lineas": [
+        "You walk past several times and nothing happens: the medial [[corteza_prefrontal|prefrontal cortex]], in the [[lobulo_frontal|frontal lobe]], learns that **nothing happens here any more**. This is [[extincion|extinction]], a new learning, not an erasure.[^7]",
+        "It switches on the **brakes** that live inside the amygdala, the [[celulas_intercaladas|intercalated cells]] (GABA), and they switch off the output. Exciting a brake brakes.[^16][^17]"
+      ],
+      "efecto": [
+        {
+          "id": "a3",
+          "texto": "Output braked: the recording is still there, but it does not get out. And a brake can be released.[^7][^16]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala",
+          "texto": "the alarm wants to sound"
+        },
+        {
+          "pieza": "prefrontal",
+          "texto": "nothing happens here any more"
+        },
+        {
+          "pieza": "amigdala",
+          "texto": "output braked",
+          "corte": true
+        }
+      ],
+      "llano": "The prefrontal cortex does not erase what was learnt: it puts a brake in front of it. That is why an extinguished fear can come back.",
+      "fuera": "Other changes that extinction produces inside the [[nucleos_basolaterales|basolateral amygdala]] itself and in the hippocampus. We follow only the route of the brake.[^7]",
+      "pie": "Last stop: the state of the amygdala, braked.",
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "il",
+            "nombre": "Prefrontal c.",
+            "sub": "infralimbic",
+            "x": 80,
+            "y": 25,
+            "color": "violeta"
+          },
+          {
+            "id": "bla",
+            "nombre": "Basolateral amygdala",
+            "sub": "brings the sound",
+            "x": 80,
+            "y": 125,
+            "color": "carmin"
+          },
+          {
+            "id": "itc",
+            "nombre": "Intercalated cells",
+            "sub": "the brakes (GABA)",
+            "letrero": "the brake switches on",
+            "x": 330,
+            "y": 25,
+            "color": "inhibe"
+          },
+          {
+            "id": "ce",
+            "nombre": "Central nucleus",
+            "sub": "output to the body",
+            "letrero": "output braked",
+            "x": 520,
+            "y": 75,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "il",
+            "a": "itc",
+            "verbo": "excita",
+            "etiqueta": "switches on"
+          },
+          {
+            "de": "bla",
+            "a": "itc",
+            "verbo": "excita"
+          },
+          {
+            "de": "itc",
+            "a": "ce",
+            "verbo": "inhibe",
+            "etiqueta": "brakes"
+          },
+          {
+            "de": "bla",
+            "a": "ce",
+            "verbo": "excita",
+            "etiqueta": "still intact",
+            "silenciosa": true
+          }
+        ]
+      }
+    }
+  ],
+  "caso": {
+    "titulo": "A woman who feels no fear",
+    "subtitulo": "the patient S.M.",
+    "parrafos": [
+      "S.M. has both amygdalae destroyed by Urbach-Wiethe disease, in which calcium is deposited in that structure.[^1] A team took her to handle live snakes and spiders, to a haunted house and to watch horror films. She never showed fear nor reported feeling more than a minimum. The other basic emotions she expressed and felt normally.[^5]",
+      "Like other patients with bilateral amygdala damage, she also cannot recognise fear in other people's faces.[^1]"
+    ],
+    "pregunta": "With what we have seen so far, what do you predict will happen if S.M. breathes a mixture rich in CO₂, which produces a feeling of suffocation?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "Two years later, the same team had her inhale 35 % CO₂. S.M. and two other patients with the same lesion had panic attacks, even more intense than those of people without the lesion.[^6]",
+        "The amygdala is necessary for the fear that comes from outside (the snake, the dark street), but not for the fear that comes from inside the body. There is no single “fear centre”: there is a circuit with several entrance doors.[^6]"
+      ]
+    },
+    "apagar": [
+      "amigdala"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Phobia and post-traumatic stress",
+    "subtitulo": "when the circuit does not switch off",
+    "parrafos": [
+      "A **specific phobia** is an excessive and persistent fear or anxiety of a particular object or situation. A child bitten by a dog may come to fear all dogs: the dog became associated with pain and any dog becomes a conditioned stimulus. It is also learnt by observation, watching someone else react with fear.[^8]",
+      "In **post-traumatic stress disorder** (PTSD), the traumatic event acts as an [[condicionamiento|unconditioned stimulus]] and the cues related to it as conditioned stimuli; in addition, the extinction of those responses is delayed.[^9] People with PTSD show a reduced hippocampal volume, although the finding is correlational and does not say which came first.[^2]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Exaggerated startle at a slammed door",
+        "pieza": "talamo",
+        "etiqueta": "fast pathway"
+      },
+      {
+        "texto": "Intrusive, distressing memories of the event",
+        "pieza": "amigdala",
+        "etiqueta": "amygdala + hippocampus"
+      },
+      {
+        "texto": "Avoiding places and cues linked to the event",
+        "pieza": "hipocampo",
+        "etiqueta": "learnt context"
+      },
+      {
+        "texto": "Racing heart, sweating, rapid breathing",
+        "pieza": "hipotalamo",
+        "etiqueta": "hypothalamus → sympathetic"
+      },
+      {
+        "texto": "The fear does not extinguish with time",
+        "pieza": "prefrontal",
+        "etiqueta": "prefrontal brake"
+      }
+    ],
+    "nota": "Symptoms taken from OpenStax Psychology 2e, §15.6;[^9] their assignment to pieces of the circuit is this tour's teaching reading, not a statement of the sources.",
+    "fuera": "The treatments. The propranolol and the intercalated cells of this tour already say where a drug or exposure therapy might act; what works in patients is another tour."
+  },
+  "vuelta": {
+    "titulo": "The same five moments, now with names",
+    "texto": "This is what is worth taking away: fear is not a single thing that happens in a single place. It is a sequence, each part with its structure and its timing. And the disorders of fear are, almost always, a part of the sequence that does not end.",
+    "pregunta": "Exposure therapy consists of gradually approaching what is feared without anything bad happening. Which piece of the circuit does it train? Why can the fear come back if the context changes?",
+    "momentos": [
+      {
+        "texto": "You startle before knowing what it was.",
+        "pieza": "talamo",
+        "etiqueta": "thalamus → amygdala (fast pathway)"
+      },
+      {
+        "texto": "You turn your head. It was a cat.",
+        "pieza": "corteza",
+        "etiqueta": "thalamus → cortex → amygdala (slow pathway)"
+      },
+      {
+        "texto": "Your heart keeps racing for a minute.",
+        "pieza": "hipotalamo",
+        "etiqueta": "amygdala → hypothalamus and brainstem → sympathetic and adrenaline"
+      },
+      {
+        "texto": "The next day you take another street.",
+        "pieza": "hipocampo",
+        "etiqueta": "amygdala (pairing) + hippocampus (place)"
+      },
+      {
+        "texto": "In time you walk past again and feel nothing.",
+        "pieza": "prefrontal",
+        "etiqueta": "prefrontal cortex brakes the amygdala"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "Why do you startle before knowing what it was that moved?",
+      "pieza": "talamo",
+      "opciones": [
+        {
+          "texto": "Because the thalamus → amygdala pathway has a single link and arrives before the one that goes through the cortex.",
+          "correcta": true,
+          "porque": "It is the fast pathway: coarse perception, but first. The slow pathway, through the cortex, arrives later with the detail.[^1][^3]"
+        },
+        {
+          "texto": "Because the sensory cortex sets off the alarm as soon as it recognises the danger.",
+          "correcta": false,
+          "porque": "The cortex arrives late and what it does is correct (“it was a cat”); the alarm had already gone out through the fast pathway.[^1]"
+        },
+        {
+          "texto": "Because the hippocampus remembers that that street is dangerous.",
+          "correcta": false,
+          "porque": "The hippocampus contributes the context of what has already been learnt; at the first fright nothing has been recorded yet.[^1][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "When the sensory cortex concludes “it was a cat”, what changes in the amygdala?",
+      "pieza": "corteza",
+      "opciones": [
+        {
+          "texto": "It corrects the decision (false alarm), but the order to the body had already gone out and now has to be switched off.",
+          "correcta": true,
+          "porque": "The cortex tells the dangerous from the harmless, which the fast pathway cannot; the alarm, however, had already been set off.[^1]"
+        },
+        {
+          "texto": "It stops the alarm from going out at all.",
+          "correcta": false,
+          "porque": "It cannot: the fast pathway had already arrived and the central nucleus had already sent its order to the body.[^1]"
+        },
+        {
+          "texto": "It erases the memory of the fright.",
+          "correcta": false,
+          "porque": "Nothing is erased in this circuit; even extinction is a new learning that brakes, not an erasure.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "You already know it was a cat. Why is your heart still racing a minute later?",
+      "pieza": "hipotalamo",
+      "opciones": [
+        {
+          "texto": "Because adrenaline travels through the blood and takes longer to withdraw than a nerve signal.",
+          "correcta": true,
+          "porque": "The sympathetic nerve acts in seconds and switches off when it falls silent; the adrenaline from the adrenal medulla is a hormone and takes longer to go.[^4][^13]"
+        },
+        {
+          "texto": "Because the thalamus keeps sending the signal of the noise.",
+          "correcta": false,
+          "porque": "The noise is over; what persists is the hormonal effect on the heart, not the sensory signal.[^4]"
+        },
+        {
+          "texto": "Because cortisol acts in seconds.",
+          "correcta": false,
+          "porque": "The other way round: cortisol is the slow clock, which only comes in if the stress continues.[^13]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "The prefrontal cortex excites the intercalated cells of the amygdala, which are GABA neurons. What happens to the output of the amygdala?",
+      "pieza": "prefrontal",
+      "opciones": [
+        {
+          "texto": "It is braked: the intercalated cells inhibit the central nucleus. Exciting a brake brakes.",
+          "correcta": true,
+          "porque": "Exciting and inhibiting speak of the next neuron, not of the fear; you have to read the chain to the end.[^16][^17]"
+        },
+        {
+          "texto": "It fires more, because the prefrontal cortex “excites”.",
+          "correcta": false,
+          "porque": "The prefrontal cortex excites a brake, not the output. What switches on is the brake, and the brake switches off the output.[^16][^17]"
+        },
+        {
+          "texto": "It does not change: GABA only acts in the cortex.",
+          "correcta": false,
+          "porque": "GABA is the same throughout the brain; what matters is who talks to whom.[^11]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "After walking down the street many times without anything happening, the fear disappears. What happened to what the amygdala had recorded?",
+      "pieza": "prefrontal",
+      "opciones": [
+        {
+          "texto": "It is still there, but braked by the prefrontal cortex; that is why it can come back.",
+          "correcta": true,
+          "porque": "Extinction is a new learning, not an erasure: the prefrontal cortex learns “nothing happens here any more” and puts a brake in front.[^7]"
+        },
+        {
+          "texto": "It was erased from the amygdala.",
+          "correcta": false,
+          "porque": "The reinforced synapse is still intact; what changes is that its output is braked.[^7][^16]"
+        },
+        {
+          "texto": "It moved to the hippocampus, which stores it as a neutral memory.",
+          "correcta": false,
+          "porque": "The hippocampus stores the context (where and when), not the pairing nor its braking.[^1][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "S.M. has no amygdalae. Going by the circuit, what would you expect when she is made to breathe 35 % CO₂?",
+      "pieza": "amigdala",
+      "opciones": [
+        {
+          "texto": "Panic: suffocation comes in through a door that does not pass through the amygdala.",
+          "correcta": true,
+          "porque": "That is what happened: S.M. and two other patients with the same lesion had panic attacks. The amygdala is necessary for the fear that comes from outside, not for the one that comes from inside the body.[^6]"
+        },
+        {
+          "texto": "Nothing: without an amygdala there is no fear of any kind.",
+          "correcta": false,
+          "porque": "That is what the idea of a “fear centre” predicted, and the case contradicts it: there is a circuit with several entrance doors.[^6]"
+        },
+        {
+          "texto": "Fear only if she sees a snake first.",
+          "correcta": false,
+          "porque": "S.M. shows no fear of live snakes or spiders; CO₂, on the other hand, did produce panic in her.[^5][^6]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "What does the hippocampus contribute to learnt fear?",
+      "pieza": "hipocampo",
+      "opciones": [
+        {
+          "texto": "The context: where and when it happened, integrated with what you already know.",
+          "correcta": true,
+          "porque": "It is a memory system distinct from the amygdala's: with a hippocampal lesion fear is conditioned but the pairing is not remembered.[^1][^2]"
+        },
+        {
+          "texto": "The recording of the pairing street + fright.",
+          "correcta": false,
+          "porque": "That recording is the reinforced synapse in the lateral nucleus of the amygdala.[^14]"
+        },
+        {
+          "texto": "The order to the body to speed up the heart.",
+          "correcta": false,
+          "porque": "The outputs to the body leave from the central nucleus of the amygdala towards the hypothalamus and the brainstem.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "What does noradrenaline do to the recording of the fright in the amygdala?",
+      "pieza": "amigdala",
+      "opciones": [
+        {
+          "texto": "It modulates it: it turns up the volume of the recording without deciding on its own whether there is fear.",
+          "correcta": true,
+          "porque": "Blocking it with propranolol worsens memory for the emotional, not for the neutral. It is the third verb: modulate.[^15]"
+        },
+        {
+          "texto": "It erases it, so that the fright leaves no trace.",
+          "correcta": false,
+          "porque": "It does the opposite: it reinforces the recording of the emotional.[^15]"
+        },
+        {
+          "texto": "It brakes it, as GABA does.",
+          "correcta": false,
+          "porque": "Braking is inhibiting; noradrenaline neither inhibits nor excites on its own, it changes how much the neuron responds to everything else.[^15]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "A person with post-traumatic stress startles at a slammed door and takes a while to calm down. Explain the reaction using the two pathways and the difference between a nerve signal and a hormone.",
+      "respuesta": "The slammed door comes in through the thalamus and reaches the amygdala by the fast pathway before the cortex identifies it as harmless; in PTSD, the cues linked to the trauma work as conditioned stimuli and extinction is delayed, so the alarm goes off more easily.[^1][^9] The amygdala sends to the hypothalamus and the brainstem: the sympathetic nerve accelerates in seconds and switches off soon, but the adrenaline that the adrenal medulla released into the blood is a hormone and takes minutes to withdraw. That is why the person “already knows” it was a slammed door and still takes a while to calm down.[^4][^13]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "S.M. is not afraid of snakes, but panics with CO₂. What does that case say about the idea of a “fear centre”? What experiment would you propose to investigate it further?",
+      "respuesta": "That there is no single centre: the amygdala is necessary for the fear that comes in through the senses, but the feeling of suffocation produces panic without it, so there is at least one other entrance door.[^5][^6] A possible experiment: compare, in patients with bilateral amygdala damage and in controls, several signals that come from inside the body (CO₂, a drug that speeds up the heart, shortness of breath) and several that come from outside, measuring the bodily response and what the person reports feeling, to see which inputs depend on the amygdala and which do not."
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "If extinction is a new learning and not an erasure, what would you expect to happen to a successfully treated phobia after a period of great stress? What would you tell the patient to prepare them?",
+      "respuesta": "That the fear can come back: the original recording is still in the amygdala and what the therapy built is a prefrontal brake, which can be released if the context changes or if sustained stress upsets the balance.[^7] It is worth telling the patient in advance that a partial relapse does not mean the treatment failed or that they are “back to square one”: the brake was learnt once and is trained again with exposure, usually faster."
+    }
   ]
 }

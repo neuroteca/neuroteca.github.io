@@ -4,5 +4,10 @@
   "nombre": "Fear extinction",
   "sinonimos": [
     "extinction"
+  ],
+  "definicion": "The decrease of the conditioned response when the conditioned stimulus is repeated without the unconditioned one; it does not erase the memory, it restrains it with new learning.",
+  "explicacion": [
+    "After extinction, the memory of the [[condicionamiento|conditioning]] is still there: what is learnt is a brake.[^1] The medial prefrontal cortex excites the GABAergic [[celulas_intercaladas]] of the [[amigdala|amygdala]], and these inhibit the [[nucleo_central_amigdala]]; stimulating the medial prefrontal cortex reduces the response of its output neurons.[^3][^1] If the intercalated cells are destroyed after extinction, conditioned fear returns: they are necessary to express it.[^2]",
+    "In plain words: exciting a brake brakes. That is why a more active prefrontal cortex means less fear, even though the chain starts with an excitation.[^1]"
   ]
 }

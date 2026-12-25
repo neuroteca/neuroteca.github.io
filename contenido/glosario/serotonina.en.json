@@ -5,5 +5,10 @@
   "sinonimos": [
     "5-hydroxytryptamine",
     "5-HT"
+  ],
+  "definicion": "The neurotransmitter of the raphe nuclei that modulates mood, sleep, appetite and pain.",
+  "explicacion": [
+    "It is produced by the [[nucleos_del_rafe]] of the [[tronco_encefalico]]: the caudal group projects to the [[medula_espinal]] and the rostral group provides more than 80 % of the serotonin of the forebrain, largely by volume transmission.[^1] Almost all its receptors are G-protein-coupled; only 5-HT3 is an ion channel.[^1]",
+    "Low levels are associated with depression, and the selective inhibitors of its reuptake are among the most effective drugs against it; its lack is also related to insomnia, and it takes part in appetite and aggression.[^1] In the cord, the serotonin released by the nucleus raphe magnus in the posterior horn inhibits the input of pain: depleting it abolishes the analgesia from opiates and from stimulation of the [[sustancia_gris_periacueductal]].[^2]"
   ]
 }

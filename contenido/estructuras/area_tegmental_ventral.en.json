@@ -6,5 +6,20 @@
     "VTA",
     "anterior tegmental area",
     "nuclei of the anterior tegmental area"
-  ]
+  ],
+  "anatomia": [
+    "A group of neurons of the tegmentum of the [[mesencefalo]], in the midline, medial and posterior to the [[sustancia_negra]]; the TA2 calls it the anterior tegmental area.[^6][^1] Together with the pars compacta of the substantia nigra it holds the main cell bodies of the brain's [[dopamina]].[^2] Z-Anatomy does not model it: it has no plate.[^7]"
+  ],
+  "fisiologia": [
+    "It is the functional equivalent of the pars compacta of the substantia nigra, but its dopaminergic projection goes not to the motor striatum but to the [[nucleo_accumbens]], the ventral striatum: the ventral mesostriatal pathway, which takes part in the incentive value of rewarded behaviours.[^1][^2] Another branch, the mesolimbocortical pathway, reaches the limbic structures and the [[corteza_prefrontal]].[^2]",
+    "Its dopaminergic neurons fire at an unexpected reward, come to fire at the cue that announces it, and fall silent when the expected reward fails to arrive: they signal the reward prediction error, the difference between what was expected and what happened.[^3][^1] With that signal the [[ganglios_basales|basal ganglia]] tune the balance between their pathways and build habits that tend to obtain the reward.[^1]",
+    "Drugs of abuse trigger surges of dopamine in this circuit that “teach” the brain to seek them at the expense of other goals; with repeated use the circuit loses sensitivity and natural rewards no longer suffice.[^4][^5] An excess of mesolimbic dopaminergic function, with a deficit in the mesocortical one, is one of the hypotheses of schizophrenia; antipsychotics are dopamine antagonists.[^2]",
+    "Its fibres also descend to the [[medula_espinal]] through the dorsolateral funiculus and form part of the descending pathway that modulates pain.[^8]"
+  ],
+  "vistazo": {
+    "que_hace": "It sends dopamine to the nucleus accumbens and the prefrontal cortex: it signals whether a reward was better or worse than expected, and so teaches what to repeat.[^1][^3]",
+    "si_falla": "It is the circuit that drugs hijack; its mesolimbic excess is associated with psychosis.[^4][^2]",
+    "conexiones": "It receives from the limbic cortex and the amygdala; it sends to the nucleus accumbens, the limbic structures, the prefrontal cortex and the spinal cord.[^2][^1][^8]",
+    "neurotransmisores": "Dopamine.[^1][^2]"
+  }
 }

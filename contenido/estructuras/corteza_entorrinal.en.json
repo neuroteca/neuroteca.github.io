@@ -4,5 +4,15 @@
   "nombre": "Entorhinal cortex",
   "sinonimos": [
     "entorhinal area"
-  ]
+  ],
+  "anatomia": [
+    "Cortex of the anterior part of the [[circunvolucion_parahipocampal]], on the medial surface of the [[lobulo_temporal]].[^1][^4] Between it and the [[hipocampo]] lies the [[subiculo]], where the six layers of the neocortex gradually become the three of the hippocampus.[^1]"
+  ],
+  "fisiologia": [
+    "It is the main source of input to the hippocampus: its axons form the perforant path, which crosses the subiculum and reaches the granule cells of the [[circunvolucion_dentada]].[^1] It receives the return projection from the [[circunvolucion_cingulada|cingulate cortex]] and that of the [[amigdala|amygdala]], and thereby closes the [[circuito_de_papez|Papez circuit]].[^1][^2] It forms part of the medial temporal lobe whose bilateral removal left H. M. unable to form new memories of facts and events.[^3]"
+  ],
+  "vistazo": {
+    "que_hace": "It carries to the hippocampus, through the perforant path, the information that will become a memory.[^1]",
+    "conexiones": "It receives from the cingulate cortex and the amygdala; it sends to the dentate gyrus through the perforant path.[^1][^2]"
+  }
 }

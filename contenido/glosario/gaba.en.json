@@ -5,5 +5,11 @@
   "sinonimos": [
     "gamma-aminobutyric acid",
     "γ-aminobutyric acid"
+  ],
+  "definicion": "The neurotransmitter that mediates most inhibitory actions in the central nervous system: it moves the neuron that receives it away from its firing threshold.",
+  "explicacion": [
+    "Neurons make it from [[glutamato]] with glutamic acid decarboxylase, an enzyme that only they have; that is why an antibody against that enzyme identifies GABAergic neurons.[^1] Its GABA-A receptor is a chloride channel: when it opens, the membrane approaches the equilibrium potential of chloride, about −70 mV, and the neuron hyperpolarises, an inhibitory postsynaptic potential that moves it away from threshold.[^1][^2] Benzodiazepines and barbiturates do not open the receptor by themselves: they enhance the effect of GABA on it; picrotoxin blocks the channel.[^1] The GABA-B receptor, G-protein-coupled and mostly presynaptic, acts more slowly.[^1]",
+    "In the [[medula_espinal]] the main inhibitor of interneurons is glycine, also through a chloride channel.[^1][^2] Loss of local GABAergic inhibition is one explanation of focal epilepsy: in the [[hipocampo]], the basket cells restrain the pyramidal cells with GABA, and picrotoxin reproduces the seizure activity.[^1][^3]",
+    "Inhibiting speaks of the next neuron, not of the phenomenon: a GABAergic neuron that restrains another GABAergic neuron disinhibits the third, and “braking a brake” switches on.[^4] Thus the GABAergic neurons of the [[nucleo_central_amigdala]] restrain the interneurons of the periaqueductal grey and disinhibit the neurons that produce the freezing of fear.[^4]"
   ]
 }

@@ -4,5 +4,10 @@
   "nombre": "Papez circuit",
   "sinonimos": [
     "limbic circuit of Papez"
+  ],
+  "definicion": "A loop that joins the hippocampus, the mammillary bodies, the anterior nucleus of the thalamus, the cingulate cortex and the entorhinal cortex, related to memory and emotion.",
+  "explicacion": [
+    "The [[hipocampo]] sends through the postcommissural [[fornix]] to the [[cuerpos_mamilares]] of the [[hipotalamo]]; these project through the mammillothalamic tract to the anterior nucleus of the [[talamo]], which sends to the [[circunvolucion_cingulada|cingulate cortex]]; the cingulate cortex projects to the [[corteza_entorrinal]] of the [[circunvolucion_parahipocampal]], and this returns the signal to the hippocampus through the perforant path.[^1][^2] The loop is related to learning, memory, emotion and social behaviour.[^1]",
+    "Its damage shows in memory: the destruction of the mammillary bodies in Korsakoff syndrome, from alcoholism and thiamine deficiency, prevents the formation of new memories, just as the loss of the hippocampi does.[^1]"
   ]
 }

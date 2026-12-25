@@ -4,5 +4,15 @@
   "nombre": "Subiculum",
   "sinonimos": [
     "subicular cortex"
-  ]
+  ],
+  "anatomia": [
+    "A zone of transition between the [[asta_de_amon]] and the [[circunvolucion_parahipocampal]]: its cortex gradually passes from the three layers of the hippocampus to the six of the neocortex.[^1][^2]"
+  ],
+  "fisiologia": [
+    "It is the output of the circuit of the [[hipocampo]]: it receives from CA1 and its axons pass to the alveus, the fimbria and the [[fornix]].[^1] The perforant path, which comes from the [[corteza_entorrinal]], crosses it on its way to the [[circunvolucion_dentada]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It takes what has been processed out of the hippocampus and sends it through the fornix.[^1]",
+    "conexiones": "It receives from CA1; it sends to the fornix.[^1]"
+  }
 }

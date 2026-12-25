@@ -5,5 +5,962 @@
   "sinonimos": [
     "control of voluntary movement",
     "basal ganglia and cerebellum"
+  ],
+  "resumen": [
+    "An everyday gesture, reaching for a cup, serves to follow the circuit of voluntary movement: the cortex plans and orders, the [[ganglios_basales|basal ganglia]] decide whether the order goes out, the [[talamo|thalamus]] pushes it to the [[corteza_motora_primaria|motor cortex]], the [[medula_espinal|spinal cord]] carries it out and the [[cerebelo|cerebellum]] compares it with what really happened and corrects it.[^1][^2][^3] The train stops at each piece and shows, with the same drawing as always, who excites, who brakes and who modulates whom.[^7]",
+    "It is written for students with no previous training in neuroscience: each structure links to its entry in the atlas, and the two classic failures of the system, Parkinson's disease and cerebellar damage, are used at the end to check that the circuit was understood.[^1][^2][^6]"
+  ],
+  "escena": {
+    "titulo": "A cup of coffee on the table",
+    "texto": "You are reading and, without stopping, you reach out for the cup. Your fingers close around the handle; you lift it. It weighs more than you expected, it is full, and your arm dips for an instant before recovering. The second time you lift it, it no longer dips. Meanwhile, your other hand stays still on the book.",
+    "pregunta": "Who decided how much force to use? And who noticed that it was not enough?",
+    "momentos": [
+      {
+        "texto": "You decide to take the cup and your hand sets off, without you thinking of any muscle.",
+        "pista": "sets off without thinking of muscles"
+      },
+      {
+        "texto": "Your arm goes straight to the handle, although you keep looking at the book.",
+        "pista": "straight to the handle"
+      },
+      {
+        "texto": "The cup weighs more than expected: your arm dips and corrects itself in an instant.",
+        "pista": "dips and corrects"
+      },
+      {
+        "texto": "The second time, the order comes out right from the start.",
+        "pista": "the second time it comes out right"
+      },
+      {
+        "texto": "Your other hand does not move: what you do not want to move does not move.",
+        "pista": "the other hand still"
+      }
+    ],
+    "nota": "Five moments. The train goes through them in order and at the end we return to them with the name of each piece."
+  },
+  "fundamentos": {
+    "titulo": "Three verbs for reading any circuit",
+    "intro": "The pieces of the circuit talk to each other with substances released at the [[sinapsis|synapse]]; three actions are enough for this tour, and each will always have the same drawing.[^7]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Pushes the neuron to fire",
+        "etiqueta": "glutamate",
+        "texto": "[[glutamato|Glutamate]] brings the receiving neuron closer to its firing threshold (excitatory postsynaptic potential).[^7]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "Pulls it away from firing",
+        "etiqueta": "GABA",
+        "texto": "[[gaba|GABA]] moves it away from threshold (inhibitory postsynaptic potential); if several signals arrive at once, they add up.[^7]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Changes how much it responds",
+        "etiqueta": "dopamine",
+        "texto": "It does not decide on its own whether the neuron fires: it turns up or down how much it responds to everything else. In this tour [[dopamina|dopamine]] does that on the striatum: it brings some neurons closer to threshold and moves others away.[^1] This is the working definition of this tour, not a term from the sources."
+      }
+    ],
+    "regla": {
+      "titulo": "The rule that avoids confusion",
+      "texto": "Exciting and inhibiting say what happens to the *next neuron*, not to the movement. To know what happens to the movement you have to read the chain to the end. **Braking a brake releases. Exciting a brake brakes.** In the basal ganglia almost everything is chained brakes, so this rule is used at every stop.[^1][^5]",
+      "mecanismo": {
+        "ancho": 460,
+        "alto": 96,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "Striatum",
+            "sub": "GABA neuron",
+            "x": 60,
+            "y": 40,
+            "color": "carmin"
+          },
+          {
+            "id": "f",
+            "nombre": "Brake",
+            "sub": "internal pallidus, GABA",
+            "letrero": "the brake switches off",
+            "x": 230,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Thalamus",
+            "sub": "is set free",
+            "letrero": "the output switches on",
+            "x": 400,
+            "y": 40,
+            "color": "ocre"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "inhibe",
+            "etiqueta": "brakes the brake"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "brakes (less)"
+          }
+        ]
+      }
+    },
+    "nota": "A substance is neither “good” nor “bad”: the GABA that brakes the thalamus in the basal ganglia is the same with which the [[celula_de_purkinje|Purkinje cell]] brakes the nuclei of the cerebellum. What matters is who talks to whom.[^1][^2]",
+    "fuera": "Acetylcholine, [[serotonina|serotonin]] and other modulators also act on the striatum and the cortex, but they are not needed to follow the mechanism of this tour. The striatum's own acetylcholine takes part in the balance with dopamine and in Parkinson's; it is left out because the open sources of this tour do not describe it in enough detail to draw it."
+  },
+  "diagrama": {
+    "piezas": {
+      "plan": {
+        "nombre": "Premotor cortex",
+        "rol": "the plan"
+      },
+      "motora": {
+        "nombre": "Motor cortex",
+        "rol": "the order"
+      },
+      "medula": {
+        "nombre": "Spinal cord",
+        "rol": "the motor neuron"
+      },
+      "ganglios": {
+        "nombre": "Basal ganglia",
+        "rol": "the gate"
+      },
+      "talamo": {
+        "nombre": "Thalamus",
+        "rol": "the relay"
+      },
+      "mano": {
+        "nombre": "Hand",
+        "rol": "muscle and cup"
+      },
+      "nigra": {
+        "nombre": "Substantia nigra",
+        "rol": "the dopamine"
+      },
+      "puente": {
+        "nombre": "Pons and olive",
+        "rol": "relay to the cerebellum"
+      },
+      "cerebelo": {
+        "nombre": "Cerebellum",
+        "rol": "the corrector"
+      }
+    },
+    "vias": {
+      "plan_motora": "the plan",
+      "plan_ganglios": "copy",
+      "nigra_ganglios": "dopamine",
+      "ganglios_talamo": "tonic brake",
+      "motora_medula": "corticospinal",
+      "medula_mano": "motor neuron",
+      "motora_puente": "copy of the order",
+      "puente_cerebelo": "mossy and climbing",
+      "medula_cerebelo": "proprioception",
+      "cerebelo_talamo": "correction"
+    }
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "titulo": "How it can start",
+      "rol": "three entrance doors",
+      "lineas": [
+        "**By your own decision.** You want the cup. The [[corteza_premotora|premotor cortex]] selects the right movement plan and the supplementary motor area assembles it as a sequence; its neurons fire during preparation, before anything moves.[^3] This is the case we are going to follow.",
+        "**By a signal from outside.** Someone hands you the cup: the [[corteza_parietal_posterior|posterior parietal cortex]] works out where it is in space so that the hand gets there properly.[^3]",
+        "**By reflex.** The cup slips and your hand closes before you decide to: that path closes in the [[medula_espinal|spinal cord]], without passing through the cortex. We will see it in the tour on pain.[^4]"
+      ],
+      "letreros": [
+        {
+          "pieza": "plan",
+          "texto": "I want the cup"
+        }
+      ],
+      "pie": "Everything starts with a plan. Today: reaching for the cup."
+    },
+    {
+      "id": "motora",
+      "titulo": "Motor cortex",
+      "rol": "the one that signs the order",
+      "estado": [
+        {
+          "id": "m1",
+          "texto": "It has the plan: reach for the cup, received from the premotor cortex and the supplementary motor area.[^3]"
+        },
+        {
+          "id": "m2",
+          "texto": "It encodes the force and direction of the movement; its neurons fire between 5 and 100 milliseconds before the muscle moves.[^3]"
+        },
+        {
+          "id": "m3",
+          "texto": "It lacks the push from the thalamus: the output of the basal ganglia brakes the thalamus all the time. The order does not go out yet.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "motora",
+          "texto": "I have the plan, the push is missing"
+        }
+      ],
+      "fuera": "The motor cortex also receives from the [[corteza_somatosensitiva_primaria|somatosensory cortex]] and the posterior parietal cortex, which tell it where the hand is; they are left out because we follow only the way out of the order.[^3]",
+      "pie": "First the base on its own: the motor cortex with the plan, before anyone touches it."
+    },
+    {
+      "id": "via_ganglios",
+      "titulo": "From the cortex to the striatum",
+      "rol": "a copy for the gate",
+      "lineas": [
+        {
+          "texto": "The whole cortex sends a copy of what it processes to the striatum, the entrance gate of the [[ganglios_basales|basal ganglia]]; the connection is excitatory.[^1][^5]",
+          "sinapsis": {
+            "de": [
+              "plan"
+            ],
+            "a": [
+              "ganglios"
+            ],
+            "verbo": "excita",
+            "etiqueta": "excites · the copy of the plan"
+          }
+        },
+        "The [[putamen]] is the part of the striatum that receives from the motor and somatosensory cortices, arranged as a map of the body; that is why it is the entrance for movement.[^1]"
+      ],
+      "fuera": "The source does not name the [[neurotransmisor|neurotransmitter]] of this connection; the drawing marks it only as excitatory.[^1]",
+      "pie": "Cortex → striatum: the gate learns of the plan."
+    },
+    {
+      "id": "ganglios",
+      "titulo": "Basal ganglia",
+      "rol": "the gate",
+      "lineas": [
+        "They do not start the movement, the cortex does that: they allow it or hold it back, and compare what the cortex is processing with the general state of activity of the nervous system.[^1][^5]",
+        "Their output, the internal segment of the [[globo_palido|globus pallidus]] and the pars reticulata of the [[sustancia_negra|substantia nigra]], brakes the [[talamo|thalamus]] continuously with [[gaba|GABA]].[^1]",
+        "Inside, two pathways compete. The **direct** one brakes that output and releases the thalamus. The **indirect** one takes a detour through the external pallidus and the subthalamic nucleus and ends up braking the thalamus even more.[^1][^5]"
+      ],
+      "efecto": [
+        {
+          "id": "m3",
+          "texto": "Still no push, but the direct pathway of the striatum is about to brake the brake.[^1]"
+        }
+      ],
+      "llano": "Braking the brake is releasing: the direct pathway does not push the cortex, it takes the brake off it. That is why a “double negative” ends in movement.",
+      "fuera": "The **hyperdirect** pathway, from the cortex to the subthalamic nucleus, brakes the output all at once before the direct one releases it; it takes part in choosing and stopping movements, but the open sources of this tour do not describe it, so the train does not draw it.[^15]",
+      "pie": "A new structure: the gate, still closed.",
+      "mecanismo": {
+        "ancho": 620,
+        "alto": 96,
+        "nodos": [
+          {
+            "id": "e",
+            "nombre": "Striatum",
+            "sub": "direct pathway, GABA",
+            "letrero": "receives the plan",
+            "x": 70,
+            "y": 40,
+            "color": "carmin"
+          },
+          {
+            "id": "gpi",
+            "nombre": "Internal pallidus",
+            "sub": "the output, GABA",
+            "letrero": "switches off",
+            "x": 240,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "t",
+            "nombre": "Thalamus",
+            "sub": "ventral lateral",
+            "letrero": "is set free",
+            "x": 400,
+            "y": 40,
+            "color": "ocre"
+          },
+          {
+            "id": "c",
+            "nombre": "Motor cortex",
+            "sub": "the order",
+            "letrero": "switches on",
+            "x": 555,
+            "y": 40,
+            "color": "violeta"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "e",
+            "a": "gpi",
+            "verbo": "inhibe",
+            "etiqueta": "GABA"
+          },
+          {
+            "de": "gpi",
+            "a": "t",
+            "verbo": "inhibe",
+            "etiqueta": "GABA · tonic"
+          },
+          {
+            "de": "t",
+            "a": "c",
+            "verbo": "excita",
+            "etiqueta": "excites"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nigra",
+      "titulo": "Substantia nigra",
+      "rol": "the one that tips the balance",
+      "lineas": [
+        "Its pars compacta releases [[dopamina|dopamine]] in the striatum.[^1][^5]",
+        "The neurons of the direct pathway have D1 receptors, which bring them closer to threshold with dopamine; those of the indirect pathway have D2, which move them away.[^1]",
+        "Result: with dopamine, the direct pathway wins and the indirect one loses strength. The gate opens with less effort; without dopamine, the balance falls on the side of the indirect pathway and moving is hard.[^1][^5]"
+      ],
+      "efecto": [
+        {
+          "id": "m3",
+          "texto": "The balance tips towards opening: with dopamine the direct pathway wins and the indirect one loses strength.[^1]"
+        }
+      ],
+      "llano": "Dopamine moves nothing by itself: it makes the gate open with less effort. When it is missing, the gate stays closed; that is Parkinson's.",
+      "fuera": "The dopamine of the substantia nigra also reaches the caudate nucleus and the cortex, and that of the neighbouring tegmental area reaches the nucleus accumbens: they take part in the cognitive and reward loops, which are another tour.[^1] The [[subtalamo|subthalamic nucleus]] is the only purely excitatory link of the internal circuit; it appears in the drawing but the train does not stop at it.[^1]",
+      "pie": "It modulates: it neither opens nor closes the gate; it changes how hard it is to open.",
+      "mecanismo": {
+        "ancho": 620,
+        "alto": 190,
+        "nodos": [
+          {
+            "id": "sn",
+            "nombre": "Substantia nigra",
+            "sub": "pars compacta",
+            "x": 80,
+            "y": 85,
+            "color": "teja"
+          },
+          {
+            "id": "d1",
+            "nombre": "Striatum D1",
+            "sub": "direct pathway",
+            "letrero": "more direct",
+            "x": 260,
+            "y": 40,
+            "color": "carmin"
+          },
+          {
+            "id": "d2",
+            "nombre": "Striatum D2",
+            "sub": "indirect pathway",
+            "letrero": "less indirect",
+            "x": 260,
+            "y": 130,
+            "color": "carmin"
+          },
+          {
+            "id": "gpe",
+            "nombre": "External pallidus",
+            "sub": "GABA",
+            "x": 420,
+            "y": 130,
+            "color": "inhibe"
+          },
+          {
+            "id": "stn",
+            "nombre": "Subthalamic",
+            "sub": "glutamate",
+            "x": 555,
+            "y": 130,
+            "color": "excita"
+          },
+          {
+            "id": "gpi",
+            "nombre": "Internal pallidus",
+            "sub": "the output",
+            "letrero": "switches off",
+            "x": 480,
+            "y": 40,
+            "color": "inhibe"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "sn",
+            "a": "d1",
+            "verbo": "modula",
+            "etiqueta": "dopamine · D1"
+          },
+          {
+            "de": "sn",
+            "a": "d2",
+            "verbo": "modula",
+            "etiqueta": "dopamine · D2"
+          },
+          {
+            "de": "d1",
+            "a": "gpi",
+            "verbo": "inhibe",
+            "etiqueta": "GABA"
+          },
+          {
+            "de": "d2",
+            "a": "gpe",
+            "verbo": "inhibe",
+            "etiqueta": "GABA",
+            "silenciosa": true
+          },
+          {
+            "de": "gpe",
+            "a": "stn",
+            "verbo": "inhibe",
+            "etiqueta": "GABA",
+            "silenciosa": true
+          },
+          {
+            "de": "stn",
+            "a": "gpi",
+            "verbo": "excita",
+            "etiqueta": "glutamate",
+            "silenciosa": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "via_talamo",
+      "titulo": "Releasing the brake",
+      "rol": "the double negative",
+      "lineas": [
+        {
+          "texto": "The internal pallidus brakes the thalamus (ventral anterior and ventral lateral nuclei) with GABA, all the time.[^1]",
+          "sinapsis": {
+            "de": [
+              "ganglios"
+            ],
+            "a": [
+              "talamo"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "GABA · brakes, tonic"
+          }
+        },
+        {
+          "texto": "When the direct pathway brakes the pallidus, the thalamus is set free and excites the motor cortex.[^1][^5]",
+          "sinapsis": {
+            "de": [
+              "talamo"
+            ],
+            "a": [
+              "motora"
+            ],
+            "verbo": "excita",
+            "etiqueta": "excites · the thalamus pushes"
+          }
+        }
+      ],
+      "llano": "Braking the brake releases: the chain ends in a more active motor cortex, even though two of its three links are brakes.",
+      "pie": "Basal ganglia → thalamus → cortex: the gate opens."
+    },
+    {
+      "id": "talamo",
+      "titulo": "Thalamus",
+      "rol": "the compulsory relay",
+      "lineas": [
+        "Through its ventral anterior and ventral lateral nuclei passes everything the basal ganglia and the cerebellum tell the motor cortex: the cortex always hears them through the thalamus.[^3][^1]",
+        "It does not decide: it transmits the sum of what it receives. If the pallidal brake lifts, it pushes; if the cerebellum sends a correction, it pushes that too.[^1][^2]"
+      ],
+      "efecto": [
+        {
+          "id": "m3",
+          "texto": "Switched on: the thalamus, free of the brake, pushes it. The order goes out.[^1]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "talamo",
+          "texto": "free: I push"
+        }
+      ],
+      "pie": "The base changes for the first time: the order can go out."
+    },
+    {
+      "id": "via_medula",
+      "titulo": "The order goes down",
+      "rol": "and a copy goes to the cerebellum",
+      "lineas": [
+        {
+          "texto": "The pyramidal neurons of layer 5 form the corticospinal [[tracto|tract]], which goes down through the [[capsula_interna|internal capsule]] to the [[bulbo_raquideo|medulla]].[^3][^4]",
+          "sinapsis": {
+            "de": [
+              "motora"
+            ],
+            "a": [
+              "medula"
+            ],
+            "verbo": "excita",
+            "etiqueta": "corticospinal · excites"
+          }
+        },
+        "In the pyramids of the medulla, about 90 % of the fibres cross to the other side ([[decusacion|decussation]]) and go down as the lateral corticospinal tract, the one that governs the distal muscles and the fingers: the left cortex moves the right hand.[^4]",
+        {
+          "texto": "At the same time a copy of the order goes out to the [[nucleos_pontinos|pontine nuclei]] and the [[oliva_inferior|inferior olive]]: the cerebellum is going to know what was ordered.[^3][^2]",
+          "sinapsis": {
+            "de": [
+              "motora"
+            ],
+            "a": [
+              "puente"
+            ],
+            "verbo": "excita",
+            "etiqueta": "copy of the order · excites"
+          }
+        }
+      ],
+      "fuera": "The tracts that arise in the brainstem (rubrospinal, reticulospinal, vestibulospinal) hold posture and the trunk while the hand moves; they are left out because we follow only the hand.[^4] The sources do not name the neurotransmitter of the corticospinal tract; the drawing marks it only as excitatory.[^4]",
+      "pie": "Cortex → spinal cord, and cortex → pons: the same order, two destinations."
+    },
+    {
+      "id": "medula",
+      "titulo": "Spinal cord",
+      "rol": "the final common pathway",
+      "lineas": [
+        "The alpha [[motoneurona|motor neuron]] of the anterior horn receives the order; the lateral corticospinal tract is the only descending pathway that makes a direct [[sinapsis|synapse]] with it.[^4]",
+        "It is the only way out: any order, whether from the cortex or from a [[reflejo|reflex]], reaches the muscle through it.[^4]",
+        "The [[huso_muscular|muscle spindles]] report how much the muscle was stretched; from there comes the [[propiocepcion|proprioception]] that will go up to the cerebellum.[^4][^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "medula",
+          "texto": "motor neuron: contract!"
+        },
+        {
+          "pieza": "mano",
+          "texto": "the hand closes"
+        }
+      ],
+      "pie": "A new structure; the order reaches the muscle."
+    },
+    {
+      "id": "mano",
+      "titulo": "Hand",
+      "rol": "the cup weighs more",
+      "lineas": [
+        "The muscle contracts with the force the cortex ordered for a half-empty cup.[^3]",
+        "The cup is full: the arm dips for an instant. The spindles register a stretch that was not planned.[^4]",
+        "That difference between what was ordered and what happened is exactly what the cerebellum needs.[^5][^2]"
+      ],
+      "letreros": [
+        {
+          "pieza": "mano",
+          "texto": "it weighs more!"
+        }
+      ],
+      "pie": "End of the first lap: the movement came out, but not quite right."
+    },
+    {
+      "id": "via_cerebelo",
+      "titulo": "What comes back to the cerebellum",
+      "rol": "the order, the result and the error",
+      "lineas": [
+        {
+          "texto": "**The order.** The pontine nuclei send the copy through the [[pedunculos_cerebelosos|middle peduncle]] as [[fibra_musgosa|mossy fibres]], which excite the granule cells and the nuclei of the cerebellum.[^2]",
+          "sinapsis": {
+            "de": [
+              "puente"
+            ],
+            "a": [
+              "cerebelo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "mossy fibres · excites"
+          }
+        },
+        {
+          "texto": "**What happened.** Proprioception goes up from the spinal cord through the spinocerebellar tract, enters through the inferior peduncle and also arrives as mossy fibres.[^2][^6]",
+          "sinapsis": {
+            "de": [
+              "medula"
+            ],
+            "a": [
+              "cerebelo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "spinocerebellar · excites"
+          }
+        },
+        {
+          "texto": "**The error.** The inferior olive sends the [[fibra_trepadora|climbing fibres]], one per Purkinje cell; they are thought to carry the error signal.[^2]",
+          "sinapsis": {
+            "de": [
+              "puente"
+            ],
+            "a": [
+              "cerebelo"
+            ],
+            "verbo": "excita",
+            "etiqueta": "climbing fibres · excites"
+          }
+        }
+      ],
+      "llano": "Three things reach the cerebellum: what was asked for, what happened and how they differ. With that it can correct.",
+      "fuera": "The inner ear and the [[nucleos_vestibulares|vestibular nuclei]] also send mossy fibres (balance) and the [[formacion_reticular|reticular formation]] sends more; they are left out because here we follow the hand, not posture.[^2]",
+      "pie": "Pons and spinal cord → cerebellum: three inputs, all excitatory."
+    },
+    {
+      "id": "cerebelo",
+      "titulo": "Cerebellum",
+      "rol": "the corrector",
+      "lineas": [
+        "It compares the order with what the body reports and, if they do not match, generates a correction.[^5][^6]",
+        "Inside, the [[celula_de_purkinje|Purkinje cell]] is the only output of the [[corteza_cerebelosa|cerebellar cortex]] and it is inhibitory: it brakes the deep [[nucleo|nuclei]], which are the only output of the cerebellum. If the Purkinje cell brakes less, the nucleus fires more.[^2]",
+        "For the hand, the [[hemisferios_cerebelosos|lateral hemispheres]] and the [[nucleo_dentado|dentate nucleus]] do the work; the dentate projects to the ventral lateral thalamus and from there to the motor cortex: the correction comes back through the same thalamus.[^2]",
+        "The cerebellum works with the **same side** of the body: the right hemisphere corrects the right hand.[^2]",
+        "It learns: the climbing fibre triggers a calcium spike that changes the strength of the synapses between parallel fibres and Purkinje cells, and the next time the same context produces an already corrected output.[^2]",
+        "Rather than correcting afterwards, it gets ahead: it holds internal models that predict what the body will feel when the order is carried out, and they are adjusted by the error of that prediction.[^11][^12]"
+      ],
+      "efecto": [
+        {
+          "id": "m2",
+          "texto": "It corrects the order on the fly: more force. The arm stops dipping.[^5][^6]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "m4",
+          "texto": "The next order comes out corrected from the start: the cerebellum stored that the cup weighs more.[^2][^12]"
+        }
+      ],
+      "llano": "The Purkinje cell brakes the output. If it brakes less, the output rises; if it brakes more, it falls. That is how a cortex made of brakes can raise or lower the force of the order. The climbing fibre does not decide the movement: it teaches the Purkinje cell how much to brake next time.",
+      "fuera": "The [[vermis]] and the intermediate zone, with the [[nucleo_fastigio|fastigial]] and [[nucleos_interpuestos|interposed]] nuclei, correct posture and the trunk through the [[nucleo_rojo|red nucleus]] and the vestibular nuclei; they take part in holding the arm up, but here we follow only the hand, which is the work of the lateral hemisphere and the dentate.[^2] The receptors and second messengers of plasticity are left out: what this tour needs is that the synapse changes and that that change is the learning.[^2]",
+      "pie": "Second change in the base: the order corrected, now and next time.",
+      "mecanismo": {
+        "ancho": 640,
+        "alto": 190,
+        "nodos": [
+          {
+            "id": "mu",
+            "nombre": "Mossy f.",
+            "sub": "from the pons",
+            "x": 70,
+            "y": 40,
+            "color": "turquesa"
+          },
+          {
+            "id": "gr",
+            "nombre": "Granule",
+            "sub": "parallel fibres",
+            "letrero": "switches on",
+            "x": 230,
+            "y": 40,
+            "color": "excita"
+          },
+          {
+            "id": "pk",
+            "nombre": "Purkinje",
+            "sub": "GABA, the only output",
+            "letrero": "brakes the nucleus",
+            "x": 400,
+            "y": 40,
+            "color": "inhibe"
+          },
+          {
+            "id": "tr",
+            "nombre": "Climbing f.",
+            "sub": "from the olive: error",
+            "x": 230,
+            "y": 130,
+            "color": "turquesa"
+          },
+          {
+            "id": "dn",
+            "nombre": "Dentate n.",
+            "sub": "the output",
+            "letrero": "braked by Purkinje",
+            "x": 560,
+            "y": 40,
+            "color": "azul"
+          },
+          {
+            "id": "th",
+            "nombre": "Thalamus",
+            "sub": "→ motor cortex",
+            "letrero": "carries the correction",
+            "x": 560,
+            "y": 130,
+            "color": "ocre"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "mu",
+            "a": "gr",
+            "verbo": "excita",
+            "etiqueta": "excites"
+          },
+          {
+            "de": "gr",
+            "a": "pk",
+            "verbo": "excita",
+            "etiqueta": "parallel · excites"
+          },
+          {
+            "de": "tr",
+            "a": "pk",
+            "verbo": "modula",
+            "etiqueta": "error · changes the synapse"
+          },
+          {
+            "de": "pk",
+            "a": "dn",
+            "verbo": "inhibe",
+            "etiqueta": "GABA"
+          },
+          {
+            "de": "mu",
+            "a": "dn",
+            "verbo": "excita",
+            "etiqueta": "collateral · excites",
+            "silenciosa": true
+          },
+          {
+            "de": "dn",
+            "a": "th",
+            "verbo": "excita",
+            "etiqueta": "excites"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ganglios_otra_vez",
+      "titulo": "Basal ganglia, again",
+      "rol": "what you don't want does not move",
+      "lineas": [
+        "While the right hand moves, the output of the basal ganglia keeps braking the thalamus for everything else: the tonic brake is the rule, and releasing it is the exception.[^1][^5]",
+        "The source's example: a student sitting in class feels like getting up and shouting, and the basal ganglia hold them back; their substantia nigra is quiet.[^5]",
+        "When the striatal neurons of the indirect pathway are lost, in Huntington's chorea, the balance falls on the side of the direct pathway and continuous involuntary movements appear: the gate does not close.[^1][^13]"
+      ],
+      "nuevas": [
+        {
+          "id": "m5",
+          "texto": "Only the order that passed the gate is carried out: the other motor programmes stay braked in the thalamus.[^1][^5]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "ganglios",
+          "texto": "everything else, braked"
+        }
+      ],
+      "llano": "The gate does not only let through: above all it holds back. That is why the other hand stays still.",
+      "pie": "Last stop: the complete state of the motor cortex."
+    }
+  ],
+  "caso": {
+    "titulo": "The addicts who became frozen",
+    "subtitulo": "California, 1982",
+    "parrafos": [
+      "Four people aged between 26 and 42 injected a “synthetic heroin” and within less than a week began to become stiff and slow; in one or two weeks they were almost motionless, with marked rigidity, a fixed stare, drooling, almost unintelligible speech and, in one of them, the resting tremor typical of Parkinson's disease.[^9]",
+      "The drug contained mostly MPTP, a by-product of the home synthesis of a meperidine analogue. All of them improved with levodopa (the precursor of dopamine) and worsened when it was stopped: one returned to almost complete immobility in five days.[^9][^5]",
+      "The authors proposed that MPTP selectively destroys the cells of the substantia nigra, relying on the autopsy of an earlier case with neuronal loss in that region.[^9]"
+    ],
+    "pregunta": "Which piece of the train was missing in these people? Why could the cortex, which had the plan intact, not move the body? And why did levodopa help?",
+    "giro": {
+      "titulo": "The twist",
+      "parrafos": [
+        "It was not a slow disease but a chemical lesion of days that reproduced the whole of Parkinson's: the proof that “not being able to get going” comes from the lack of dopamine at the gate, not from the cortex that plans nor from the muscle that obeys.[^9][^1]",
+        "Levodopa worked because the striatum was intact: the neurons that remained could make more dopamine and tip the balance back towards the direct pathway.[^9][^5]",
+        "MPTP became the tool for making animal models of Parkinson's, with which the model of direct and indirect pathways that this tour draws was built.[^14][^13]"
+      ]
+    },
+    "apagar": [
+      "nigra"
+    ]
+  },
+  "si_falla": {
+    "titulo": "Two ways of failing",
+    "subtitulo": "the gate that does not open and the corrector that does not correct",
+    "parrafos": [
+      "**Basal ganglia.** Without dopamine from the pars compacta, the balance falls on the side of the indirect pathway: slowness or absence of movement (bradykinesia, akinesia), rigidity and resting tremor; starting each movement is hard.[^1] The classic model of 1989–1990 sums it up like this: in hypokinetic disorders the output of the basal ganglia is too high; in hyperkinetic ones, such as Huntington's chorea, too low.[^13][^14]",
+      "**Cerebellum.** Damage produces ataxia: loss of coordination of voluntary movement.[^6] Holmes described it in soldiers wounded in the First World War: hypotonia, the hand that overshoots or falls short of the target, tremor that grows as it approaches it and movements that break down into parts, all on the same side as the wound.[^10][^2]",
+      "The cerebellum is very sensitive to alcohol: with ethanol in the blood it does not coordinate well and keeping one's balance becomes difficult. That is why the examination of the cerebellum and that of the drunk driver look alike: finger to nose, rapid alternating movements, walking in a straight line, standing with eyes closed.[^6]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Struggles to start any movement; walks with short steps",
+        "pieza": "nigra",
+        "etiqueta": "without dopamine, the gate does not open"
+      },
+      {
+        "texto": "Resting tremor and rigidity",
+        "pieza": "ganglios",
+        "etiqueta": "output too high"
+      },
+      {
+        "texto": "Continuous involuntary movements (chorea)",
+        "pieza": "ganglios",
+        "etiqueta": "the gate does not close"
+      },
+      {
+        "texto": "The hand overshoots the target and trembles as it approaches",
+        "pieza": "cerebelo",
+        "etiqueta": "no correction on the fly"
+      },
+      {
+        "texto": "Walks with legs apart, like a drunk",
+        "pieza": "cerebelo",
+        "etiqueta": "balance and posture"
+      },
+      {
+        "texto": "The movement comes out in pieces, joint by joint",
+        "pieza": "cerebelo",
+        "etiqueta": "decomposition"
+      },
+      {
+        "texto": "Paralysis of the opposite side with exaggerated reflexes and Babinski sign",
+        "pieza": "motora",
+        "etiqueta": "corticospinal tract broken"
+      }
+    ],
+    "nota": "Symptoms taken from Neuroscience Online (chapters 4 and 5), OpenStax §16.4 and §16.5 and Holmes 1939; their assignment to pieces is this tour's teaching reading.[^1][^2][^6][^8][^10]",
+    "fuera": "The treatments (levodopa, deep brain stimulation, rehabilitation) beyond what the MPTP case illustrates, and the lower motor neuron lesion (flaccid paralysis), which belongs to the tour on the spinal cord.[^8]"
+  },
+  "vuelta": {
+    "titulo": "The same five moments, now with names",
+    "texto": "Nobody on this train “moves the hand” alone. The cortex plans and orders, the gate decides whether the order goes out, the thalamus pushes it, the spinal cord carries it out and the cerebellum corrects it and learns it. The pieces talk to each other mostly with brakes: understanding movement is counting the brakes to the end.",
+    "pregunta": "If a patient with Parkinson's moves their hand normally when someone throws them a ball, but not when they want to reach for the cup, which gate opened in the first case and why?",
+    "momentos": [
+      {
+        "texto": "You decide to take the cup and your hand sets off without thinking of muscles.",
+        "pieza": "ganglios",
+        "etiqueta": "premotor → striatum → the direct pathway releases the thalamus"
+      },
+      {
+        "texto": "Your arm goes straight to the handle, although you keep looking at the book.",
+        "pieza": "motora",
+        "etiqueta": "motor cortex → corticospinal (crosses) → motor neuron"
+      },
+      {
+        "texto": "The cup weighs more: the arm dips and corrects.",
+        "pieza": "cerebelo",
+        "etiqueta": "copy of the order + proprioception → dentate → thalamus → cortex"
+      },
+      {
+        "texto": "The second time the order comes out right from the start.",
+        "pieza": "cerebelo",
+        "etiqueta": "climbing fibre → Purkinje: the synapse changed"
+      },
+      {
+        "texto": "The other hand stays still.",
+        "pieza": "ganglios",
+        "etiqueta": "internal pallidus → thalamus: tonic brake"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "The direct pathway of the striatum brakes the internal pallidus. Why does that produce movement?",
+      "pieza": "ganglios",
+      "opciones": [
+        {
+          "texto": "Because the internal pallidus brakes the thalamus; if the pallidus is braked, the thalamus is set free and excites the motor cortex.",
+          "correcta": true,
+          "porque": "It is the double negative: braking a brake releases.[^1][^5]"
+        },
+        {
+          "texto": "Because the striatum directly excites the motor cortex.",
+          "correcta": false,
+          "porque": "The striatum does not project to the cortex; all its influence passes through the pallidus and the thalamus.[^1]"
+        },
+        {
+          "texto": "Because the internal pallidus excites the muscle and, when it is braked, the muscle relaxes and can move.",
+          "correcta": false,
+          "porque": "The internal pallidus does not reach the muscle or the spinal cord: its destination is the thalamus.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "In Parkinson's disease, what is missing and what effect does it have on the balance of the two pathways?",
+      "pieza": "nigra",
+      "opciones": [
+        {
+          "texto": "Dopamine is missing in the striatum; without it the indirect pathway wins and the output brakes the thalamus more: getting going is hard.",
+          "correcta": true,
+          "porque": "The loss of the pars compacta neurons tips the balance towards the indirect pathway.[^1][^5]"
+        },
+        {
+          "texto": "GABA is missing in the internal pallidus; the thalamus is set free and extra movements appear.",
+          "correcta": false,
+          "porque": "That describes the hyperkinetic side (chorea), not Parkinson's.[^1][^13]"
+        },
+        {
+          "texto": "Glutamate is missing in the motor cortex, which can no longer plan.",
+          "correcta": false,
+          "porque": "The plan is intact; what fails is the gate that lets it out. That is why levodopa helps.[^9]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "The cup weighs more than expected. How does the cerebellum find out that the order was not enough?",
+      "pieza": "cerebelo",
+      "opciones": [
+        {
+          "texto": "It compares the copy of the order, which arrives through the pons, with the proprioception that comes up from the spinal cord; the difference is the error.",
+          "correcta": true,
+          "porque": "Both inputs arrive as mossy fibres; the climbing fibre from the olive is thought to carry the error signal.[^2][^5]"
+        },
+        {
+          "texto": "The motor cortex tells it after seeing that the hand dipped.",
+          "correcta": false,
+          "porque": "The copy of the order goes out at the same time as the order, not afterwards; and the correction does not wait for sight.[^3][^2]"
+        },
+        {
+          "texto": "The muscle sends it dopamine.",
+          "correcta": false,
+          "porque": "The muscle reports through the muscle spindles, via the spinocerebellar tract; dopamine plays no part here.[^4][^2]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "A lesion of the right cerebellar hemisphere and another of the left motor cortex. Which hand does each affect?",
+      "pieza": "cerebelo",
+      "opciones": [
+        {
+          "texto": "Both affect the right hand: the cerebellum works with the same side and the cortex with the opposite one.",
+          "correcta": true,
+          "porque": "The corticospinal tract crosses in the pyramids; the cerebellum receives from and controls the ipsilateral side.[^4][^2]"
+        },
+        {
+          "texto": "The right cerebellum affects the left hand and the left cortex the right.",
+          "correcta": false,
+          "porque": "The cerebellum does not cross: its output to the thalamus crosses, but the thalamus sends to the opposite cortex, which crosses back to the same side as the cerebellum.[^2]"
+        },
+        {
+          "texto": "Both affect the left hand.",
+          "correcta": false,
+          "porque": "The left motor cortex governs the right hand, because 90 % of the corticospinal tract crosses.[^4]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "At a roadside sobriety check they ask you to touch your nose with your finger and walk in a straight line. Explain with the train why those two tests, and which part of movement stays intact in a drunk person.",
+      "respuesta": "The cerebellum is very sensitive to ethanol: it stops comparing the order properly with what the body reports, and correction on the fly fails.[^6] Finger to nose tests the fine correction of the hand (lateral hemispheres and dentate); walking in a line tests balance and posture (vermis and flocculonodular lobe).[^2][^6] The plan and the order stay intact: the person wants and orders the movement, and the motor neuron obeys; what is missing is the adjustment, which is why they overshoot the target and stagger.[^5][^6]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "The Purkinje cell, the only output of the cerebellar cortex, is inhibitory. How then can the cerebellum *increase* the force of an order, as it did with the cup?",
+      "respuesta": "Because the Purkinje cell brakes the deep nuclei, which are the real output of the cerebellum and also receive direct excitation from the mossy and climbing fibres.[^2] If the Purkinje cell brakes less, the dentate nucleus fires more, excites the thalamus more and the motor cortex receives a bigger push: more force.[^2] It is the same rule as in the basal ganglia: braking a brake releases.[^1]"
+    }
   ]
 }

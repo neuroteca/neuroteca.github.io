@@ -6,5 +6,19 @@
     "CeA",
     "central nucleus",
     "centromedial group of the amygdala"
-  ]
+  ],
+  "anatomia": [
+    "A nucleus of the medial part of the [[amigdala|amygdala]], of the TA2's centromedial group, which receives from the [[nucleos_basolaterales]] and is the main output of the complex to the [[hipotalamo]] and the [[tronco_encefalico]].[^8][^2] Its fibres leave through the ventral amygdalofugal pathway and the stria terminalis.[^1][^6] Left out of this entry is the bed nucleus of the stria terminalis, which the TA2 groups with it in the extended amygdala and which has no entry yet.[^8]"
+  ],
+  "fisiologia": [
+    "It produces the autonomic and behavioural components of emotion: it changes heart rate, blood pressure and breathing through its outputs to the lateral hypothalamus and the brainstem.[^1] In fear, its output to the hypothalamus switches on, through the medial forebrain bundle, the sympathetic fight-or-flight response and the release of stress hormones; its output to the periaqueductal grey of the [[mesencefalo]] produces freezing.[^7][^2]",
+    "That output is inhibitory: its GABAergic neurons restrain the interneurons of the ventrolateral periaqueductal grey, which disinhibits the glutamatergic neurons that send the medulla the command to stay still; “braking a brake” switches the behaviour on.[^3] Through the ventral amygdalofugal pathway it also reaches the cingulate, orbitofrontal and prefrontal cortices, and contributes the conscious perception of emotion.[^1]",
+    "It has a cortical brake: when the medial prefrontal cortex is stimulated, its output neurons respond less to the basolateral input, because the prefrontal cortex activates the GABAergic [[celulas_intercaladas]], which inhibit it; destroying those cells brings back fear that had already been extinguished.[^4][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "It is the output of the amygdala: it turns detected danger into heart rate, blood pressure, hormones and freezing.[^1][^2]",
+    "si_falla": "Without it, the conditioned stimulus produces no fear responses; if it loses the brake of the intercalated cells, extinguished fear returns.[^2][^5]",
+    "conexiones": "It receives from the basolateral nuclei; it sends to the lateral hypothalamus, the brainstem and the periaqueductal grey, and to the cingulate and prefrontal cortices.[^1][^2][^3]",
+    "neurotransmisores": "Its output uses GABA (it inhibits); it is restrained by the intercalated cells, also GABAergic.[^3][^4]"
+  }
 }
