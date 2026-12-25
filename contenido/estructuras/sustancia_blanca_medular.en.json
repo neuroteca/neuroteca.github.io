@@ -1,0 +1,16 @@
+{
+  "id": "sustancia_blanca_medular",
+  "idioma": "en",
+  "nombre": "Spinal white matter",
+  "sinonimos": [
+    "funiculi of the spinal cord",
+    "spinal columns"
+  ],
+  "anatomia": [
+    "It surrounds the [[sustancia_gris_medular|grey matter]] and is made of myelinated and unmyelinated axons grouped into three funiculi, or columns, on each side: posterior, lateral and anterior.[^1][^2][^3] All three carry ascending [[tracto|tracts]]; descending tracts run only in the lateral and anterior funiculi.[^1]"
+  ],
+  "fisiologia": [
+    "The posterior funiculus carries the gracile and cuneate fasciculi, which carry discriminative touch, vibration and conscious [[propiocepcion]] up to the medulla without crossing; there the pathway crosses as the medial lemniscus.[^1][^4] The lateral funiculus carries the lateral spinothalamic tract, with pain and temperature, whose fibres have already crossed in the anterior white commissure, and the spinocerebellar tracts, which carry unconscious proprioception to the [[cerebelo]].[^1][^4] The lateral corticospinal tract, with the 90 % of fibres that crossed at the pyramidal [[decusacion]], and the rubrospinal tract also descend through it.[^1][^5]",
+    "The anterior funiculus carries the anterior spinothalamic tract and the pathways ascending to the [[formacion_reticular]] and the [[oliva_inferior]], and through it descend the reticulospinal, vestibulospinal and anterior corticospinal tracts, which govern posture and balance.[^1][^5]"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sustancia_negra",
+  "idioma": "en",
+  "nombre": "Substantia nigra",
+  "sinonimos": [],
+  "anatomia": [
+    "A [[nucleo|nucleus]] of the anterior part of the [[mesencefalo]], located between the [[nucleo_rojo]] and the cerebral peduncles.[^1][^2][^3] It has two parts: the pars compacta and the pars reticulata.[^1]"
+  ],
+  "fisiologia": [
+    "The pars compacta sends the corpus striatum a projection that releases [[dopamina]], the [[neurotransmisor]] that regulates the switch between the pathways of the [[ganglios_basales|basal ganglia]].[^1][^4] The pars reticulata is one of the main outputs of the basal ganglia.[^1] The death of the dopaminergic neurons of the pars compacta causes Parkinson's disease.[^1][^4]"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "lobulo_frontal",
+  "idioma": "en",
+  "nombre": "Frontal lobe",
+  "sinonimos": [],
+  "anatomia": [
+    "It occupies roughly the anterior third of the hemisphere: behind, it is bounded by the central [[surco|sulcus]] and below, by the lateral sulcus.[^1][^2][^8] In front of the central sulcus lies the precentral [[circunvolucion|gyrus]]; the rest is arranged in the superior, middle and inferior frontal gyri.[^1][^9]"
+  ],
+  "fisiologia": [
+    "The precentral gyrus is the primary motor cortex ([[area_de_brodmann|area]] 4), somatotopically organised as a [[homunculo]]; in front of it lie the premotor cortex, more lateral, and the supplementary motor area, more medial and superior, as well as the frontal eye fields, which move the eyes towards a visual stimulus.[^3][^2][^4]",
+    "The primary motor cortex excites the neurons of the [[medula_espinal]] that contract skeletal muscle; the premotor cortex selects the motor plan and signals the preparation of movement, and the supplementary motor area programmes complex sequences and coordinates bilateral movements.[^4][^3]",
+    "In the left inferior frontal gyrus (areas 44 and 45) lies Broca's area, responsible for the production of language; its lesion produces an expressive [[afasia|aphasia]], with slow, halting speech without prosody.[^1][^5][^2][^6]",
+    "The rest of the lobe is the prefrontal cortex, where judgement, abstract reasoning and working [[memoria|memory]] are located; it supports the executive functions, those that lead to goal-directed behaviour, and attention, and it is related to personality, as the case of Phineas Gage showed.[^6][^4][^7] Its main thalamic input comes from the dorsomedial nucleus of the [[talamo]].[^7]"
+  ]
+}

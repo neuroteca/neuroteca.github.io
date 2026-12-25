@@ -1,0 +1,10 @@
+{
+  "id": "sinapsis",
+  "idioma": "en",
+  "nombre": "Synapse",
+  "sinonimos": [],
+  "definicion": "The point of contact through which a neuron transmits its signal to another cell.",
+  "explicacion": [
+    "At the chemical synapse, the most common kind, the presynaptic neuron releases a [[neurotransmisor]] into the synaptic cleft, a narrow space between the two cells, and this acts on receptors of the postsynaptic cell.[^1] At the electrical synapse the two cells are directly connected and ions pass from one to the other.[^1] Depending on the receptor, the effect is excitatory, if it depolarises the postsynaptic cell, or inhibitory, if it hyperpolarises it.[^1]"
+  ]
+}

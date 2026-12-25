@@ -1,0 +1,13 @@
+{
+  "id": "lobulo_parietal",
+  "idioma": "en",
+  "nombre": "Parietal lobe",
+  "sinonimos": [],
+  "anatomia": [
+    "It lies behind the central [[surco|sulcus]] and above the lateral sulcus; on the lateral surface it has no sharp boundary with the [[lobulo_occipital|occipital lobe]], and on the medial surface the parieto-occipital sulcus marks it.[^1][^2][^6] Just behind the central sulcus lies the postcentral [[circunvolucion|gyrus]]; further back, the superior and inferior parietal gyri.[^2][^7]"
+  ],
+  "fisiologia": [
+    "The postcentral gyrus is the primary somatosensory cortex ([[area_de_brodmann|areas]] 1, 2 and 3): touch, pressure, pain, itch, vibration, [[propiocepcion]] and kinaesthesia.[^1] The somatosensory pathways reach it after relaying in the [[talamo]], and the body is represented on it as a [[homunculo]], from medial to lateral.[^3]",
+    "The posterior parietal cortex integrates vision with movement, for instance when reaching for a glass; the superior parietal gyrus is related to body image and spatial orientation, and the inferior parietal gyrus integrates information from several senses and forms part of Wernicke's area.[^4][^2] A right posterior parietal lesion produces hemineglect: the patient ignores the left side of space, of objects and of his own body, and is usually unaware of it.[^5]"
+  ]
+}

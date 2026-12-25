@@ -1,0 +1,11 @@
+{
+  "id": "hormona",
+  "idioma": "en",
+  "nombre": "Hormone",
+  "sinonimos": [],
+  "definicion": "A chemical substance that an endocrine gland secretes into the extracellular fluid and that the blood carries to its target cells.",
+  "explicacion": [
+    "Endocrine glands have no ducts: they release their hormone into the surrounding fluid, from where it passes into the blood, which carries it throughout the body to the target cells, where it binds to receptors and triggers a characteristic response.[^1] Unlike a [[neurotransmisor]], which acts locally and quickly across the synaptic cleft, the endocrine signal takes longer to produce a response, from seconds to hours, and reaches distant cells.[^1]",
+    "The two systems are connected: the [[hipotalamo]] produces hormones and governs the [[hipofisis]], and the nervous system can trigger rapid endocrine responses.[^1][^2]"
+  ]
+}

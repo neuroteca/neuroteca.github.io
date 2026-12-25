@@ -1,0 +1,15 @@
+{
+  "id": "nucleo_dentado",
+  "idioma": "en",
+  "nombre": "Dentate nucleus",
+  "sinonimos": [
+    "lateral cerebellar nucleus"
+  ],
+  "anatomia": [
+    "The largest and most lateral of the cerebellar [[nucleo|nuclei]], sunk in the [[sustancia_blanca]] of each [[hemisferios_cerebelosos|hemisphere]].[^1][^2] It receives the output of the [[corteza_cerebelosa]] of the lateral hemisphere, through the axons of the [[celula_de_purkinje|Purkinje cells]].[^1]"
+  ],
+  "fisiologia": [
+    "It is the output of the cerebrocerebellum: it projects through the [[pedunculos_cerebelosos|superior cerebellar peduncle]] to the [[nucleo_rojo]] and to the ventrolateral nucleus of the [[talamo|thalamus]] of the opposite side, and from the thalamus the signal returns to the motor cortex.[^1] Through that pathway the cerebellum takes part in the planning and timing of movements.[^1]",
+    "Like all cerebellar nuclei, it is tonically restrained by the Purkinje cells and excited by the [[fibra_musgosa|mossy]] and [[fibra_trepadora|climbing fibres]].[^1]"
+  ]
+}

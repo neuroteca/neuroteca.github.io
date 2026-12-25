@@ -1,0 +1,10 @@
+{
+  "id": "neurotransmisor",
+  "idioma": "en",
+  "nombre": "Neurotransmitter",
+  "sinonimos": [],
+  "definicion": "A chemical substance that a neuron releases at the synapse to act on another cell.",
+  "explicacion": [
+    "It is released by exocytosis at the [[sinapsis]] and binds to specific receptors, which fit it like a key in a lock.[^1] It is then cleared from the cleft by enzymatic degradation or by reuptake into the neuron or the glia.[^1] They come in several chemical classes: acetylcholine, amino acids such as glutamate (excitatory) and GABA (inhibitory), biogenic amines such as [[dopamina]], and neuropeptides.[^1]"
+  ]
+}

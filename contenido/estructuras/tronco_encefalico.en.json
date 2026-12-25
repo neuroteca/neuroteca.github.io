@@ -1,0 +1,26 @@
+{
+  "id": "tronco_encefalico",
+  "idioma": "en",
+  "nombre": "Brainstem",
+  "sinonimos": [
+    "brain stem"
+  ],
+  "anatomia": [
+    "The brainstem is the part of the brain that joins the [[telencefalo|cerebrum]] to the [[medula_espinal]]: it emerges from the inferior surface of the cerebrum as a cone that narrows downwards.[^1] It is formed, from top to bottom, by the [[mesencefalo]], the [[puente]] and the [[bulbo_raquideo]].[^1][^2][^3] The [[cerebelo]] is attached to its posterior surface but is regarded as a separate region of the adult brain.[^1]",
+    "Its three parts arise from different vesicles of the embryonic neural tube: the midbrain from the vesicle of the same name, the pons from the metencephalon, which also gives rise to the cerebellum, and the medulla from the myelencephalon.[^4] Through its interior runs the system of cavities of the brain: the aqueduct crosses the midbrain and the fourth [[ventriculo]] lies between the pons and medulla in front and the cerebellum behind.[^5]",
+    "In a section up to three planes can be recognised: an anterior base occupied by fibres descending from the [[corteza_cerebral|cerebral cortex]], an intermediate tegmentum of [[sustancia_gris]] that continues through the three levels and, only in the midbrain, a posterior roof or tectum.[^2][^1] The tegmentum contains the [[nucleo|nuclei]] of the [[nervio_craneal|cranial nerves]] and the [[formacion_reticular]].[^1]",
+    "The great ascending and descending pathways between the spinal cord and the cerebrum pass through it.[^1] The nuclei of cranial nerves III to XII are distributed across its three levels.[^2][^6]"
+  ],
+  "fisiologia": [
+    "It is both a thoroughfare and a control centre.[^1] As a thoroughfare, it conducts the sensory information ascending from the spinal cord and the motor commands descending to it.[^1]",
+    "As a centre, it receives information from the head and neck and moves their muscles through the cranial nerves, including most of the special senses.[^1] The pons and medulla regulate vital functions: the rhythm of breathing and the control of the heart and vessels.[^1][^7][^8] The midbrain coordinates the representations of visual, auditory and somatosensory space.[^1]",
+    "The [[formacion_reticular]], a diffuse network of grey matter that runs its whole length, takes part in sleep and wakefulness, attention and the overall level of activity of the cerebrum.[^1] It is also the main link of the cerebellum, to which the pons sends the copy of the commands of the cerebral cortex.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It conducts what ascends from the [[medula_espinal]] and what descends to it, senses and moves the head through the [[nervio_craneal|cranial nerves]], and regulates breathing, the heart and the vessels.[^1][^7][^8]",
+    "conexiones": "The great pathways between the spinal cord and the [[telencefalo|cerebrum]] pass through it; cranial nerves III to XII arise from its three levels; and the [[puente]] links the [[corteza_cerebral|cerebral cortex]] with the [[cerebelo]].[^1][^2][^6]"
+  },
+  "ejes": {
+    "niveles": "By level"
+  }
+}

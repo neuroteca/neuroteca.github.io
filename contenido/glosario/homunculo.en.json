@@ -1,0 +1,13 @@
+{
+  "id": "homunculo",
+  "idioma": "en",
+  "nombre": "Homunculus",
+  "sinonimos": [
+    "cortical homunculus"
+  ],
+  "definicion": "A map of the body on the cerebral cortex, in which each part is drawn at the size of the area that represents it.",
+  "explicacion": [
+    "In the somatosensory cortex, the position of the body's receptors is projected onto the postcentral [[circunvolucion|gyrus]]: the genitals, feet and legs on the medial surface, and the face next to the fingers, towards the lateral sulcus.[^1] It is not a scale copy: it exaggerates the most sensitive areas, such as the fingers and the face, and shrinks others, such as the shoulders and the back.[^1]",
+    "The motor cortex has its own homunculus, with more room for the muscles of fine, agile movements; it represents movements rather than isolated muscles.[^2][^3]"
+  ]
+}

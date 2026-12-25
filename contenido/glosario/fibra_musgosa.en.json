@@ -1,0 +1,10 @@
+{
+  "id": "fibra_musgosa",
+  "idioma": "en",
+  "nombre": "Mossy fibre",
+  "sinonimos": [],
+  "definicion": "An axon that enters the cerebellum and excites the granule cells of its cortex and the cerebellar nuclei.",
+  "explicacion": [
+    "They arise in the [[nucleos_pontinos]], the [[medula_espinal|spinal cord]], the [[formacion_reticular]] and the [[nucleos_vestibulares]]: they are the route by which the copy of the motor commands and the information from the body reach the cerebellum.[^1] They make excitatory projections onto the cerebellar nuclei and onto the granule cells of the [[corteza_cerebelosa]], whose axons, the parallel fibres, in turn excite the [[celula_de_purkinje|Purkinje cells]].[^1] Together with the [[fibra_trepadora|climbing fibres]], they are one of the two inputs of the cerebellum.[^1]"
+  ]
+}

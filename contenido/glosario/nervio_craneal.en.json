@@ -1,0 +1,11 @@
+{
+  "id": "nervio_craneal",
+  "idioma": "en",
+  "nombre": "Cranial nerve",
+  "sinonimos": [],
+  "definicion": "A nerve that arises directly from the brain rather than from the spinal cord; there are twelve pairs, numbered I to XII.",
+  "explicacion": [
+    "They leave the skull through openings in the bone called foramina.[^2] Three are purely sensory (I olfactory, II optic and VIII vestibulocochlear), five purely motor (III, IV and VI, which move the eye, XI accessory and XII hypoglossal) and four mixed (V trigeminal, VII facial, IX glossopharyngeal and X vagus).[^1]",
+    "Their sensory fibres arise in ganglia outside the skull and end in a [[nucleo]] of the [[tronco_encefalico]]; their motor fibres arise in nuclei of the brainstem itself and go to the muscles of the head and neck.[^1] The nuclei of nerves III to XII are distributed among the [[mesencefalo]], the [[puente]] and the [[bulbo_raquideo]].[^2] Four of them (III, VII, IX and X) also carry fibres of the [[sistema_nervioso_autonomo]].[^1][^3]"
+  ]
+}

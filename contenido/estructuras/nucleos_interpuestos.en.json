@@ -1,0 +1,15 @@
+{
+  "id": "nucleos_interpuestos",
+  "idioma": "en",
+  "nombre": "Interposed nuclei",
+  "sinonimos": [
+    "emboliform and globose nuclei",
+    "interpositus nucleus"
+  ],
+  "anatomia": [
+    "Two [[nucleo|nuclei]] located between the [[nucleo_fastigio]] and the [[nucleo_dentado]]: the emboliform and the globose, which the Terminologia Anatomica also calls the anterior and posterior interposed nuclei.[^1][^2] They receive the output of the [[corteza_cerebelosa]] of the intermediate zone, the strip of the [[hemisferios_cerebelosos]] next to the [[vermis]].[^1]"
+  ],
+  "fisiologia": [
+    "With the fastigial nucleus they form the output of the spinocerebellum, which integrates sensory information with motor commands to coordinate movement in progress.[^1] They project to the [[nucleo_rojo]] of the opposite side, the origin of the rubrospinal [[tracto]], and thus act on the [[medula_espinal|spinal cord]].[^1]"
+  ]
+}

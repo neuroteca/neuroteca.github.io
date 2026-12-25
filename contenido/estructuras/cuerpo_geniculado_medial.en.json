@@ -1,0 +1,14 @@
+{
+  "id": "cuerpo_geniculado_medial",
+  "idioma": "en",
+  "nombre": "Medial geniculate body",
+  "sinonimos": [
+    "medial geniculate nucleus"
+  ],
+  "anatomia": [
+    "A [[nucleo|nucleus]] of the [[talamo]] located on its inferior and posterior surface, medial to the [[cuerpo_geniculado_lateral|lateral geniculate body]]; the two form the metathalamus.[^2] It is the thalamic relay of hearing: all ascending auditory fibres stop at the inferior colliculus of the [[mesencefalo]] and at it.[^1]"
+  ],
+  "fisiologia": [
+    "All auditory afferents make [[sinapsis|synapses]] in the cochlear nuclei and in the thalamus, and from the medial geniculate body they leave for the primary auditory cortex of the superior temporal [[circunvolucion|gyrus]] through the sublenticular part of the [[capsula_interna|internal capsule]].[^1] The auditory pathways keep their tonotopic organisation from the ear to the cortex: high and low frequencies travel separately throughout the central nervous system.[^1]"
+  ]
+}

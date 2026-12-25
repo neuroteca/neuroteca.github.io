@@ -1,0 +1,11 @@
+{
+  "id": "afasia",
+  "idioma": "en",
+  "nombre": "Aphasia",
+  "sinonimos": [],
+  "definicion": "A language disorder caused by a brain lesion.",
+  "explicacion": [
+    "Broca's aphasia, from a lesion of the left inferior frontal gyrus, is expressive: slow, halting speech without prosody, with comprehension nearly normal in ordinary conversation.[^1][^2] Wernicke's aphasia, from a lesion of area 22 at the left temporo-parieto-occipital junction, is receptive: fluent but disordered speech, with neologisms, and impaired comprehension.[^1][^2]",
+    "Conduction aphasia mainly affects repetition and naming; global aphasia adds up all three deficits and is usually due to an infarct of the middle cerebral artery.[^1][^2]"
+  ]
+}

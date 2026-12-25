@@ -238,7 +238,9 @@ def validar(fichas, activos, paginas, idiomas):
 
         enlaces(ficha, donde)
         for idioma, trad in ficha['_trad'].items():
-            enlaces(dict(trad, tipo=tipo), trad['_ruta'])
+            # La traducción conserva las [^n] del original y se comprueba contra sus fuentes,
+            # que viven solo en la ficha en español.
+            enlaces(dict(trad, tipo=tipo, fuentes=ficha.get('fuentes')), trad['_ruta'])
 
         def vistazo_ok(bloque, donde_v, n_fuentes):
             if not isinstance(bloque, dict) or not bloque:

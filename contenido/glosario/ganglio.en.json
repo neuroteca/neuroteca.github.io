@@ -1,0 +1,12 @@
+{
+  "id": "ganglio",
+  "idioma": "en",
+  "nombre": "Ganglion",
+  "sinonimos": [
+    "nerve ganglion"
+  ],
+  "definicion": "A group of neuronal cell bodies located outside the central nervous system.",
+  "explicacion": [
+    "It is the peripheral equivalent of a [[nucleo]].[^1] The posterior root ganglion of each [[nervio_espinal]] contains the first-order sensory neurons, which carry information from the skin, muscles and joints to the [[medula_espinal]].[^2][^1] The autonomic ganglia are the relay between the two chained neurons of the [[sistema_nervioso_autonomo]].[^3]"
+  ]
+}

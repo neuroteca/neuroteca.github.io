@@ -1,0 +1,16 @@
+{
+  "id": "habenula",
+  "idioma": "en",
+  "nombre": "Habenula",
+  "sinonimos": [
+    "habenular nuclei",
+    "habenular trigone"
+  ],
+  "anatomia": [
+    "A small structure of the [[epitalamo]], located behind the [[talamo]] and next to the third [[ventriculo]].[^1][^2] It is divided into two [[nucleo|nuclei]], the medial habenula and the lateral habenula, which differ in anatomy and in gene expression.[^1][^3] Most of its afferents reach it through the stria medullaris, and the fasciculus retroflexus, or habenulointerpeduncular tract, leaves from it.[^1][^3]"
+  ],
+  "fisiologia": [
+    "Through the stria medullaris it receives fibres from the septum, the [[hipocampo]], the ventral pallidum, the lateral hypothalamus, the [[globo_palido|globus pallidus]] and other structures of the [[ganglios_basales|basal ganglia]]; the septum is the main input of the medial habenula and the rest arrive mostly at the lateral one.[^1] Through the fasciculus retroflexus, the medial habenula projects to the interpeduncular nucleus of the [[mesencefalo]] and the lateral habenula to the rostromedial tegmental nucleus, a group of inhibitory neurons that governs the activity of the ventral tegmental area, the [[sustancia_negra]], the locus coeruleus and the raphe nuclei.[^1]",
+    "The neurons of the lateral habenula fire when an expected reward fails to arrive and fall silent at an unexpected reward; through that inhibitory pathway they restrain the [[dopamina]] signal.[^1] It influences the brain's response to pain, stress, anxiety, sleep and reward, and its hyperactivity has been linked to depression and addiction.[^1]"
+  ]
+}

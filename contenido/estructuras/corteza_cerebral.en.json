@@ -1,0 +1,20 @@
+{
+  "id": "corteza_cerebral",
+  "idioma": "en",
+  "nombre": "Cerebral cortex",
+  "sinonimos": [
+    "pallium",
+    "cortical mantle"
+  ],
+  "anatomia": [
+    "A thin layer of [[sustancia_gris]] that covers the whole surface of the [[telencefalo]], about 2.5 mm thick on average.[^1][^2] It is made of neurons and their supporting cells; beneath it, the [[sustancia_blanca]] carries the myelinated fibres that ascend and descend.[^3] Spread out, it would cover close to one square metre: the folding into [[circunvolucion|gyri]] and [[surco|sulci]] packs more grey matter into the limited space of the skull.[^2][^3]",
+    "Like all neocortex, it has six cellular layers.[^4] Pyramidal cells, named after the shape of their body, are the characteristic projection neurons of the cortex; non-pyramidal cells end their axon nearby.[^5][^4] Layer 5 is the descending output layer and in the motor cortex contains the giant cells of Betz; the primary sensory areas also have a densely populated granular layer 4, which is missing in the primary motor cortex.[^4]",
+    "Brodmann divided it into 52 [[area_de_brodmann|areas]] according to their cytoarchitecture, and many match differences in function: areas 1, 2 and 3 of the postcentral gyrus are the primary somatosensory cortex; area 4, of the precentral gyrus, the primary motor cortex; 17 and 18, of the [[lobulo_occipital|occipital lobe]], the visual cortex; 41 and 42, of the superior temporal gyrus, the auditory cortex.[^2][^1][^4]"
+  ],
+  "fisiologia": [
+    "It is responsible for the higher functions of the nervous system.[^2] It works as a hierarchy: sensory information enters through a primary cortex, passes to an association area of that modality and from there to areas of multimodal integration; motor output travels the reverse path, from association cortex to premotor cortex and from there to the primary motor cortex.[^6][^7]",
+    "The primary cortices are maps: in the somatosensory and motor cortices the body is represented from medial to lateral, from the feet to the face, with the most sensitive or most skilled areas exaggerated, the so-called [[homunculo]]; in the primary visual cortex the fovea takes up a disproportionate area.[^6][^10]",
+    "The [[corteza_de_asociacion|association areas]] occupy what is left between the primary ones and support perception, language, attention, [[memoria]] and planning.[^7][^1] Some functions are [[lateralizacion_hemisferica|lateralised]]: language is located in the left hemisphere in about 95 % of people.[^1][^8]",
+    "Its descending projections gather in the [[capsula_interna|internal capsule]] and descend to the [[tronco_encefalico]] and the [[medula_espinal]].[^9] The motor cortex also sends copies of its command to the [[ganglios_basales|basal ganglia]] and, through the [[nucleos_pontinos]] and the [[oliva_inferior]], to the [[cerebelo]]; what the cerebellum and basal ganglia send back always arrives through the [[talamo]].[^4]"
+  ]
+}

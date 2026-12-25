@@ -1,0 +1,11 @@
+{
+  "id": "memoria",
+  "idioma": "en",
+  "nombre": "Memory",
+  "sinonimos": [],
+  "definicion": "The ability to store what has been learnt and retrieve it later.",
+  "explicacion": [
+    "Declarative or explicit memory, which has a conscious component and holds facts and events (semantic and episodic), is distinguished from non-declarative or implicit memory: skills and habits, priming, conditioning and non-associative learning.[^1] It is not stored in a single place: facts and events depend on the medial temporal lobe and the [[hipocampo]]; skills and habits, on the striatum of the [[ganglios_basales]]; priming, on the neocortex; emotional memories, on the [[amigdala|amygdala]]; simple motor conditioning, on the [[cerebelo]].[^1]",
+    "Consolidation turns a labile memory into a lasting one and moves it to a region other than the one where it was encoded; long-term memory involves protein synthesis, gene regulation and new synapses.[^1] Working memory is tied to the prefrontal cortex.[^2]"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "nucleo_fastigio",
+  "idioma": "en",
+  "nombre": "Fastigial nucleus",
+  "sinonimos": [
+    "medial cerebellar nucleus",
+    "nucleus of the roof"
+  ],
+  "anatomia": [
+    "The most medial of the cerebellar [[nucleo|nuclei]], located beneath the [[vermis]], from which it receives the output of the [[corteza_cerebelosa]].[^1][^2]"
+  ],
+  "fisiologia": [
+    "It projects to the [[nucleos_vestibulares]] and the [[formacion_reticular]] of the [[tronco_encefalico]], which govern the muscles of the trunk through the vestibulospinal and reticulospinal [[tracto|tracts]].[^1] It is the output of the medial part of the spinocerebellum, the one that adjusts posture, balance and gait.[^1][^3]"
+  ]
+}

@@ -2,5 +2,30 @@
   "id": "cerebelo",
   "idioma": "en",
   "nombre": "Cerebellum",
-  "ejes": { "regiones": "By region", "lobulos": "By lobe" }
+  "sinonimos": [],
+  "anatomia": [
+    "The cerebellum, “little brain”, occupies the back of the brain, below the occipital and temporal lobes of the [[telencefalo|cerebrum]], resting on the dorsal surface of the [[tronco_encefalico]] at the level of the [[puente]].[^2][^4][^1] Between it and the pons and [[bulbo_raquideo|medulla]] lies the fourth [[ventriculo]].[^3]",
+    "It accounts for about 10 % of the mass of the brain but contains more than half of its neurons.[^2][^4] Its surface is folded into thin leaflets, the [[folia]], separated by fissures, which gives it the look of a brain in miniature.[^4][^2][^5]",
+    "Inside, it repeats the pattern of the cerebrum: a [[corteza]] of [[sustancia_gris]] that covers the whole surface and contains almost all of its neurons, [[sustancia_blanca]] beneath, and, sunk within it, the cerebellar [[nucleo|nuclei]], which are the only output of the cerebellum.[^4][^5]",
+    "It is joined to the brainstem by three pairs of [[pedunculo|peduncles]]: the superior, towards the [[mesencefalo]] and the [[talamo]]; the middle, from the pons; and the inferior, from the medulla.[^1][^5] Most of the [[eferente]] fibres leave through the superior; most of the [[aferente]] ones enter through the middle and inferior.[^4]",
+    "It is described in two ways that cross each other. From medial to lateral: the [[vermis]] in the midline and, on each side, the [[hemisferios_cerebelosos]].[^4][^5] And in lobes, separated by two transverse fissures: the posterolateral fissure separates the [[lobulo_floculonodular]] from the rest, the body of the cerebellum, and the primary fissure divides that body into the [[lobulo_anterior]] and the [[lobulo_posterior]].[^4][^5]"
+  ],
+  "fisiologia": [
+    "The cerebellum does not initiate movements: it modifies the commands descending through other pathways to make them more precise and better adapted.[^4] To do so it receives, through the pons, a copy of the motor commands of the [[corteza_cerebral|cerebral cortex]] and compares it with what the [[medula_espinal]] and the inner ear report about the actual position and movement of the body ([[propiocepcion]]); when there is a difference, it issues a correction.[^1][^2]",
+    "Its regions share the work according to where they receive their information from.[^4][^1] The [[lobulo_floculonodular]], connected with the [[nucleos_vestibulares]], handles balance, posture and the stability of gaze: it is the vestibulocerebellum.[^4][^6] The [[vermis]] and the intermediate zone of the hemispheres, which receive the spinocerebellar [[tracto]], adjust the trunk, gait and limbs while they move: the spinocerebellum.[^4][^1][^6] The lateral hemispheres, which receive from the cerebral cortex through the [[nucleos_pontinos|pontine nuclei]] and return the signal through the thalamus, take part in the planning and timing of movement: the cerebrocerebellum.[^4][^1]",
+    "Beyond instant correction, the cerebellum is critical for behaviours that demand prediction in real time, and it learns with practice, by trial and error.[^6]",
+    "When it is damaged, movement is not lost but becomes uncoordinated: ataxia, that is, the timing pattern of movement breaks down; dysmetria, movements overshoot or fall short; tremor that increases as the target is approached; reduced [[tono_muscular]]; nystagmus; and slurred speech, or ataxic dysarthria.[^6][^4]"
+  ],
+  "vistazo": {
+    "que_hace": "It does not initiate movement: it compares the copy of the motor commands of the [[corteza_cerebral|cerebral cortex]] with what the [[medula_espinal]] and the inner ear report, and corrects the difference as it goes.[^4][^1][^2]",
+    "si_falla": "Movement is not lost but becomes uncoordinated: ataxia, dysmetria, tremor that increases as the target is approached, less [[tono_muscular]], nystagmus and dysarthria.[^6][^4]",
+    "conexiones": "It receives through the middle and inferior [[pedunculo|peduncles]] (the cerebral cortex through the [[puente]]; the cord and the vestibule) and sends its output through the superior peduncle to the [[mesencefalo]] and the [[talamo]].[^1][^5][^4]",
+    "neurotransmisores": "The output of its cortex, the [[celula_de_purkinje|Purkinje cell]], is inhibitory (GABA); the incoming [[fibra_musgosa|mossy]] and [[fibra_trepadora|climbing fibres]] are excitatory.[^4]"
+  },
+  "ejes": {
+    "regiones": "By region",
+    "lobulos": "By lobe",
+    "nucleos": "By nuclei",
+    "interior": "Inside"
+  }
 }

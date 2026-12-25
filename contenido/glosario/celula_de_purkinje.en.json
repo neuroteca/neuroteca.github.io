@@ -1,0 +1,13 @@
+{
+  "id": "celula_de_purkinje",
+  "idioma": "en",
+  "nombre": "Purkinje cell",
+  "sinonimos": [
+    "Purkinje neuron"
+  ],
+  "definicion": "A large neuron of the cerebellar cortex, the only one that sends its axon out of it.",
+  "explicacion": [
+    "It is a multipolar neuron whose dendrites fill the molecular layer of the [[corteza_cerebelosa]], and it is named after the anatomist who described it, Jan Evangelista Purkinje.[^1][^2] It receives excitatory [[sinapsis|synapses]] from many parallel fibres and from a single, extremely powerful [[fibra_trepadora]].[^2]",
+    "Its axon is inhibitory: it fires at a high rate at rest, about 70 impulses per second, and tonically restrains the cerebellar nuclei, which are the output of the [[cerebelo]].[^2] When the climbing fibre signals an error, it changes the strength of its synapses with the parallel fibres; that is how the cerebellum learns.[^2]"
+  ]
+}

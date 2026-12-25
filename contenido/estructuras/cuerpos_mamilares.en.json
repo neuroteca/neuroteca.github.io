@@ -1,0 +1,16 @@
+{
+  "id": "cuerpos_mamilares",
+  "idioma": "en",
+  "nombre": "Mammillary bodies",
+  "sinonimos": [
+    "mammillary bodies of the hypothalamus",
+    "mammillary nuclei"
+  ],
+  "anatomia": [
+    "Two small rounded eminences on the inferior surface of the [[hipotalamo]], one on each side of the midline, which mark its posterior boundary.[^1][^3] Inside they contain the mammillary [[nucleo|nuclei]], which belong to the posterior region of the medial zone of the hypothalamus.[^1]"
+  ],
+  "fisiologia": [
+    "They are a station of the Papez circuit, the first proposed as the basis of emotions and still one of the main circuits of the [[sistema_limbico|limbic system]].[^1][^2] They receive from the [[hipocampo]] the postcommissural branch of the fornix and send the mammillothalamic tract to the anterior nucleus of the [[talamo]], which projects to the cingulate cortex; this returns the signal to the hippocampus and closes the loop.[^1][^2] A second bundle, the mammillotegmental tract, descends to the tegmentum of the brainstem.[^1] They are credited with a role in the expression of emotions and in recent [[memoria]].[^1]",
+    "In Korsakoff syndrome, a consequence of alcoholism and thiamine deficiency, the mammillary bodies are destroyed and the patient has enormous difficulty forming new memories.[^2]"
+  ]
+}
