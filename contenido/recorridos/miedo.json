@@ -48,19 +48,19 @@
         "verbo": "excita",
         "titulo": "Empuja a la neurona a disparar",
         "etiqueta": "glutamato",
-        "texto": "El glutamato acerca la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^10]"
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^10]"
       },
       {
         "verbo": "inhibe",
         "titulo": "La aleja de disparar",
         "etiqueta": "GABA",
-        "texto": "El GABA la aleja del umbral (potencial postsináptico inhibitorio). Si varias señales llegan a la vez, se suman.[^10]"
+        "texto": "El [[gaba|GABA]] la aleja del umbral (potencial postsináptico inhibitorio). Si varias señales llegan a la vez, se suman.[^10]"
       },
       {
         "verbo": "modula",
         "titulo": "Cambia cuánto responde",
         "etiqueta": "noradrenalina",
-        "texto": "No decide por sí sola si B dispara: sube o baja la ganancia con la que B responde a lo demás. La noradrenalina hará eso en el recorrido. Es la definición de trabajo de este recorrido, no un término de las fuentes."
+        "texto": "No decide por sí sola si B dispara: sube o baja la ganancia con la que B responde a lo demás. La [[noradrenalina]] hará eso en el recorrido. Es la definición de trabajo de este recorrido, no un término de las fuentes."
       }
     ],
     "regla": {
@@ -172,7 +172,7 @@
         "id": "prefrontal",
         "nombre": "C. prefrontal",
         "rol": "el freno",
-        "ficha": "lobulo_frontal",
+        "ficha": "corteza_prefrontal",
         "color": "violeta",
         "x": 451,
         "y": 38,
@@ -492,7 +492,7 @@
         },
         {
           "id": "a3",
-          "texto": "Dispara la alarma: del núcleo central salen las órdenes hacia el cuerpo.[^1][^12]"
+          "texto": "Dispara la alarma: del [[nucleo_central_amigdala|núcleo central]] salen las órdenes hacia el cuerpo.[^1][^12]"
         }
       ],
       "letreros": [
@@ -549,7 +549,7 @@
       ],
       "lineas": [
         {
-          "texto": "Del **núcleo central** salen dos órdenes al mismo tiempo: al [[hipotalamo|hipotálamo]] lateral y al [[tronco_encefalico|tronco encefálico]].[^1]",
+          "texto": "Del **[[nucleo_central_amigdala|núcleo central]]** salen dos órdenes al mismo tiempo: al [[hipotalamo|hipotálamo]] lateral y al [[tronco_encefalico|tronco encefálico]].[^1]",
           "sinapsis": {
             "de": [
               "amigdala"
@@ -563,7 +563,7 @@
           }
         },
         {
-          "texto": "La orden al tronco es **inhibitoria**: frena a un freno de la sustancia gris periacueductal, en el [[mesencefalo|mesencéfalo]], y así se suelta la inmovilidad. Inhibir a un freno, acelera.[^18]",
+          "texto": "La orden al tronco es **inhibitoria**: frena a un freno de la [[sustancia_gris_periacueductal|sustancia gris periacueductal]], en el [[mesencefalo|mesencéfalo]], y así se suelta la inmovilidad. Inhibir a un freno, acelera.[^18]",
           "sinapsis": {
             "de": [
               "amigdala"
@@ -627,7 +627,7 @@
         "hipotalamo"
       ],
       "lineas": [
-        "La **sustancia gris periacueductal** produce la inmovilidad: quedarse quieto también es una respuesta.[^3]",
+        "La **[[sustancia_gris_periacueductal|sustancia gris periacueductal]]** produce la inmovilidad: quedarse quieto también es una respuesta.[^3]",
         "Ajusta el **pulso y la respiración**.[^1]"
       ],
       "letreros": [
@@ -812,8 +812,8 @@
         "tal_ami"
       ],
       "lineas": [
-        "Cuando la señal (la calle) y el susto llegan **juntos** al núcleo lateral, la sinapsis que trae la señal se **fortalece**, igual que en la potenciación a largo plazo (LTP). El cambio aparece con la conducta de miedo y perdura.[^14]",
-        "La **noradrenalina** que circulaba sube el volumen de esa grabación: bloquearla con propranolol empeora el recuerdo de lo emocional, no de lo neutro.[^15]"
+        "Cuando la señal (la calle) y el susto llegan **juntos** al núcleo lateral, la sinapsis que trae la señal se **fortalece**, igual que en la [[potenciacion_a_largo_plazo|potenciación a largo plazo]] (LTP). El cambio aparece con la conducta de miedo y perdura.[^14]",
+        "La **[[noradrenalina]]** que circulaba sube el volumen de esa grabación: bloquearla con propranolol empeora el recuerdo de lo emocional, no de lo neutro.[^15]"
       ],
       "efecto": [
         {
@@ -960,8 +960,8 @@
         "pre_ami"
       ],
       "lineas": [
-        "Pasas varias veces y no ocurre nada: la corteza prefrontal medial, en el [[lobulo_frontal|lóbulo frontal]], aprende que **aquí ya no pasa nada**. Es la extinción, un aprendizaje nuevo, no un borrado.[^7]",
-        "Enciende los **frenos** que viven dentro de la amígdala, las células intercaladas (GABA), y ellos apagan la salida. Excitar a un freno, frena.[^16][^17]"
+        "Pasas varias veces y no ocurre nada: la [[corteza_prefrontal|corteza prefrontal]] medial, en el [[lobulo_frontal|lóbulo frontal]], aprende que **aquí ya no pasa nada**. Es la [[extincion|extinción]], un aprendizaje nuevo, no un borrado.[^7]",
+        "Enciende los **frenos** que viven dentro de la amígdala, las [[celulas_intercaladas|células intercaladas]] (GABA), y ellos apagan la salida. Excitar a un freno, frena.[^16][^17]"
       ],
       "efecto": [
         {
@@ -1058,7 +1058,7 @@
         ]
       },
       "llano": "La prefrontal no borra lo aprendido: le pone un freno delante. Por eso un miedo extinguido puede volver.",
-      "fuera": "Otros cambios que la extinción produce dentro de la propia amígdala basolateral y en el hipocampo. Seguimos solo la ruta del freno.[^7]",
+      "fuera": "Otros cambios que la extinción produce dentro de la propia [[nucleos_basolaterales|amígdala basolateral]] y en el hipocampo. Seguimos solo la ruta del freno.[^7]",
       "pie": "Última parada: el estado de la amígdala, frenado."
     }
   ],
@@ -1086,7 +1086,7 @@
     "subtitulo": "cuando el circuito no se apaga",
     "parrafos": [
       "Una **fobia específica** es un miedo o ansiedad excesivo y persistente ante un objeto o situación concretos. Un niño mordido por un perro puede llegar a temer a todos los perros: el perro quedó asociado al dolor y cualquier perro pasa a ser un estímulo condicionado. También se aprende por observación, viendo a otro reaccionar con miedo.[^8]",
-      "En el **trastorno de estrés postraumático** (TEPT), el suceso traumático actúa como estímulo incondicionado y las claves relacionadas con él, como estímulos condicionados; además, la extinción de esas respuestas está retrasada.[^9] Las personas con TEPT muestran reducción del volumen del hipocampo, aunque el dato es correlacional y no dice qué fue primero.[^2]"
+      "En el **trastorno de estrés postraumático** (TEPT), el suceso traumático actúa como [[condicionamiento|estímulo incondicionado]] y las claves relacionadas con él, como estímulos condicionados; además, la extinción de esas respuestas está retrasada.[^9] Las personas con TEPT muestran reducción del volumen del hipocampo, aunque el dato es correlacional y no dice qué fue primero.[^2]"
     ],
     "sintomas": [
       {
