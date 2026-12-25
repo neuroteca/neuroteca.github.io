@@ -1,0 +1,22 @@
+{
+  "id": "bulbo_raquideo",
+  "idioma": "en",
+  "nombre": "Medulla oblongata",
+  "sinonimos": [
+    "medulla",
+    "myelencephalon"
+  ],
+  "anatomia": [
+    "It is the lowest part of the [[tronco_encefalico]], between the [[puente]] above and the [[medula_espinal]] below.[^1][^2] It corresponds to the myelencephalon of the embryo; the prefix refers to the abundant [[sustancia_blanca]] of its surface, continuous with that of the spinal cord.[^2][^3]",
+    "On its anterior surface stand out two cords on either side of the median sulcus, the pyramids, formed by the fibres descending from the [[corteza_cerebral|cerebral cortex]], and lateral to them the olives, swellings that mark the position of the [[oliva_inferior]].[^1][^4][^5] Behind, its upper half forms the floor of the fourth [[ventriculo]], and the inferior cerebellar [[pedunculo|peduncle]] joins it to the [[cerebelo]].[^6][^1]",
+    "Its tegmentum continues that of the pons and contains the [[nucleo|nuclei]] of [[nervio_craneal|cranial nerves]] IX, X, XI and XII and the medullary part of the [[formacion_reticular]].[^2][^1][^5]"
+  ],
+  "fisiologia": [
+    "In the lower part of the pyramids, about 90 % of the corticospinal fibres cross to the opposite side: this is the pyramidal [[decusacion]].[^4][^5]",
+    "It contains the nuclei that regulate breathing, swallowing, sweating, gastric secretion and cardiac and vasomotor activity.[^1] Its respiratory centre, with its dorsal and ventral groups, generates the basic rhythm of breathing.[^7] Its cardiovascular centre adjusts the rate and force of the heart and the calibre of the vessels on the basis of what the arterial baroreceptors and chemoreceptors report.[^8]",
+    "The [[oliva_inferior]] sends the cerebellum the [[fibra_trepadora|climbing fibres]], which carry the error signal with which the cerebellum corrects and learns movements.[^9]"
+  ],
+  "ejes": {
+    "nucleos": "By nuclei"
+  }
+}

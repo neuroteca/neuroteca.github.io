@@ -1,0 +1,21 @@
+{
+  "id": "lobulo_temporal",
+  "idioma": "en",
+  "nombre": "Temporal lobe",
+  "sinonimos": [],
+  "anatomia": [
+    "It lies below the lateral [[surco|sulcus]] and is arranged in the superior, middle and inferior temporal [[circunvolucion|gyri]]; on the medial surface lies the parahippocampal gyrus, separated by the collateral sulcus.[^1][^7] On its upper surface, hidden inside the lateral sulcus, lies the transverse temporal gyrus of Heschl.[^1] Beneath its medial cortex lie the [[hipocampo]] and the [[amigdala|amygdala]].[^2]"
+  ],
+  "fisiologia": [
+    "Heschl's gyrus, in the superior temporal gyrus, is the primary auditory cortex ([[area_de_brodmann|areas]] 41 and 42), to which the medial geniculate body of the [[talamo]] projects.[^1][^3][^4] The posterior part of the superior temporal gyrus forms part of Wernicke's area, for the comprehension of language; its lesion produces a receptive [[afasia|aphasia]], with fluent but disordered speech and impaired comprehension.[^1][^5][^2]",
+    "[[memoria|Memory]] is largely a function of the temporal lobe: the hippocampus and the medial temporal structures consolidate short-term memories into long-term memory, and their bilateral removal, as in patient H. M., prevents the formation of new memories.[^2][^6] The inferior temporal region takes part in visual processing and recognition, and its bilateral damage together with the inferior occipital region produces prosopagnosia, the inability to recognise familiar faces.[^1][^6]"
+  ],
+  "vistazo": {
+    "que_hace": "It hears, understands language and stores memory: the [[corteza_auditiva_primaria]] receives sound, [[area_de_wernicke|Wernicke's area]] gives it meaning and the [[hipocampo]] on its medial surface consolidates memories.[^1][^2][^6]",
+    "si_falla": "Receptive aphasia if Wernicke's area fails; without hippocampi no new memories are formed, as in H. M.; with inferior temporal damage, faces are not recognised.[^5][^2][^6]",
+    "conexiones": "It receives from the medial geniculate body of the thalamus and from the ventral visual stream; it connects with Broca's area through the arcuate fasciculus.[^4][^6][^5]"
+  },
+  "ejes": {
+    "areas": "By area"
+  }
+}

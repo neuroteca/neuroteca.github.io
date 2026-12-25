@@ -1,0 +1,22 @@
+{
+  "id": "mesencefalo",
+  "idioma": "en",
+  "nombre": "Midbrain",
+  "sinonimos": [
+    "mesencephalon"
+  ],
+  "anatomia": [
+    "It is the highest and smallest part of the [[tronco_encefalico]], about 2 cm long, located between the [[talamo]] and the [[puente]].[^2][^1] It is the only one of the three primary vesicles of the embryo that does not subdivide, and it keeps its name in the adult.[^3]",
+    "It is crossed by the aqueduct, a narrow canal that connects the third and fourth [[ventriculo|ventricles]]; what lies behind the aqueduct is the roof or tectum and what lies in front, the tegmentum, from the Latin words for “roof” and “floor”.[^1][^4]",
+    "The tectum is formed by four swellings, the colliculi: the superior pair and the inferior pair.[^1][^2][^5] The tegmentum, continuous with the [[sustancia_gris]] of the rest of the brainstem, houses the [[nucleo|nuclei]] of [[nervio_craneal|cranial nerves]] III and IV and part of V, the [[nucleo_rojo]] and the [[sustancia_negra]]; around the aqueduct lies the [[sustancia_gris_periacueductal]] and, next to the substantia nigra, the [[area_tegmental_ventral]].[^2][^1]",
+    "The base, the most anterior part, is formed by the cerebral peduncles, two thick bundles of fibres descending from the [[corteza_cerebral|cerebral cortex]].[^2][^5]"
+  ],
+  "fisiologia": [
+    "The inferior colliculi are a station of the auditory pathway: they project to the thalamus, which sends the information about sound to the cerebral cortex for conscious perception.[^1] The superior colliculi combine maps of visual, auditory and somatosensory space, and their activity turns the eyes towards a sound or a touch.[^1]",
+    "Part of the output of the [[cerebelo]] passes through the [[nucleo_rojo]], and from it arises a descending [[tracto]] that is minor in humans.[^6][^7] The [[sustancia_negra]] sends [[dopamina]] to the corpus striatum; when its neurons die, Parkinson's disease appears.[^1][^8]",
+    "Like the rest of the brainstem, it is crossed by the pathways between the [[medula_espinal]] and the [[telencefalo|cerebrum]], and its tegmentum contains regions that regulate cardiovascular and respiratory functions.[^1]"
+  ],
+  "ejes": {
+    "nucleos": "By nuclei"
+  }
+}

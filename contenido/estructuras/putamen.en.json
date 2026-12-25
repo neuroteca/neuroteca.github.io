@@ -1,0 +1,12 @@
+{
+  "id": "putamen",
+  "idioma": "en",
+  "nombre": "Putamen",
+  "sinonimos": [],
+  "anatomia": [
+    "The lateral [[nucleo|nucleus]] of the striatum, lateral to the [[globo_palido]], with which it forms the lentiform nucleus; medially, the posterior limb of the [[capsula_interna]] separates it from the [[talamo]].[^1][^2][^4]"
+  ],
+  "fisiologia": [
+    "It is the part of the striatum that receives from the primary motor and somatosensory cortices, with a topographic organisation that forms a motor [[homunculo]].[^1] It is therefore the input of the [[ganglios_basales]] for the control of movement.[^1][^2] It shares the direct and indirect pathways with the [[nucleo_caudado|caudate]].[^1][^3]"
+  ]
+}

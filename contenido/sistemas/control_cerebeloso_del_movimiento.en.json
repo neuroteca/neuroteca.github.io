@@ -2,6 +2,17 @@
   "id": "control_cerebeloso_del_movimiento",
   "idioma": "en",
   "nombre": "Cerebellar control of movement",
+  "funcion": [
+    "The [[cerebelo]] does not generate the commands to move: it receives a copy, compares it with what the body reports and corrects as it goes.[^1][^3] The result is a precise, smooth, well-timed movement; when the system fails, ataxia and dysmetria appear.[^4]",
+    "This system gathers the structures that comparison passes through: where the inputs come from, what the [[corteza_cerebelosa]] does with them, where the response leaves and whom it reaches.[^1][^2] The diagram and the text below tell the same journey."
+  ],
+  "circuito": [
+    "**Inputs.** Two kinds of signal reach the cerebellum. A copy of the motor command comes from the [[corteza_cerebral|cerebral cortex]]: through the [[nucleos_pontinos|pontine nuclei]] and the middle [[pedunculo]] to the [[hemisferios_cerebelosos|hemispheres]], and through the [[oliva_inferior]], in the [[bulbo_raquideo|medulla]].[^2][^3] The feedback enters through the inferior peduncle: [[propiocepcion]] from the trunk and limbs through the spinocerebellar [[tracto]], and balance from the inner ear.[^2][^1]",
+    "**Cerebellar cortex.** The [[fibra_musgosa|mossy fibres]], which come from the [[puente]], the cord, the [[nucleos_vestibulares]] and the [[formacion_reticular]], excite the granule cells; the parallel fibres of these excite the [[celula_de_purkinje|Purkinje cells]].[^1] The [[fibra_trepadora|climbing fibres]], which arise only in the inferior olive, excite the Purkinje cells directly.[^1] Mossy and climbing fibres also send an excitatory projection to the cerebellar [[nucleo|nuclei]].[^1]",
+    "**Output of the cortex.** The Purkinje cell is the only output of the cerebellar cortex and is inhibitory: its tonic firing restrains the cerebellar nuclei, which are in turn the only output of the cerebellum.[^1] Each region restrains its own nucleus: the [[vermis]] the [[nucleo_fastigio]], the intermediate zone the [[nucleos_interpuestos]], the lateral hemispheres the [[nucleo_dentado]], and the [[lobulo_floculonodular]] the vestibular nuclei, which act as its cerebellar nucleus.[^1]",
+    "**Destination.** Through the superior peduncle, the dentate nucleus projects to the [[talamo|thalamus]] and the [[nucleo_rojo]] of the opposite side, and the interposed nuclei to the red nucleus.[^1] The thalamus returns the signal to the motor cortex, which adjusts the next command; the red nucleus descends to the cord through the rubrospinal tract.[^2][^1] The fastigial nucleus and the vestibular nuclei act on the cord through the vestibulospinal and reticulospinal tracts, which govern posture and the trunk.[^1]",
+    "**Prediction.** Rather than correcting afterwards, the cerebellum gets ahead: it holds internal models that emulate the movement and are tuned with practice, by trial and error.[^4]"
+  ],
   "nodos": {
     "corteza_cerebral": "Motor cerebral cortex",
     "medula_espinal": "Spinal cord: proprioception",

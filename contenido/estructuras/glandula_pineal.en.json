@@ -1,0 +1,16 @@
+{
+  "id": "glandula_pineal",
+  "idioma": "en",
+  "nombre": "Pineal gland",
+  "sinonimos": [
+    "epiphysis",
+    "pineal body"
+  ],
+  "anatomia": [
+    "A tiny endocrine gland located behind and slightly below the [[talamo]], in the roof of the third [[ventriculo]]; it is part of the [[epitalamo]] together with the stria medullaris, the habenular trigone and the posterior commissure.[^1][^2] It is made of pinealocytes.[^1]"
+  ],
+  "fisiologia": [
+    "The pinealocytes produce and secrete melatonin, an amine [[hormona|hormone]] derived from serotonin.[^1] Light reaching the retina alerts the suprachiasmatic nucleus of the [[hipotalamo]]; from there the signal descends through the spinal cord to the gland and restrains the production of melatonin, so its level in the blood falls and favours wakefulness.[^1] When the light fades, in the evening, production rises and drowsiness appears.[^1]",
+    "That is why melatonin influences the [[ritmo_circadiano|circadian rhythms]], which affect sleep and wakefulness, appetite and body temperature.[^1] Children have higher melatonin levels than adults, which might restrain the release of gonadotropins by the [[hipofisis]] and delay puberty.[^1] Crossing several time zones upsets the cycle of light and darkness that melatonin regulates, and its synthesis can take several days to adjust: this is jet lag.[^1] The functions of the gland are not entirely clear, and a possible antioxidant role of melatonin is still under investigation.[^1]"
+  ]
+}

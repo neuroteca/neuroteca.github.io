@@ -1,0 +1,25 @@
+{
+  "id": "medula_espinal",
+  "idioma": "en",
+  "nombre": "Spinal cord",
+  "sinonimos": [],
+  "anatomia": [
+    "A nervous cord that continues the [[bulbo_raquideo]] below the foramen magnum and runs down the vertebral canal to the first or second lumbar vertebra; it is 40 to 50 cm long and 1 to 1.5 cm thick.[^1] Unlike the brain, which develops by the expansion of vesicles, it keeps the tube shape of the embryo.[^2]",
+    "It is divided into cervical, thoracic, lumbar and sacral regions, each with several [[segmentos_medulares|segments]]; from each segment leaves a pair of [[nervio_espinal|spinal nerves]], 31 in all.[^1][^3] It thickens at the level of the limbs: the cervical enlargement, from C3 to T1, and the lumbosacral, from L1 to S2.[^1][^4] It ends in a point, the conus medullaris, and the roots of the last segments descend loose through the canal forming the cauda equina.[^1][^2][^4]",
+    "In a section the two substances are the reverse of the [[telencefalo|cerebrum]]: the [[sustancia_gris_medular|grey matter]] inside, shaped like an H or a butterfly, and the [[sustancia_blanca_medular|white matter]] outside.[^1][^2] Down the centre runs the central canal, a continuation of the fourth [[ventriculo]].[^1][^5] It is wrapped in the same three meninges as the brain: pia mater, arachnoid and dura mater.[^1]"
+  ],
+  "fisiologia": [
+    "It is the road between the brain and the body: sensory information from the trunk and limbs ascends through its funiculi and motor commands descend.[^2][^1] Sensory fibres enter through the posterior roots and motor fibres leave through the anterior ones.[^3][^1]",
+    "It is also a centre in its own right: spinal [[reflejo|reflexes]], in which a sensory input directly generates a motor response, are closed within it.[^6] Its [[motoneurona|motor neurons]] of the anterior horn are the final common pathway of movement: any command, whether from the cortex or from a reflex, reaches the muscle through them.[^7]",
+    "Each segment innervates a strip of skin, its [[dermatoma]], which makes it possible to locate the level of a lesion on examination.[^1][^6]"
+  ],
+  "vistazo": {
+    "que_hace": "It carries sensation from the trunk and limbs upwards, motor commands downwards, and closes the spinal [[reflejo|reflexes]] by itself.[^2][^1][^6]",
+    "si_falla": "The level of a lesion is located on examination by the affected [[dermatoma]].[^1][^6]",
+    "conexiones": "It continues the [[bulbo_raquideo]]; sensory fibres enter through the posterior roots and motor fibres leave through the anterior ones, in 31 pairs of [[nervio_espinal|spinal nerves]].[^1][^3]"
+  },
+  "ejes": {
+    "interior": "Inside",
+    "niveles": "By level"
+  }
+}

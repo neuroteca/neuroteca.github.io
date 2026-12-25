@@ -1,0 +1,13 @@
+{
+  "id": "hipofisis",
+  "idioma": "en",
+  "nombre": "Pituitary gland",
+  "sinonimos": [
+    "hypophysis"
+  ],
+  "definicion": "An endocrine gland that hangs from the hypothalamus and secretes the hormones that govern the other glands.",
+  "explicacion": [
+    "It is suspended from the [[hipotalamo]] by the infundibular stalk and lodged in the sella turcica of the sphenoid bone.[^1] It has two parts.[^1] The neurohypophysis, or posterior lobe, is nervous tissue: it does not make [[hormona|hormones]] but stores and releases the oxytocin and vasopressin produced by the paraventricular and supraoptic nuclei of the hypothalamus, whose axons end in it.[^1][^2]",
+    "The adenohypophysis, or anterior lobe, produces seven hormones (GH, TSH, ACTH, FSH, LH, prolactin and beta-endorphin) under the control of the releasing and inhibiting hormones of the hypothalamus, which reach it through the hypophyseal portal system without passing through the general circulation.[^1][^2] Together, hypothalamus and pituitary coordinate the messages of the nervous and endocrine systems.[^1]"
+  ]
+}

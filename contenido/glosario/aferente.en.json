@@ -1,0 +1,10 @@
+{
+  "id": "aferente",
+  "idioma": "en",
+  "nombre": "Afferent",
+  "sinonimos": [],
+  "definicion": "Carrying information towards a structure or towards the central nervous system.",
+  "explicacion": [
+    "In a reflex, the afferent limb is the input: the sensory signals that reach the [[medula_espinal]] or the brain.[^1] The opposite is [[eferente]]. The same fibre is afferent with respect to the structure it reaches and efferent with respect to the one it leaves, so it is best to always say which structure is meant."
+  ]
+}

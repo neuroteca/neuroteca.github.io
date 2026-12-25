@@ -1,0 +1,14 @@
+{
+  "id": "subtalamo",
+  "idioma": "en",
+  "nombre": "Subthalamus",
+  "sinonimos": [
+    "ventral thalamus"
+  ],
+  "anatomia": [
+    "A small region of the [[diencefalo]] located, as its name says, just below the [[talamo]].[^1][^2][^3] It contains the subthalamic nucleus, which forms part of the [[ganglios_basales|basal ganglia]].[^1][^2]"
+  ],
+  "fisiologia": [
+    "The subthalamic nucleus receives an inhibitory, GABAergic connection from the external segment of the [[globo_palido|globus pallidus]], and sends excitatory, glutamatergic connections to both segments of the globus pallidus and to the pars reticulata of the [[sustancia_negra]]: it is the only purely excitatory pathway in the internal circuits of the basal ganglia.[^2] It is thus a link in the indirect pathway of those circuits.[^2]"
+  ]
+}

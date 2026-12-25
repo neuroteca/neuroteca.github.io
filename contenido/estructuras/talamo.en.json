@@ -1,0 +1,19 @@
+{
+  "id": "talamo",
+  "idioma": "en",
+  "nombre": "Thalamus",
+  "sinonimos": [
+    "dorsal thalamus"
+  ],
+  "anatomia": [
+    "Two elongated ovoid masses, one on each side of the midline, which touch at the centre and surround the third [[ventriculo]].[^1][^2][^3] It is a collection of [[nucleo|nuclei]].[^1] Among them, the ventral posterolateral nucleus receives sensation from the body; the lateral and medial geniculate bodies, in its posterior part, vision and hearing; the ventral lateral and ventral anterior nuclei, the output of the [[cerebelo]] and the [[ganglios_basales|basal ganglia]]; and the anterior nucleus, the mammillothalamic tract coming from the [[hipotalamo]].[^4][^5][^6][^7][^8][^9][^3]"
+  ],
+  "fisiologia": [
+    "It relays information between the [[corteza_cerebral|cerebral cortex]] and the periphery, the [[medula_espinal|spinal cord]] and the brainstem: all sensory information, except smell, makes an obligatory [[sinapsis|synapse]] in it before reaching the cortex.[^1] It does not merely pass it on: it also processes it, and its visual part, for instance, influences which stimuli receive attention.[^1]",
+    "The somatosensory pathways end in the ventral posterolateral nucleus.[^4] The fibres from the retina end in the six layers of the lateral geniculate body, whose neurons project through the [[capsula_interna|internal capsule]] to the visual cortex of the [[lobulo_occipital|occipital lobe]].[^5] The auditory fibres synapse in the medial geniculate body, which projects to the superior temporal [[circunvolucion|gyrus]].[^6]",
+    "It is also the gateway of movement: the [[telencefalo|cerebrum]] sends it motor information that interacts with the cerebellum and the brainstem nuclei, the main output of the basal ganglia goes to its ventral anterior and ventral lateral nuclei and from there to the cortex, and the [[nucleo_dentado|dentate nucleus]] of the cerebellum projects to its ventrolateral nucleus.[^1][^8][^7]"
+  ],
+  "ejes": {
+    "partes": "By part"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "corteza_de_asociacion",
+  "idioma": "en",
+  "nombre": "Association cortex",
+  "sinonimos": [
+    "association areas"
+  ],
+  "definicion": "Cortex that neither receives the senses directly nor sends directly to muscle, but integrates information between the two.",
+  "explicacion": [
+    "The association areas mediate between sensory inputs and motor outputs and are the seat of cognitive processing.[^1] Unimodal areas lie next to their primary cortex and process a single modality; multimodal, or integration, areas combine several senses or process in more complex ways, and the farther from the primary areas, the more general their function.[^2][^1]",
+    "Three large ones are distinguished: the posterior, at the parieto-temporo-occipital junction, for perception and language; the limbic, in the anterior temporal lobe and the parahippocampal [[circunvolucion|gyrus]], which links emotion, learning and [[memoria]]; and the anterior or prefrontal, for memory, planning and concept formation.[^1]"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "huso_muscular",
+  "idioma": "en",
+  "nombre": "Muscle spindle",
+  "sinonimos": [],
+  "definicion": "A receptor located inside the muscle that reports its length and how it changes.",
+  "explicacion": [
+    "[[propiocepcion|Proprioception]] depends on specialised receptors in muscles and tendons: the muscle spindle signals the length of the muscle and its changes, and the Golgi tendon organ, in series with the muscle, the force applied to it.[^1] When a muscle is stretched, the spindle sends the signal to the [[medula_espinal]] through the posterior root and triggers the stretch [[reflejo|reflex]].[^2]"
+  ]
+}

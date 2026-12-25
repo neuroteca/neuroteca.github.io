@@ -1,0 +1,14 @@
+{
+  "id": "nucleos_pontinos",
+  "idioma": "en",
+  "nombre": "Pontine nuclei",
+  "sinonimos": [
+    "nuclei of the pons"
+  ],
+  "anatomia": [
+    "A set of [[nucleo|nuclei]] of [[sustancia_gris]] scattered through the base of the [[puente]], among the fibres descending from the [[corteza_cerebral|cerebral cortex]].[^1][^2][^3]"
+  ],
+  "fisiologia": [
+    "They receive axons from different areas of the cerebral cortex and send their own to the [[cerebelo]] of the opposite side through the middle cerebellar [[pedunculo|peduncle]], which is made up mostly of these fibres.[^1][^4] In the [[corteza_cerebelosa]] they end as [[fibra_musgosa|mossy fibres]] and carry the copy of the motor commands that the cerebellum compares with the actual movement.[^4][^2] They are the route by which the cerebral cortex communicates with the [[hemisferios_cerebelosos]]: the cerebrocerebellum.[^4]"
+  ]
+}

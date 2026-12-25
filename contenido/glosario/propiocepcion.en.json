@@ -1,0 +1,10 @@
+{
+  "id": "propiocepcion",
+  "idioma": "en",
+  "nombre": "Proprioception",
+  "sinonimos": [],
+  "definicion": "The sense of the position of the body in space.",
+  "explicacion": [
+    "It relies on receptors located in the muscles and tendons.[^1] The muscle spindle signals the length of the muscle and its changes; the Golgi tendon organ, the force applied to it.[^1] Joint capsules also have stretch receptors.[^2] It is the information that the [[cerebelo]] compares with the motor commands to correct a movement in progress.[^1]"
+  ]
+}

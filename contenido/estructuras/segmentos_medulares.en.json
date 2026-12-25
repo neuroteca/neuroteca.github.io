@@ -1,0 +1,16 @@
+{
+  "id": "segmentos_medulares",
+  "idioma": "en",
+  "nombre": "Spinal cord segments",
+  "sinonimos": [
+    "spinal levels"
+  ],
+  "anatomia": [
+    "Each segment is the stretch of [[medula_espinal]] from which a pair of posterior roots and a pair of anterior roots leave, joining to form a [[nervio_espinal]].[^1] There are 31: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal.[^1][^2][^3]",
+    "Because the cord stops growing before the vertebral column, the segments do not match the vertebrae of the same name: in the thoracic and upper lumbar region they lie about three levels higher, the sacral cord lies at the level of the upper lumbar vertebrae, and the lumbosacral roots descend through the canal to their foramen forming the cauda equina.[^1][^4] Nerves C1 to C7 leave above their vertebra, C8 below the seventh cervical vertebra and the rest below their own.[^1]",
+    "The cervical (C3 to T1) and lumbosacral (L1 to S2) enlargements correspond to the segments that innervate the arms and legs, with more neurons.[^1][^4][^3]"
+  ],
+  "fisiologia": [
+    "Each segment innervates a [[dermatoma]], and the nerves of several segments are rearranged into plexuses: cervical (C1 to C5), brachial (C4 to T1), lumbar (L1 to L5) and sacral (L4 to S4).[^1][^2] The lateral horn, with the neurons of the [[sistema_nervioso_autonomo]], exists only in the thoracic, upper lumbar and sacral segments.[^4][^1]"
+  ]
+}
