@@ -1,0 +1,10 @@
+{
+  "id": "area_de_brodmann",
+  "idioma": "en",
+  "nombre": "Brodmann area",
+  "sinonimos": [],
+  "definicion": "Each of the regions into which Korbinian Brodmann divided the cerebral cortex according to the shape and arrangement of its cells.",
+  "explicacion": [
+    "Brodmann described 52 regions on the basis of cytoarchitecture, as seen under the microscope.[^1][^2] Many were later found to match functions: areas 1, 2, 3, 4, 17 and 22 are primary cortices, and areas 44 and 45 form Broca's area.[^2][^3]"
+  ]
+}

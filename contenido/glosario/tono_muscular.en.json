@@ -1,0 +1,12 @@
+{
+  "id": "tono_muscular",
+  "idioma": "en",
+  "nombre": "Muscle tone",
+  "sinonimos": [
+    "tone"
+  ],
+  "definicion": "A slight, sustained contraction of a muscle that is not producing movement.",
+  "explicacion": [
+    "The nervous system maintains it by activating a few motor units at a time, in turns.[^1] Its lack is called hypotonia and its excess, hypertonia.[^1] Lesions of the [[cerebelo]] usually reduce it."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "reflejo",
+  "idioma": "en",
+  "nombre": "Reflex",
+  "sinonimos": [
+    "reflex arc"
+  ],
+  "definicion": "An automatic motor response generated directly by a sensory input, without a conscious decision.",
+  "explicacion": [
+    "It combines the sensory and motor components of the [[medula_espinal]]: the signal enters through the posterior root and leaves through the [[motoneurona]] without having to pass through the brain.[^1] The classic example is the stretch reflex, such as the knee jerk: the tap on the tendon stretches the muscle, the [[huso_muscular]] sends the signal to the cord, and the sensory fibre makes a [[sinapsis|synapse]] directly onto the motor neuron of the anterior horn, which contracts the muscle.[^1]",
+    "Other spinal reflexes include an interneuron, as in autogenic inhibition, and can be triggered from receptors that are not proprioceptive.[^2] Testing them tells about the state of the cord and of the pathways that control it: reflexes become exaggerated when the upper motor neuron fails and are lost when the lower one fails.[^1]"
+  ]
+}

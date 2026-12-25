@@ -1,0 +1,23 @@
+{
+  "id": "diencefalo",
+  "idioma": "en",
+  "nombre": "Diencephalon",
+  "sinonimos": [
+    "interbrain"
+  ],
+  "anatomia": [
+    "A region located deep in the brain, below the [[telencefalo|cerebrum]] and set into its inferior surface, which forms the walls of the third [[ventriculo]].[^1][^2] Downwards it continues into the tegmentum of the [[mesencefalo]], and the posterior commissure marks the boundary between the two.[^2] It keeps its embryonic name, which means “through-brain”.[^1]",
+    "It is a complex set of [[nucleo|nuclei]] arranged symmetrically on both sides of the midline.[^2] During development it differentiates into four regions: [[talamo]], [[hipotalamo]], [[subtalamo]] and [[epitalamo]].[^2][^3] The two largest are the thalamus and the hypothalamus, which together define the walls of the third ventricle.[^1] Laterally, the posterior limb of the [[capsula_interna|internal capsule]] separates the thalamus from the structures of the cerebrum.[^2]"
+  ],
+  "fisiologia": [
+    "It is the link between the cerebrum and the rest of the nervous system: the information that reaches the [[corteza_cerebral|cerebral cortex]] from the brainstem, the cord and the periphery passes through it, and so does the output of the cortex.[^1] The only exception is smell, which connects directly with the cerebrum.[^1]",
+    "Its parts take on different functions: the thalamus relays and processes sensory and motor information towards the cortex; the hypothalamus governs homeostasis, the [[sistema_nervioso_autonomo]] and the endocrine system; the epithalamus contains the pineal gland; and the subthalamus, the subthalamic nucleus of the [[ganglios_basales|basal ganglia]].[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It links the [[telencefalo|cerebrum]] with the rest of the nervous system: all the information that reaches the [[corteza_cerebral|cerebral cortex]], except smell, passes through it, and so does the output of the cortex.[^1]",
+    "conexiones": "The [[talamo]] relays to the cerebral cortex; the [[hipotalamo]] governs the [[sistema_nervioso_autonomo]] and the endocrine system; downwards it continues into the tegmentum of the [[mesencefalo]].[^1][^2]"
+  },
+  "ejes": {
+    "partes": "By part"
+  }
+}

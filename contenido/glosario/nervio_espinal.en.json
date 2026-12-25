@@ -1,0 +1,11 @@
+{
+  "id": "nervio_espinal",
+  "idioma": "en",
+  "nombre": "Spinal nerve",
+  "sinonimos": [],
+  "definicion": "A nerve that arises from a segment of the spinal cord by two roots and carries mixed sensory and motor fibres.",
+  "explicacion": [
+    "There are 31 pairs, named after the level they leave from: C1 to C8, T1 to T12, L1 to L5, S1 to S5 and one coccygeal.[^1][^2] Each is formed by the union of a posterior root, through which the sensory axons enter and which holds the posterior root [[ganglio|ganglion]], and an anterior root, through which the somatic and autonomic motor axons leave.[^1][^2][^3]",
+    "On leaving the vertebral canal it splits into a posterior ramus, for the skin and muscles of the back, and an anterior ramus, for the trunk, the limbs and the viscera.[^2] Each nerve innervates one [[dermatoma]].[^4]"
+  ]
+}

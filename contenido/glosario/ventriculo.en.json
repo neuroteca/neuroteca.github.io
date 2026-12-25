@@ -1,0 +1,13 @@
+{
+  "id": "ventriculo",
+  "idioma": "en",
+  "nombre": "Ventricle",
+  "sinonimos": [
+    "cerebral ventricle"
+  ],
+  "definicion": "An inner cavity of the brain, filled with cerebrospinal fluid.",
+  "explicacion": [
+    "There are four, derived from the hollow of the neural tube: two lateral ventricles inside the [[telencefalo|cerebrum]], the third between the two halves of the diencephalon and the fourth between the [[cerebelo]] behind and the [[puente]] and [[bulbo_raquideo]] in front.[^1][^2] The third and fourth communicate through the aqueduct, which runs through the [[mesencefalo]]; the fourth narrows downwards into the central canal of the [[medula_espinal]].[^1]",
+    "The choroid plexuses of the four ventricles produce the cerebrospinal fluid, about 500 ml a day, which leaves the fourth ventricle into the subarachnoid space, where it cushions the brain and spinal cord.[^1]"
+  ]
+}

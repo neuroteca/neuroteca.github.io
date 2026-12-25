@@ -1,0 +1,24 @@
+{
+  "id": "hipocampo",
+  "idioma": "en",
+  "nombre": "Hippocampus",
+  "sinonimos": [
+    "hippocampal formation",
+    "Ammon's horn"
+  ],
+  "anatomia": [
+    "A rolled-up cortical structure in the medial part of the [[lobulo_temporal]], medial to the inferior horn of the lateral [[ventriculo]].[^1][^2][^4] Its name means “seahorse” in Greek; it is also called Ammon's horn.[^1] The hippocampal formation gathers the [[circunvolucion_dentada|dentate gyrus]], the hippocampus proper or [[asta_de_amon|Ammon's horn]], with its CA1 and CA3 fields, and the [[subiculo|subiculum]], a zone of transition to the [[circunvolucion_parahipocampal|parahippocampal gyrus]].[^1][^4] Unlike the six-layered neocortex, it is three-layered cortex, and the dentate gyrus and the hippocampus form two interlocking “C”s.[^1]"
+  ],
+  "fisiologia": [
+    "Its main input comes from the [[corteza_entorrinal|entorhinal cortex]], through the perforant path, to the granule cells of the dentate gyrus; these send mossy fibres to the pyramidal cells of CA3, which project through the Schaffer collaterals to CA1, and the output passes through the subiculum to the [[fornix]].[^1] The fornix carries fibres to the [[nucleos_septales|septal nuclei]], the [[nucleo_accumbens|ventral striatum]] and the cingulate cortex and, behind the anterior commissure, to the mammillary bodies of the [[hipotalamo]] and the anterior nuclei of the [[talamo]]; with the cingulate and entorhinal cortices it closes the [[circuito_de_papez|Papez circuit]].[^1]",
+    "It is critical for forming new [[memoria|memories]] of facts and events: patient H. M., after losing both hippocampi, could not form new memories, although he kept the old ones and went on learning skills.[^1][^3][^2] It consolidates short-term memory into long-term memory, which is stored elsewhere, such as the cortex.[^2][^3] The destruction of the mammillary bodies, in Korsakoff syndrome, produces the same difficulty in forming memories.[^1] [[potenciacion_a_largo_plazo|Long-term potentiation]], the activity-dependent change in synaptic strength proposed as the storage mechanism, was first described in it.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It forms new memories of facts and events and consolidates them into long-term memory, which is stored in the cortex.[^1][^3][^2]",
+    "si_falla": "Without both hippocampi no new memories are formed, although old ones are kept and skills are still learnt, as in H. M.[^1][^3]",
+    "conexiones": "Input enters through the entorhinal cortex (perforant path) and output leaves through the fornix to the septal nuclei, the ventral striatum, the cingulate cortex, the mammillary bodies and the anterior thalamus.[^1]"
+  },
+  "ejes": {
+    "partes": "By part"
+  }
+}

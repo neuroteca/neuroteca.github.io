@@ -55,7 +55,7 @@
   "modelo_atribucion": "Attribution:",
   "modelo_descripcion": "Description:",
   "portada_lead": "An open-access interactive atlas that presents neuroanatomy and neurophysiology together. Every structure states what it is, what it does, the level of detail at which it is represented, and where each statement comes from. No neuroscience background is needed: technical terms link to their explanation.",
-  "portada_estado": "Work in progress, in use. Entries stay as drafts until the author verifies every statement against its source; each entry shows its status. Content is written in Spanish; entries not yet translated are shown in Spanish and labelled as such.",
+  "portada_estado": "Work in progress, in use. Entries stay as drafts until the author verifies every statement against its source; each entry shows its status. Content is written in Spanish and translated into English; anything not yet translated is shown in Spanish and labelled as such.",
   "regiones": "Regions",
   "regiones_texto": "Each region is read part by part; its parts appear once you enter. Those with a model can be rotated and tapped.",
   "glosario": "Glossary",

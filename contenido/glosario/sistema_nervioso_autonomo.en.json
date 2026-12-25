@@ -1,0 +1,13 @@
+{
+  "id": "sistema_nervioso_autonomo",
+  "idioma": "en",
+  "nombre": "Autonomic nervous system",
+  "sinonimos": [
+    "vegetative nervous system"
+  ],
+  "definicion": "The part of the nervous system that governs smooth muscle, cardiac muscle and glands, without voluntary control.",
+  "explicacion": [
+    "It has two divisions.[^1] The sympathetic division leaves from the thoracic and upper lumbar segments of the [[medula_espinal]]; the parasympathetic, from nuclei of the [[tronco_encefalico]] and from the sacral cord, and travels in [[nervio_craneal|cranial nerves]] III, VII, IX and X.[^1] Each pathway uses two neurons in a chain: a preganglionic one, which makes a [[sinapsis|synapse]] in a [[ganglio|ganglion]], and a postganglionic one, which reaches the organ.[^1]",
+    "The centres of the [[bulbo_raquideo]] that regulate the heart and vessels act through its sympathetic and parasympathetic fibres.[^2] The [[hipotalamo|hypothalamus]] is the key site of its central control.[^3]"
+  ]
+}

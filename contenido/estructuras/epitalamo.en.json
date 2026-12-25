@@ -1,0 +1,17 @@
+{
+  "id": "epitalamo",
+  "idioma": "en",
+  "nombre": "Epithalamus",
+  "sinonimos": [
+    "roof of the third ventricle"
+  ],
+  "anatomia": [
+    "The posterior and superior part of the [[diencefalo]], in the roof of the third [[ventriculo]].[^1][^2] It comprises the stria medullaris, the habenular trigone, the pineal gland and the posterior commissure.[^1] The pineal gland is a tiny endocrine gland located behind and slightly below the [[talamo]].[^3]"
+  ],
+  "fisiologia": [
+    "The cells of the pineal gland, the pinealocytes, produce and secrete melatonin, a [[hormona|hormone]] derived from serotonin.[^3] Light reaching the retina alerts the suprachiasmatic nucleus of the [[hipotalamo]], and from there a signal restrains the production of melatonin; when the light fades in the evening, production rises.[^3] That is why melatonin influences the [[ritmo_circadiano|circadian rhythms]], the fluctuations of sleep and wakefulness tied to light and darkness.[^3] The functions of the gland are not entirely clear.[^3]"
+  ],
+  "ejes": {
+    "partes": "By part"
+  }
+}

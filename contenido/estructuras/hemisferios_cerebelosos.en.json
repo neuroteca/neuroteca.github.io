@@ -1,0 +1,15 @@
+{
+  "id": "hemisferios_cerebelosos",
+  "idioma": "en",
+  "nombre": "Cerebellar hemispheres",
+  "sinonimos": [
+    "hemispheres of the cerebellum"
+  ],
+  "anatomia": [
+    "The two lateral masses of the [[cerebelo]], one on each side of the [[vermis]].[^1][^2] In each hemisphere an intermediate zone, next to the vermis, and a lateral zone are distinguished.[^1] The flocculus, the hemispheric portion of the [[lobulo_floculonodular]], is also counted among its parts.[^2]"
+  ],
+  "fisiologia": [
+    "The intermediate zone belongs to the spinocerebellum, together with the vermis: it adjusts the movements of the limbs as they happen and sends its output through the [[nucleos_interpuestos]] towards the [[nucleo_rojo]].[^1][^3]",
+    "The lateral zone is the cerebrocerebellum, the largest functional subdivision of the human cerebellum: it receives from the [[corteza_cerebral|cerebral cortex]] through the [[nucleos_pontinos|pontine nuclei]], by way of the middle [[pedunculo]], and returns the signal through the [[nucleo_dentado]] and the [[talamo|thalamus]] to the motor cortex.[^1][^3] It takes part in planning and timing movements, especially of the limbs, and in cognitive functions that are still being investigated.[^1][^3][^4]"
+  ]
+}

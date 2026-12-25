@@ -1,0 +1,15 @@
+{
+  "id": "oliva_inferior",
+  "idioma": "en",
+  "nombre": "Inferior olive",
+  "sinonimos": [
+    "inferior olivary complex",
+    "inferior olivary nucleus"
+  ],
+  "anatomia": [
+    "A [[nucleo|nucleus]] of the [[bulbo_raquideo]] that raises a visible swelling on its anterior surface, the olive, lateral to the pyramid.[^1][^2] Together with the pyramids and the inferior cerebellar [[pedunculo|peduncle]], it is one of the structures that identify the medulla in sections.[^1]"
+  ],
+  "fisiologia": [
+    "It receives a copy of the sensory information that enters through the [[nervio_espinal|spinal]] and cranial nerves.[^3] It is the only origin of the [[fibra_trepadora|climbing fibres]] of the [[cerebelo]], which excite the [[celula_de_purkinje|Purkinje cells]] and the cerebellar nuclei.[^4] These fibres are thought to carry the error signal: when a movement does not turn out as expected, the olive reports it and the cerebellum adjusts its connections; this is the basis of its learning.[^4]"
+  ]
+}

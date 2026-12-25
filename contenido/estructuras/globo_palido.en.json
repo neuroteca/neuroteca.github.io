@@ -1,0 +1,14 @@
+{
+  "id": "globo_palido",
+  "idioma": "en",
+  "nombre": "Globus pallidus",
+  "sinonimos": [
+    "pallidum"
+  ],
+  "anatomia": [
+    "The medial [[nucleo|nucleus]] of the lentiform nucleus, medial to the [[putamen]], with two segments, external and internal.[^1][^2][^3]"
+  ],
+  "fisiologia": [
+    "The internal segment is, with the pars reticulata of the [[sustancia_negra]], the main output of the [[ganglios_basales]]: it projects, inhibitory and GABAergic, to the ventral anterior, ventral lateral, dorsomedial and intralaminar nuclei of the [[talamo]] through the ansa lenticularis and the lenticular fasciculus.[^1] The external segment belongs to the indirect pathway: it inhibits the subthalamic nucleus of the [[subtalamo]], which in turn excites the internal segment.[^1][^2]"
+  ]
+}

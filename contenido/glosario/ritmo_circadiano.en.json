@@ -1,0 +1,10 @@
+{
+  "id": "ritmo_circadiano",
+  "idioma": "en",
+  "nombre": "Circadian rhythm",
+  "sinonimos": [],
+  "definicion": "A variation in a function of the organism that repeats every day, tuned to light and darkness.",
+  "explicacion": [
+    "The [[nucleo_supraquiasmatico]] of the [[hipotalamo]] is regarded as the master clock of the body: it coordinates daily and yearly timing.[^1] It receives the light signal from the retina and, through it, light restrains the production of melatonin in the pineal gland of the [[epitalamo]]; as the light fades, melatonin rises.[^2] Those fluctuations of light and darkness affect sleep and wakefulness, among other functions.[^2]"
+  ]
+}

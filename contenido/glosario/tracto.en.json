@@ -1,0 +1,13 @@
+{
+  "id": "tracto",
+  "idioma": "en",
+  "nombre": "Tract",
+  "sinonimos": [
+    "pathway",
+    "fasciculus"
+  ],
+  "definicion": "A bundle of axons that travel together within the central nervous system.",
+  "explicacion": [
+    "Tracts make up the [[sustancia_blanca]]. They are usually named after their origin and destination: the spinocerebellar tract runs from the [[medula_espinal]] to the [[cerebelo]].[^1] The same kind of bundle, outside the central nervous system, is called a nerve.[^1][^2]"
+  ]
+}
