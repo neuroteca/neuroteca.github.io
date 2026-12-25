@@ -1,0 +1,555 @@
+{
+  "id": "como_funciona_el_dolor",
+  "tipo": "recorrido",
+  "nombre": "Cómo funciona el dolor",
+  "termino_latin": "",
+  "sinonimos": ["nocicepción", "vías del dolor", "modulación del dolor"],
+  "nivel_detalle": "N3",
+  "resumen": [
+    "Una quemadura pequeña sirve para seguir el circuito del dolor de punta a punta: la terminación libre que detecta el daño, la primera [[sinapsis]] en el asta posterior de la [[medula_espinal|médula]], el reflejo que aparta la mano antes de que duela, el haz que cruza y sube al [[talamo|tálamo]], y las dos cortezas que lo convierten en «dónde y cuánto» y en «qué desagradable».[^1][^2][^7] El tren para en cada pieza y muestra, con el mismo dibujo de siempre, quién excita, quién frena y quién modula a quién.[^8]",
+    "La segunda mitad enseña lo que hace del dolor algo distinto de un cable: la médula sube y baja su propio volumen. Frotarse lo baja desde la piel, el tronco encefálico lo baja desde arriba con opioides propios, y una quemadura lo deja alto un rato.[^10][^12][^2] Está pensado para estudiantes sin formación previa; cada estructura enlaza a su ficha del atlas.[^7]"
+  ],
+  "escena": {
+    "titulo": "El mango de la sartén",
+    "texto": "Vas a apartar la sartén del fuego y agarras el mango por donde no debías. La mano se abre y se retira sola; solo entonces llega un pinchazo agudo y, medio segundo después, un ardor sordo que se extiende. Sabes exactamente dónde te quemaste, y es insoportable. Te frotas el dedo y lo pones bajo el agua fría: alivia. Un rato después la zona está roja y hasta el roce de la manga duele. Si en ese momento suena la alarma de incendios, durante un buen rato no te acuerdas del dedo.",
+    "pregunta": "¿Qué fue primero: apartar la mano o sentir el dolor? ¿Y por qué frotarse alivia?",
+    "momentos": [
+      { "texto": "La mano se retira antes de que duela.", "pista": "se retira antes de doler" },
+      { "texto": "Un pinchazo agudo y preciso; medio segundo después, un ardor sordo que se extiende.", "pista": "dos dolores, dos tiempos" },
+      { "texto": "Sabes exactamente dónde, y es insoportable.", "pista": "dónde y cuánto molesta" },
+      { "texto": "Frotarse y el agua fría alivian.", "pista": "frotarse alivia" },
+      { "texto": "Al rato, la zona está roja y hasta el roce de la manga duele.", "pista": "hasta el roce duele" },
+      { "texto": "Con la alarma de incendios, el dolor desaparece un rato.", "pista": "la alarma apaga el dolor" }
+    ],
+    "nota": "Seis momentos. El tren los recorre en orden y al final volvemos a ellos con el nombre de cada pieza."
+  },
+  "fundamentos": {
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Las piezas del circuito se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^8]",
+    "verbos": [
+      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El glutamato acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio). Es lo que sueltan las fibras del dolor en la médula.[^8][^1]" },
+      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El GABA la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^8]" },
+      { "verbo": "modula", "titulo": "Cambia cuánto responde", "etiqueta": "opioides", "texto": "No decide por sí sola si la neurona dispara: sube o baja cuánto responde a lo demás. En este recorrido lo hacen los opioides propios del cerebro y las sustancias del tejido dañado, que suben o bajan el volumen de la misma señal.[^12][^1] Es la definición de trabajo de este recorrido, no un término de las fuentes." }
+    ],
+    "regla": {
+      "titulo": "La regla que evita confusiones",
+      "texto": "Excitar e inhibir dicen qué le pasa a la *neurona siguiente*, no al dolor. Para saber qué le pasa al dolor hay que leer la cadena hasta el final. **Excitar a un freno, frena.** Frotarse excita fibras, y sin embargo alivia: porque lo que excitan es un freno.[^10]",
+      "mecanismo": {
+        "ancho": 460, "alto": 70,
+        "nodos": [
+          { "id": "a", "nombre": "Tacto", "sub": "fibra gruesa", "x": 60, "y": 35, "color": "turquesa" },
+          { "id": "f", "nombre": "Freno", "sub": "interneurona", "letrero": "se enciende el freno", "x": 230, "y": 35, "color": "inhibe" },
+          { "id": "s", "nombre": "Salida", "sub": "menos dolor", "letrero": "la salida baja", "x": 400, "y": 35, "color": "carmin" }
+        ],
+        "aristas": [
+          { "de": "a", "a": "f", "verbo": "excita", "etiqueta": "enciende" },
+          { "de": "f", "a": "s", "verbo": "inhibe", "etiqueta": "frena" }
+        ]
+      }
+    },
+    "nota": "El dolor no es solo una sensación: es «una experiencia desagradable con componentes físicos y psicológicos», y las dos partes tienen piezas distintas en este tren.[^7][^1]",
+    "fuera": "Serotonina, noradrenalina, sustancia P, prostaglandinas y otros mediadores participan en el circuito y aparecerán nombrados en su parada, pero todos se leen con los mismos tres verbos: no hace falta aprenderse la química para seguir el mecanismo."
+  },
+  "diagrama": {
+    "ancho": 580,
+    "alto": 420,
+    "piezas": [
+      { "id": "s1", "nombre": "Corteza S1", "rol": "dónde y cuánto", "ficha": "lobulo_parietal", "color": "violeta", "x": 170, "y": 60 },
+      { "id": "cingulo", "nombre": "Cíngulo e ínsula", "rol": "lo desagradable", "ficha": "insula", "color": "teja", "x": 400, "y": 60 },
+      { "id": "tacto", "nombre": "Fibra del tacto", "rol": "frotarse", "color": "turquesa", "x": 100, "y": 210 },
+      { "id": "talamo", "nombre": "Tálamo", "rol": "dos relevos", "ficha": "talamo", "color": "ocre", "x": 290, "y": 210 },
+      { "id": "tronco", "nombre": "Tronco encefálico", "rol": "el freno de arriba", "ficha": "tronco_encefalico", "color": "verde", "x": 480, "y": 210 },
+      { "id": "piel", "nombre": "Nociceptor", "rol": "terminación libre", "color": "gris", "x": 100, "y": 360 },
+      { "id": "asta", "nombre": "Asta posterior", "rol": "la compuerta", "ficha": "sustancia_gris_medular", "color": "carmin", "x": 290, "y": 360, "principal": true },
+      { "id": "musculo", "nombre": "Músculo", "rol": "retira la mano", "color": "pizarra", "x": 480, "y": 360 }
+    ],
+    "vias": [
+      { "id": "piel_asta", "de": "piel", "a": "asta", "verbo": "excita", "etiqueta": "Aδ y C" },
+      { "id": "asta_musculo", "de": "asta", "a": "musculo", "verbo": "excita", "etiqueta": "retirada" },
+      { "id": "asta_talamo", "de": "asta", "a": "talamo", "verbo": "excita", "etiqueta": "espinotalámico" },
+      { "id": "asta_tronco", "de": "asta", "a": "tronco", "verbo": "excita", "etiqueta": "a la formación reticular", "desvio": [45, 45] },
+      { "id": "talamo_s1", "de": "talamo", "a": "s1", "verbo": "excita", "etiqueta": "VPL" },
+      { "id": "talamo_cingulo", "de": "talamo", "a": "cingulo", "verbo": "excita", "etiqueta": "intralaminares" },
+      { "id": "tacto_asta", "de": "tacto", "a": "asta", "verbo": "inhibe", "etiqueta": "compuerta" },
+      { "id": "cingulo_tronco", "de": "cingulo", "a": "tronco", "verbo": "excita", "etiqueta": "enciende el freno" },
+      { "id": "tronco_asta", "de": "tronco", "a": "asta", "verbo": "inhibe", "etiqueta": "freno descendente", "desvio": [-45, -45] }
+    ]
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "tres puertas de entrada",
+      "pieza": "piel",
+      "lineas": [
+        "**Por daño del tejido.** Calor, presión fuerte o las sustancias que suelta un tejido herido activan las terminaciones libres: es el dolor inflamatorio, el que avisa de una lesión.[^4][^7] Es el caso que vamos a seguir: el mango de la sartén.",
+        "**Desde el propio nervio.** Un nervio dañado dispara por su cuenta y manda señales exageradas sin que haya herida nueva: es el dolor neuropático.[^2][^7]",
+        "**Sin señal de la periferia.** El dolor del miembro fantasma es dolor sin nociceptores; puede nacer en el muñón, en neuronas medulares hiperactivas, en el tálamo o en la corteza.[^2]"
+      ],
+      "letreros": [ { "pieza": "piel", "texto": "¡quema!" } ],
+      "pie": "Todo empieza en una señal de daño. Hoy: un mango a más de 45 grados."
+    },
+    {
+      "id": "nociceptor",
+      "tipo": "estructura",
+      "titulo": "Nociceptor",
+      "rol": "la terminación libre",
+      "pieza": "piel",
+      "lineas": [
+        "El dolor y la temperatura los captan terminaciones nerviosas libres, sin órgano propio: hay en la piel, la córnea, las articulaciones y las vísceras.[^4]",
+        "Son también un sentido químico: el tejido dañado suelta sustancias que abren canales en la terminación. La capsaicina del chile usa el mismo canal que el calor; por eso pica, y por eso, saturado, sirve de analgésico tópico.[^4]",
+        "La piel empieza a doler alrededor de los 45 grados, justo donde las proteínas del tejido empiezan a estropearse: el dolor avisa en el umbral del daño.[^1]",
+        "Dos fibras llevan la señal. Las **Aδ**, finas pero con mielina (5–40 m/s), dan el primer dolor, agudo y bien localizado. Las **C**, sin mielina (0,5–2 m/s), dan el segundo dolor, sordo y difuso. Un solo pinchazo produce dos dolores.[^1]",
+        "La herida suelta prostaglandinas, histamina, sustancia P y CGRP, que excitan y sensibilizan la terminación: baja su umbral y todo duele más (hiperalgesia). La aspirina alivia porque bloquea la fabricación de prostaglandinas.[^1]"
+      ],
+      "letreros": [ { "pieza": "piel", "texto": "Aδ: ¡ya! · C: enseguida" } ],
+      "fuera": "La lista completa de mediadores de la «sopa inflamatoria» y los canales concretos de cada fibra; para seguir el recorrido basta saber que bajan el umbral de la misma terminación.[^1]",
+      "pie": "Nueva estructura: el detector, con dos velocidades."
+    },
+    {
+      "id": "via_asta",
+      "tipo": "via",
+      "titulo": "Del dedo a la médula",
+      "rol": "la señal entra",
+      "piezas": ["piel"],
+      "vias": ["piel_asta"],
+      "lineas": [
+        { "texto": "Las fibras Aδ y C entran por la raíz posterior del [[nervio_espinal|nervio espinal]], con su cuerpo celular en el [[ganglio]] de la raíz, y hacen sinapsis en las láminas I y II del asta posterior.[^1][^2]", "sinapsis": { "de": ["piel"], "a": ["asta"], "verbo": "excita", "etiqueta": "glutamato · excita" } },
+        { "texto": "Sueltan glutamato, y las C además sustancia P y CGRP, que excitan a las neuronas del asta y prolongan su respuesta.[^1]", "sinapsis": { "de": ["piel"], "a": ["asta"], "verbo": "excita", "etiqueta": "sustancia P · excita y prolonga" } },
+        "Cada raíz recoge una franja de piel, el [[dermatoma]]: por eso un médico puede saber a qué nivel de la médula entró una señal según dónde duele.[^6]"
+      ],
+      "pie": "Nociceptor → asta posterior: la primera sinapsis del dolor."
+    },
+    {
+      "id": "asta",
+      "tipo": "estructura",
+      "titulo": "Asta posterior",
+      "rol": "la compuerta",
+      "pieza": "asta",
+      "base": "asta",
+      "estado": [
+        { "id": "d1", "texto": "Recibe la descarga de las fibras Aδ y C: glutamato y sustancia P.[^1]" },
+        { "id": "d2", "texto": "Sus neuronas de proyección disparan hacia el tálamo y el tronco: el mensaje sube. La lámina I manda sobre todo neuronas específicas del dolor; la lámina II, neuronas de rango amplio que también oyen tacto y calor.[^2][^1]" },
+        { "id": "d3", "texto": "Sus interneuronas disparan la retirada: la mano se aparta antes de que el mensaje llegue a la corteza.[^9]" }
+      ],
+      "letreros": [ { "pieza": "asta", "texto": "aquí se decide cuánto pasa" } ],
+      "pie": "Primero sola: la base con lo que le llegó. Todo lo que venga después cambiará cuánto deja pasar."
+    },
+    {
+      "id": "via_retirada",
+      "tipo": "via",
+      "titulo": "La retirada",
+      "rol": "el camino más corto",
+      "piezas": ["asta"],
+      "vias": ["asta_musculo"],
+      "lineas": [
+        { "texto": "Las fibras del dolor excitan interneuronas que excitan a las [[motoneurona|motoneuronas]] de los flexores del brazo y, a la vez, a otras que frenan a las de los extensores: el brazo se recoge.[^9]", "sinapsis": { "de": ["asta"], "a": ["musculo"], "verbo": "excita", "etiqueta": "interneurona → motoneurona · excita" } },
+        "Otra rama cruza la línea media y excita a los extensores del otro lado para que no pierdas el equilibrio: la extensión cruzada.[^9]",
+        "Todo ocurre dentro de la [[medula_espinal|médula]], sin esperar al cerebro. Es un [[reflejo]]: por eso la mano se aparta antes de doler.[^9][^5]"
+      ],
+      "llano": "Dolor y retirada salen de la misma primera sinapsis, pero la retirada tiene el camino más corto: dos o tres enlaces y ya está en el músculo.",
+      "fuera": "El reflejo de estiramiento y el ajuste de la postura, que participan en sostener el brazo mientras se recoge; aquí seguimos solo la retirada.[^9]",
+      "pie": "Asta posterior → motoneurona → músculo: el primer momento de la escena."
+    },
+    {
+      "id": "via_sube",
+      "tipo": "via",
+      "titulo": "Hacia arriba: cruza y sube",
+      "rol": "dos vías, una nueva y una antigua",
+      "piezas": ["asta"],
+      "vias": ["asta_talamo", "asta_tronco"],
+      "lineas": [
+        { "texto": "Los axones de las neuronas de proyección cruzan al otro lado por la comisura blanca anterior, en el mismo nivel donde entró la señal, y suben por el cuadrante anterolateral: es el haz espinotalámico.[^2][^5]", "sinapsis": { "de": ["asta"], "a": ["talamo"], "verbo": "excita", "etiqueta": "espinotalámico · excita" } },
+        { "texto": "La **vía nueva**, desde la lámina I, va derecha al tálamo lateral (núcleo ventral posterolateral). La **vía antigua**, desde las láminas más profundas, suelta ramas a la [[formacion_reticular|formación reticular]] y a la sustancia gris periacueductal del [[mesencefalo]], y acaba en los núcleos intralaminares del tálamo; parte de sus fibras no cruzan.[^2]", "sinapsis": { "de": ["asta"], "a": ["tronco"], "verbo": "excita", "etiqueta": "ramas al tronco · excita" } },
+        "Por eso una hemisección de la médula quita el dolor y la temperatura del lado **contrario** y el tacto fino del **mismo** lado: el tacto sube sin cruzar y solo cruza en el bulbo.[^6][^3]"
+      ],
+      "llano": "El dedo derecho duele en el hemisferio izquierdo: la señal cruzó nada más entrar en la médula, no en el cerebro.",
+      "fuera": "La vía del trigémino, que lleva el dolor de la cara al mismo tálamo por su propio núcleo del tronco; y la vía multisináptica más antigua (arquiespinotalámica), que la fuente describe aparte y que alimenta las reacciones viscerales y emocionales.[^5][^2]",
+      "pie": "Asta posterior → tálamo y tronco: el mensaje sube por dos caminos."
+    },
+    {
+      "id": "talamo",
+      "tipo": "estructura",
+      "titulo": "Tálamo",
+      "rol": "dos relevos",
+      "pieza": "talamo",
+      "lineas": [
+        "Relevo obligado: casi toda la información sensitiva pasa por él antes de la corteza.[^5]",
+        "El **núcleo ventral posterolateral** recibe la vía nueva, ordenada por partes del cuerpo, y la manda a la corteza somatosensitiva: de aquí saldrá el «dónde» y el «cuánto».[^2][^3]",
+        "Los **núcleos intralaminares** reciben la vía antigua, sin mapa fino, y proyectan de forma amplia, también al cíngulo y a la ínsula: de aquí saldrá la alarma difusa, lo desagradable.[^2]"
+      ],
+      "letreros": [ { "pieza": "talamo", "texto": "la reparte: dónde / cuánto molesta" } ],
+      "pie": "El tálamo no decide: reparte, y esta vez reparte en dos."
+    },
+    {
+      "id": "via_corteza",
+      "tipo": "via",
+      "titulo": "Del tálamo a la corteza",
+      "rol": "dos destinos",
+      "piezas": ["talamo"],
+      "vias": ["talamo_s1", "talamo_cingulo"],
+      "lineas": [
+        { "texto": "Del ventral posterolateral a la circunvolución poscentral, la corteza somatosensitiva primaria (S1).[^2][^5]", "sinapsis": { "de": ["talamo"], "a": ["s1"], "verbo": "excita", "etiqueta": "VPL → S1 · excita" } },
+        { "texto": "De los intralaminares al cíngulo anterior y a la ínsula, además de a una segunda área somatosensitiva.[^2]", "sinapsis": { "de": ["talamo"], "a": ["cingulo"], "verbo": "excita", "etiqueta": "intralaminares → cíngulo, ínsula · excita" } }
+      ],
+      "fuera": "Las fuentes no nombran el [[neurotransmisor]] de estas conexiones; el dibujo las marca solo como excitadoras.[^2]",
+      "pie": "Una señal, dos cortezas: la que mide y la que sufre."
+    },
+    {
+      "id": "s1",
+      "tipo": "estructura",
+      "titulo": "Corteza somatosensitiva",
+      "rol": "dónde y cuánto",
+      "pieza": "s1",
+      "lineas": [
+        "En la circunvolución poscentral del [[lobulo_parietal|lóbulo parietal]] el cuerpo está dibujado como un [[homunculo|homúnculo]]: los dedos ocupan mucho espacio, por eso sabes exactamente qué yema se quemó.[^5]",
+        "Da la parte sensorial-discriminativa del dolor: dónde, cuánto y de qué tipo.[^2][^1]",
+        "La conciencia del dolor empieza aquí: es donde el estímulo se procesa y se percibe.[^5]"
+      ],
+      "letreros": [ { "pieza": "s1", "texto": "índice derecho, la yema" } ],
+      "pie": "Nueva estructura: el mapa."
+    },
+    {
+      "id": "cingulo",
+      "tipo": "estructura",
+      "titulo": "Cíngulo anterior e ínsula",
+      "rol": "lo desagradable",
+      "pieza": "cingulo",
+      "mantener": ["s1"],
+      "lineas": [
+        "El dolor es a la vez una sensación y una emoción: «una experiencia desagradable con componentes físicos y psicológicos».[^7][^1]",
+        "Las dos se pueden separar. Con sugestión hipnótica que cambia cuánto *molesta* un estímulo caliente sin cambiar cuánto *duele*, cambia la actividad del cíngulo anterior y no la de S1.[^16]",
+        "La [[insula|ínsula]] recibe de los intralaminares y participa en la nocicepción y en la respuesta del cuerpo al dolor.[^2]"
+      ],
+      "letreros": [ { "pieza": "cingulo", "texto": "¡insoportable!" } ],
+      "llano": "S1 dice «la yema del índice, mucho»; el cíngulo dice «esto es horrible». Son dos piezas, y por eso se pueden cambiar por separado.",
+      "fuera": "La [[amigdala|amígdala]] y el [[hipotalamo]] reciben también de la vía antigua y producen el miedo al dolor y la respuesta autónoma (pulso, sudor, erizamiento); participan, pero son el recorrido del miedo.[^2]",
+      "pie": "Tercer momento de la escena: dónde, y qué insoportable."
+    },
+    {
+      "id": "tacto",
+      "tipo": "estructura",
+      "titulo": "Frotarse: la fibra del tacto",
+      "rol": "la compuerta de abajo",
+      "pieza": "tacto",
+      "base": "asta",
+      "vias": ["tacto_asta"],
+      "lineas": [
+        "Frotarse el dedo activa fibras gruesas del tacto (Aβ), que entran por la misma raíz y suben por el cordón posterior; pero antes sueltan ramas en el asta posterior.[^3][^10]",
+        "Melzack y Wall (1965) propusieron que en el asta posterior hay una **compuerta**: las fibras gruesas la cierran y las finas la abren. La actividad de las gruesas frena la transmisión del dolor a través de interneuronas.[^10]",
+        "El mismo modelo preveía ya que el cerebro puede cerrar la compuerta desde arriba. Esa es la siguiente parada.[^10]"
+      ],
+      "efecto": [
+        { "id": "d2", "texto": "Dispara menos: las fibras del tacto encienden interneuronas que frenan a la neurona de proyección. Misma quemadura, menos mensaje.[^10]" }
+      ],
+      "mecanismo": {
+        "ancho": 520, "alto": 130,
+        "nodos": [
+          { "id": "ab", "nombre": "Fibra Aβ", "sub": "tacto: frotarse", "x": 70, "y": 30, "color": "turquesa" },
+          { "id": "c", "nombre": "Fibra C", "sub": "dolor", "x": 70, "y": 105, "color": "gris" },
+          { "id": "in", "nombre": "Interneurona", "sub": "el freno", "letrero": "se enciende", "x": 260, "y": 30, "color": "inhibe" },
+          { "id": "pr", "nombre": "Proyección", "sub": "sube al tálamo", "letrero": "dispara menos", "x": 440, "y": 70, "color": "carmin" }
+        ],
+        "aristas": [
+          { "de": "ab", "a": "in", "verbo": "excita", "etiqueta": "excita" },
+          { "de": "c", "a": "pr", "verbo": "excita", "etiqueta": "glutamato · excita", "silenciosa": true },
+          { "de": "in", "a": "pr", "verbo": "inhibe", "etiqueta": "frena" }
+        ]
+      },
+      "llano": "Excitar a un freno, frena: el tacto no quita la quemadura; baja el volumen de la neurona que la transmite.",
+      "fuera": "El circuito exacto de interneuronas que la teoría de 1965 proponía se ha seguido revisando; este recorrido se queda con lo que se mantiene y se puede comprobar: en la médula, el tacto frena al dolor.[^10]",
+      "pie": "Primer cambio en la base: la compuerta se cierra desde la piel."
+    },
+    {
+      "id": "via_freno",
+      "tipo": "via",
+      "titulo": "El freno de arriba",
+      "rol": "de la corteza al tronco, y del tronco a la médula",
+      "piezas": ["cingulo", "tronco"],
+      "vias": ["cingulo_tronco", "tronco_asta"],
+      "lineas": [
+        { "texto": "La corteza (cíngulo, prefrontal), la amígdala y el hipotálamo proyectan a la **sustancia gris periacueductal** del mesencéfalo.[^12]", "sinapsis": { "de": ["cingulo"], "a": ["tronco"], "verbo": "excita", "etiqueta": "enciende el freno" } },
+        { "texto": "La sustancia gris periacueductal actúa a través del **bulbo rostral ventromedial**, en el [[bulbo_raquideo|bulbo]], cuyas neuronas bajan por el cordón dorsolateral hasta el asta posterior y frenan allí la transmisión del dolor.[^12]", "sinapsis": { "de": ["tronco"], "a": ["asta"], "verbo": "inhibe", "etiqueta": "bulbo → asta · frena" } },
+        "El circuito usa opioides propios del cerebro en sus tres pisos, mesencéfalo, bulbo y médula, y es donde actúa la morfina.[^12][^13]"
+      ],
+      "llano": "El cerebro puede bajar el volumen de la médula desde arriba: no borra la quemadura, decide cuánto de ella llega.",
+      "fuera": "Los neurotransmisores de la bajada (serotonina y noradrenalina) y la identidad exacta de las neuronas del bulbo; las fuentes abiertas de este recorrido no los detallan y el dibujo marca la vía solo como freno.[^12]",
+      "pie": "Cíngulo → sustancia gris periacueductal → bulbo → asta posterior."
+    },
+    {
+      "id": "tronco",
+      "tipo": "estructura",
+      "titulo": "Tronco encefálico",
+      "rol": "el freno de arriba",
+      "pieza": "tronco",
+      "base": "asta",
+      "mantener": ["cingulo"],
+      "lineas": [
+        "Estimular con electrodos la sustancia gris periacueductal en personas con dolor crónico alivia el dolor, y la naloxona, que bloquea los receptores de opioides, lo revierte: el freno funciona con opioides propios.[^11]",
+        "Esos opioides propios son las encefalinas y sus parientes: péptidos del cerebro con acción de opiáceo, identificados en 1975.[^13]",
+        "**Cuándo se enciende.** Con miedo y estrés: Beecher describió soldados heridos de gravedad en la Segunda Guerra Mundial que no pedían analgésico, cuando los civiles con heridas parecidas sí lo hacían.[^15] Con la expectativa de alivio: la analgesia de un placebo desaparece si se da naloxona, luego usa este mismo freno.[^14]",
+        "Por eso el dolor depende del estado: la misma quemadura duele distinto según lo que el cerebro espera y teme.[^12]"
+      ],
+      "efecto": [
+        { "id": "d2", "texto": "Frenada desde arriba: con la sustancia gris periacueductal activa, la misma entrada produce mucha menos salida. Con la alarma de incendios, el dedo deja de doler un rato.[^11][^12]" }
+      ],
+      "letreros": [ { "pieza": "tronco", "texto": "ahora no: hay un incendio" } ],
+      "llano": "Un placebo no engaña al dedo: enciende un freno real, con opioides reales, que baja el volumen en la médula.",
+      "fuera": "El bulbo rostral ventromedial también puede *subir* el volumen del dolor (sus células «on»); el mismo centro frena o facilita según el estado. Aquí seguimos solo el freno.[^12]",
+      "pie": "Segundo cambio en la base: la compuerta se cierra desde arriba."
+    },
+    {
+      "id": "asta_otra_vez",
+      "tipo": "estructura",
+      "titulo": "Asta posterior, otra vez",
+      "rol": "aprende a doler",
+      "pieza": "asta",
+      "base": "asta",
+      "mantener": ["piel"],
+      "lineas": [
+        "Si las fibras C siguen descargando, el glutamato actúa sobre receptores NMDA de la neurona del asta y la vuelve hiperexcitable: es la **sensibilización central**, también llamada «wind-up».[^2]",
+        "Woolf (1983) mostró que parte de la hipersensibilidad que sigue a una lesión nace en la médula, no en la piel: la neurona de proyección responde más a la misma entrada.[^17]",
+        "Resultado: estímulos que antes no dolían ahora duelen (alodinia); el roce de la manga pasa por una compuerta que quedó abierta de más.[^1][^2]",
+        "A esto se suma la sensibilización periférica de la segunda parada: la piel roja y caliente alrededor de la quemadura tiene el umbral bajo.[^1]"
+      ],
+      "efecto": [
+        { "id": "d2", "texto": "Dispara más con la misma entrada: hasta el roce de la manga duele (alodinia).[^2][^17]" }
+      ],
+      "nuevas": [
+        { "id": "d4", "texto": "Y recibe más de la piel: la zona roja alrededor tiene el umbral bajo (hiperalgesia).[^1]" }
+      ],
+      "letreros": [ { "pieza": "asta", "texto": "volumen alto durante horas" } ],
+      "llano": "La médula no es un cable: sube o baja su propio volumen. Después de una quemadura queda alto un rato, y por eso duele lo que no debería doler.",
+      "fuera": "Los cambios de largo plazo del dolor crónico (fibromialgia, dolor neuropático establecido), que la fuente describe aparte; este recorrido se queda en las horas que siguen a la quemadura.[^2]",
+      "pie": "Última parada: el estado completo del asta posterior, con sus dos frenos y su volumen alto."
+    }
+  ],
+  "caso": {
+    "titulo": "Familias que no sienten dolor",
+    "subtitulo": "norte de Pakistán, 2006",
+    "parrafos": [
+      "Tres familias emparentadas del norte de Pakistán tenían miembros que nunca habían sentido dolor y que, por lo demás, estaban sanos.[^18]",
+      "El rasgo se heredaba de forma recesiva y se localizó en el gen *SCN9A*, que codifica el canal de sodio Nav1.7, muy abundante en las neuronas nociceptivas. Cada afectado tenía una mutación que trunca el canal; en el laboratorio, los canales mutados no conducían corriente.[^18]",
+      "Las personas con insensibilidad congénita al dolor distinguen temperatura y presión, pero no experimentan dolor; sufren lesiones graves desde la infancia, como morderse repetidamente, y viven menos.[^7]"
+    ],
+    "pregunta": "¿Qué pieza del tren falta en estas familias? ¿Por qué sienten el tacto y la temperatura, y qué dice eso sobre dónde está el fallo?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "El fallo está en la primera pieza. Sin Nav1.7, la terminación libre no consigue disparar; todo el resto del tren, asta, tálamo, cortezas y frenos, está intacto pero nunca recibe la señal. El tacto viaja por otras fibras con otros canales, y por eso se conserva.[^18][^7]",
+        "Los autores concluyeron que *SCN9A* es esencial e insustituible para sentir dolor en humanos, y lo propusieron como diana para analgésicos nuevos: bloquear un solo canal en la periferia, sin tocar el cerebro.[^18]",
+        "Y el caso enseña para qué sirve el dolor: quien no lo siente no se protege. El dolor es un sistema de alarma, no un defecto.[^7]"
+      ]
+    },
+    "apagar": ["piel"]
+  },
+  "si_falla": {
+    "titulo": "Cuando el sistema no vuelve a su sitio",
+    "subtitulo": "dolor neuropático, referido y fantasma",
+    "parrafos": [
+      "**Dolor neuropático.** Un nervio dañado dispara por su cuenta y mantiene activas las fibras y las neuronas del asta; las señales que llegan al cerebro se exageran.[^2][^7]",
+      "**Dolor referido.** Las fibras de las vísceras y las de la piel convergen en las mismas neuronas del asta posterior, y el cerebro atribuye la señal a la piel: por eso el infarto se siente en el pecho, el hombro y el brazo izquierdos.[^2]",
+      "**Dolor fantasma.** Dolor sin señal de nociceptores: puede nacer en el muñón (neuromas), en neuronas medulares hiperactivas, en neuronas del tálamo que disparan en ráfagas o en la corteza somatosensitiva.[^2]",
+      "**Lo que sí ayuda** se entiende con el mismo tren: la aspirina actúa en la primera parada, la morfina en los tres pisos del freno de arriba, frotarse o la estimulación eléctrica en la compuerta de abajo.[^1][^12][^10]"
+    ],
+    "sintomas": [
+      { "texto": "El roce de la ropa duele", "pieza": "asta", "etiqueta": "sensibilización central" },
+      { "texto": "La piel alrededor de la herida está roja y duele más", "pieza": "piel", "etiqueta": "sensibilización periférica" },
+      { "texto": "Duele un pie que ya no está", "pieza": "talamo", "etiqueta": "fantasma: tálamo en ráfagas" },
+      { "texto": "El infarto se siente en el brazo izquierdo", "pieza": "asta", "etiqueta": "convergencia víscera-piel" },
+      { "texto": "Tras una hemisección medular, pierde el dolor del lado contrario", "pieza": "asta", "etiqueta": "cruce al entrar" },
+      { "texto": "La morfina alivia, y la naloxona lo deshace", "pieza": "tronco", "etiqueta": "opioides en el freno de arriba" },
+      { "texto": "Un placebo alivia de verdad", "pieza": "tronco", "etiqueta": "expectativa → freno descendente" }
+    ],
+    "nota": "Síntomas tomados de Neuroscience Online (capítulos 6 y 7 de la sección 2), OpenStax §16.4 y los artículos citados; la asignación a piezas es la lectura didáctica de este recorrido.[^1][^2][^6][^11][^14]",
+    "fuera": "Los tratamientos (antiinflamatorios, opioides, anticonvulsivantes, estimulación) salvo lo que ilustra el circuito, y el dolor crónico de larga evolución, que necesita su propio recorrido.[^2][^7]"
+  },
+  "vuelta": {
+    "titulo": "Los mismos seis momentos, ahora con nombre",
+    "texto": "El dolor no es un cable del dedo al cerebro. Es una compuerta en la médula con dos frenos, uno desde la piel y otro desde arriba, y un volumen que sube y baja. Entender el dolor es saber quién tiene la mano en ese volumen en cada momento.",
+    "pregunta": "Una persona con dolor crónico dice que le duele menos cuando está con amigos y más cuando está sola y asustada. ¿Qué piezas del tren explican la diferencia, sin que cambie nada en la herida?",
+    "momentos": [
+      { "texto": "La mano se retira antes de que duela.", "pieza": "asta", "etiqueta": "asta posterior → interneuronas → motoneurona (reflejo)" },
+      { "texto": "Un pinchazo agudo y luego un ardor sordo.", "pieza": "piel", "etiqueta": "fibras Aδ (rápidas) y C (lentas)" },
+      { "texto": "Sabes exactamente dónde, y es insoportable.", "pieza": "s1", "etiqueta": "VPL → S1 (dónde) · intralaminares → cíngulo (qué horrible)" },
+      { "texto": "Frotarse alivia.", "pieza": "tacto", "etiqueta": "Aβ → interneurona → frena la proyección (compuerta)" },
+      { "texto": "Hasta el roce de la manga duele.", "pieza": "asta", "etiqueta": "sensibilización central (NMDA) y periférica" },
+      { "texto": "Con la alarma de incendios, el dolor desaparece un rato.", "pieza": "tronco", "etiqueta": "cíngulo → sustancia gris periacueductal → bulbo → asta (opioides)" }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Por qué la mano se aparta de la sartén antes de que sientas dolor?",
+      "pieza": "asta",
+      "opciones": [
+        { "texto": "Porque la retirada se cierra en la médula, con dos o tres enlaces, mientras el mensaje del dolor todavía sube al tálamo y a la corteza.", "correcta": true, "porque": "Es el reflejo flexor: fibras del dolor → interneuronas → motoneuronas, sin pasar por el cerebro.[^9]" },
+        { "texto": "Porque la corteza motora recibe la señal antes que la somatosensitiva.", "correcta": false, "porque": "La corteza no interviene en la retirada; cuando se entera, la mano ya se movió.[^9]" },
+        { "texto": "Porque las fibras C son las más rápidas del cuerpo.", "correcta": false, "porque": "Las C son las más lentas (0,5–2 m/s); dan el segundo dolor, el ardor sordo.[^1]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Un pinchazo agudo y, medio segundo después, un ardor sordo. ¿Por qué dos dolores?",
+      "pieza": "piel",
+      "opciones": [
+        { "texto": "Porque dos fibras llevan la señal a distinta velocidad: las Aδ, con mielina, llegan primero; las C, sin mielina, después.", "correcta": true, "porque": "Aδ: 5–40 m/s, dolor agudo y localizado. C: 0,5–2 m/s, dolor sordo y difuso.[^1]" },
+        { "texto": "Porque el tálamo retiene la señal medio segundo antes de pasarla a la corteza.", "correcta": false, "porque": "El tálamo reparte la señal, no la retiene; el desfase ya viene de la periferia.[^1][^2]" },
+        { "texto": "Porque el segundo dolor es el reflejo de retirada que llega a la conciencia.", "correcta": false, "porque": "El reflejo es motor y no se siente; el ardor sordo es la llegada de las fibras C.[^9][^1]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Una lesión corta la mitad derecha de la médula a la altura del ombligo. En la pierna izquierda, ¿qué se pierde?",
+      "pieza": "asta",
+      "opciones": [
+        { "texto": "El dolor y la temperatura, porque esas fibras cruzaron al lado derecho nada más entrar; el tacto fino se conserva porque sube sin cruzar.", "correcta": true, "porque": "El espinotalámico cruza al nivel de entrada; el cordón posterior cruza en el bulbo.[^6][^5]" },
+        { "texto": "El tacto fino y la propiocepción, porque cruzan al entrar.", "correcta": false, "porque": "Al revés: el tacto fino sube por el mismo lado y se pierde en la pierna derecha.[^6]" },
+        { "texto": "Nada: una hemisección solo afecta al lado lesionado.", "correcta": false, "porque": "La hemisección separa los dos sistemas: dolor del lado contrario, tacto fino del mismo lado.[^6]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Frotarse el dedo alivia. ¿Cuál es la explicación que usa el tren?",
+      "pieza": "tacto",
+      "opciones": [
+        { "texto": "Las fibras gruesas del tacto excitan interneuronas del asta posterior que frenan a la neurona que transmite el dolor.", "correcta": true, "porque": "Es la compuerta de Melzack y Wall: excitar a un freno, frena.[^10]" },
+        { "texto": "El tacto distrae a la corteza, que deja de prestar atención al dolor.", "correcta": false, "porque": "La atención puede actuar por el freno descendente, pero la compuerta de frotarse está en la médula, no en la corteza.[^10][^12]" },
+        { "texto": "Frotar enfría la piel y los nociceptores dejan de disparar.", "correcta": false, "porque": "El frío puede ayudar por su cuenta, pero frotar sin enfriar también alivia: el mecanismo es medular.[^10]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "La analgesia de un placebo desaparece si se inyecta naloxona. ¿Qué nos dice eso?",
+      "pieza": "tronco",
+      "opciones": [
+        { "texto": "Que el alivio del placebo es real y usa el freno descendente con opioides propios, el mismo que bloquea la naloxona.", "correcta": true, "porque": "Levine, Gordon y Fields (1978) lo mostraron en dolor dental; la estimulación de la sustancia gris periacueductal también se revierte con naloxona.[^14][^11]" },
+        { "texto": "Que el placebo nunca alivió nada y los pacientes mentían.", "correcta": false, "porque": "Si fuera invención, la naloxona no cambiaría nada; que lo anule prueba un mecanismo químico.[^14]" },
+        { "texto": "Que la naloxona es un analgésico más potente que el placebo.", "correcta": false, "porque": "La naloxona bloquea los opioides; quita analgesia, no la da.[^14]" }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Con hipnosis se puede hacer que un estímulo caliente moleste menos sin que duela menos, o al revés. ¿Qué dice eso sobre S1 y el cíngulo anterior, y qué pieza del tálamo alimenta a cada uno?",
+      "respuesta": "Que la intensidad y lo desagradable son dos componentes con piezas distintas: cambiar lo desagradable cambió la actividad del cíngulo anterior y no la de S1.[^16] S1 recibe la vía nueva por el núcleo ventral posterolateral, con mapa del cuerpo; el cíngulo y la ínsula reciben la vía antigua por los intralaminares, sin mapa fino.[^2] Por eso se puede sufrir menos sin sentir menos, y es lo que buscan muchas terapias del dolor crónico.[^7]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Las familias sin Nav1.7 no sienten dolor pero sí tacto y temperatura. ¿Por qué un analgésico que bloquee ese canal podría ser mejor que la morfina, y qué no podría hacer?",
+      "respuesta": "Nav1.7 es esencial para que la terminación nociceptiva dispare, y abunda en esas neuronas y no en las del tacto; bloquearlo apagaría la primera parada sin tocar el cerebro, y por tanto sin la sedación ni la dependencia de los opioides, que actúan en el freno de arriba.[^18][^12] Pero no serviría para el dolor que nace más arriba: el neuropático central, el fantasma del tálamo o la sensibilización central ya establecida, porque ahí la señal no viene de la terminación.[^2]"
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Dafny N. Pain Principles. En: Byrne JH (ed.). Neuroscience Online, sección 2, capítulo 6. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§6.1 a 6.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter06.html"
+    },
+    {
+      "obra": "Dafny N. Pain Tracts and Sources. En: Byrne JH (ed.). Neuroscience Online, sección 2, capítulo 7. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§7.1 a 7.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter07.html"
+    },
+    {
+      "obra": "Dougherty P, Tsuchitani C. Somatosensory Processes. En: Byrne JH (ed.). Neuroscience Online, sección 2, capítulo 5. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§5.1, 5.2, 5.6, 5.7 y 5.13",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter05.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §14.1 Sensory Perception",
+      "paginas": "apartados Sensory Receptors y Somatosensation; tabla 14.1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §14.2 Central Processing",
+      "paginas": "apartados Sensory Pathways y Spinal Cord and Brainstem; figura 14.11",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.4 The Sensory and Motor Exams",
+      "paginas": "apartado Sensory Exam",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §5.5 The Other Senses",
+      "paginas": "apartado Pain Perception",
+      "url": "https://openstax.org/books/psychology-2e/pages/5-5-the-other-senses"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §12.5 Communication Between Neurons",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+      "obra": "Knierim J. Spinal Reflexes and Descending Motor Pathways. En: Byrne JH (ed.). Neuroscience Online, sección 3, capítulo 2. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§2.1 (reflejo flexor y extensión cruzada)",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter02.html"
+    },
+    {
+      "obra": "Melzack R, Wall PD. Pain mechanisms: a new theory. Science",
+      "edicion": "1965; 150(3699)",
+      "paginas": "971–979",
+      "doi": "10.1126/science.150.3699.971"
+    },
+    {
+      "obra": "Hosobuchi Y, Adams JE, Linchitz R. Pain relief by electrical stimulation of the central gray matter in humans and its reversal by naloxone. Science",
+      "edicion": "1977; 197(4299)",
+      "paginas": "183–186",
+      "doi": "10.1126/science.301658"
+    },
+    {
+      "obra": "Fields H. State-dependent opioid control of pain. Nature Reviews Neuroscience",
+      "edicion": "2004; 5(7)",
+      "paginas": "565–575",
+      "doi": "10.1038/nrn1431"
+    },
+    {
+      "obra": "Hughes J, Smith TW, Kosterlitz HW, Fothergill LA, Morgan BA, Morris HR. Identification of two related pentapeptides from the brain with potent opiate agonist activity. Nature",
+      "edicion": "1975; 258(5536)",
+      "paginas": "577–579",
+      "doi": "10.1038/258577a0"
+    },
+    {
+      "obra": "Levine JD, Gordon NC, Fields HL. The mechanism of placebo analgesia. The Lancet",
+      "edicion": "1978; 312(8091)",
+      "paginas": "654–657",
+      "doi": "10.1016/S0140-6736(78)91016-2"
+    },
+    {
+      "obra": "Beecher HK. Pain in men wounded in battle. Annals of Surgery",
+      "edicion": "1946; 123(1)",
+      "paginas": "96–105",
+      "doi": "10.1097/00000658-194601000-00008"
+    },
+    {
+      "obra": "Rainville P, Duncan GH, Price DD, Carrier B, Bushnell MC. Pain affect encoded in human anterior cingulate but not somatosensory cortex. Science",
+      "edicion": "1997; 277(5328)",
+      "paginas": "968–971",
+      "doi": "10.1126/science.277.5328.968"
+    },
+    {
+      "obra": "Woolf CJ. Evidence for a central component of post-injury pain hypersensitivity. Nature",
+      "edicion": "1983; 306(5944)",
+      "paginas": "686–688",
+      "doi": "10.1038/306686a0"
+    },
+    {
+      "obra": "Cox JJ, Reimann F, Nicholas AK, et al. An SCN9A channelopathy causes congenital inability to experience pain. Nature",
+      "edicion": "2006; 444(7121)",
+      "paginas": "894–898",
+      "doi": "10.1038/nature05413"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador"
+}
