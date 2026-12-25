@@ -1,0 +1,557 @@
+{
+  "id": "como_se_mueve_una_mano",
+  "tipo": "recorrido",
+  "nombre": "Cómo se mueve una mano",
+  "termino_latin": "",
+  "sinonimos": ["control del movimiento voluntario", "ganglios basales y cerebelo"],
+  "nivel_detalle": "N3",
+  "resumen": [
+    "Un gesto de todos los días, alcanzar una taza, sirve para seguir el circuito del movimiento voluntario: la corteza planea y ordena, los [[ganglios_basales|ganglios basales]] deciden si la orden sale, el [[talamo|tálamo]] la empuja a la [[corteza_cerebral|corteza motora]], la [[medula_espinal|médula]] la ejecuta y el [[cerebelo]] la compara con lo que pasó de verdad y la corrige.[^1][^2][^3] El tren para en cada pieza y muestra, con el mismo dibujo de siempre, quién excita, quién frena y quién modula a quién.[^7]",
+    "Está pensado para estudiantes sin formación previa en neurociencia: cada estructura enlaza a su ficha del atlas, y los dos fallos clásicos del sistema, la enfermedad de Parkinson y la lesión del cerebelo, se usan al final para comprobar que el circuito se entendió.[^1][^2][^6]"
+  ],
+  "escena": {
+    "titulo": "Una taza de café sobre la mesa",
+    "texto": "Estás leyendo y, sin dejar de leer, alargas la mano hacia la taza. Los dedos se cierran en el asa; la levantas. Pesa más de lo que esperabas, está llena, y el brazo se hunde un instante antes de recuperarse. A la segunda vez que la levantas ya no se hunde. Mientras tanto, la otra mano sigue quieta sobre el libro.",
+    "pregunta": "¿Quién decidió cuánta fuerza hacer? ¿Y quién se dio cuenta de que no bastaba?",
+    "momentos": [
+      { "texto": "Decides tomar la taza y la mano arranca, sin que pienses en ningún músculo.", "pista": "arranca sin pensar en músculos" },
+      { "texto": "El brazo va derecho al asa, aunque sigues mirando el libro.", "pista": "derecho al asa" },
+      { "texto": "La taza pesa más de lo esperado: el brazo se hunde y se corrige en un instante.", "pista": "se hunde y se corrige" },
+      { "texto": "A la segunda vez, la orden ya sale bien desde el principio.", "pista": "la segunda vez sale bien" },
+      { "texto": "La otra mano no se mueve: no se mueve lo que no quieres mover.", "pista": "la otra mano quieta" }
+    ],
+    "nota": "Cinco momentos. El tren los recorre en orden y al final volvemos a ellos con el nombre de cada pieza."
+  },
+  "fundamentos": {
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Las piezas del circuito se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^7]",
+    "verbos": [
+      { "verbo": "excita", "titulo": "Empuja a la neurona a disparar", "etiqueta": "glutamato", "texto": "El glutamato acerca a la neurona receptora a su umbral de disparo (potencial postsináptico excitatorio).[^7]" },
+      { "verbo": "inhibe", "titulo": "La aleja de disparar", "etiqueta": "GABA", "texto": "El GABA la aleja del umbral (potencial postsináptico inhibitorio); si llegan varias señales a la vez, se suman.[^7]" },
+      { "verbo": "modula", "titulo": "Cambia cuánto responde", "etiqueta": "dopamina", "texto": "No decide por sí sola si la neurona dispara: sube o baja cuánto responde a lo demás. En este recorrido lo hace la [[dopamina]] sobre el estriado: a unas neuronas las acerca al umbral y a otras las aleja.[^1] Es la definición de trabajo de este recorrido, no un término de las fuentes." }
+    ],
+    "regla": {
+      "titulo": "La regla que evita confusiones",
+      "texto": "Excitar e inhibir dicen qué le pasa a la *neurona siguiente*, no al movimiento. Para saber qué le pasa al movimiento hay que leer la cadena hasta el final. **Frenar a un freno, suelta. Excitar a un freno, frena.** En los ganglios basales casi todo son frenos encadenados, así que esta regla se usa en cada parada.[^1][^5]",
+      "mecanismo": {
+        "ancho": 460, "alto": 70,
+        "nodos": [
+          { "id": "a", "nombre": "Estriado", "sub": "neurona GABA", "x": 60, "y": 35, "color": "carmin" },
+          { "id": "f", "nombre": "Freno", "sub": "pálido interno, GABA", "letrero": "el freno se apaga", "x": 230, "y": 35, "color": "inhibe" },
+          { "id": "s", "nombre": "Tálamo", "sub": "queda libre", "letrero": "la salida se enciende", "x": 400, "y": 35, "color": "ocre" }
+        ],
+        "aristas": [
+          { "de": "a", "a": "f", "verbo": "inhibe", "etiqueta": "frena al freno" },
+          { "de": "f", "a": "s", "verbo": "inhibe", "etiqueta": "frena (menos)" }
+        ]
+      }
+    },
+    "nota": "Una sustancia no es «buena» ni «mala»: el GABA que frena al tálamo en los ganglios basales es el mismo con el que la [[celula_de_purkinje|célula de Purkinje]] frena a los núcleos del cerebelo. Lo que importa es quién habla con quién.[^1][^2]",
+    "fuera": "Acetilcolina, serotonina y otros moduladores también actúan sobre el estriado y la corteza, pero no hacen falta para seguir el mecanismo de este recorrido. La acetilcolina del propio estriado participa en el equilibrio con la dopamina y en el Parkinson; queda fuera porque las fuentes abiertas de este recorrido no la describen con el detalle necesario para dibujarla."
+  },
+  "diagrama": {
+    "ancho": 580,
+    "alto": 420,
+    "piezas": [
+      { "id": "plan", "nombre": "Corteza premotora", "rol": "el plan", "ficha": "lobulo_frontal", "color": "verde", "x": 100, "y": 60 },
+      { "id": "motora", "nombre": "Corteza motora", "rol": "la orden", "ficha": "corteza_cerebral", "color": "violeta", "x": 290, "y": 60, "principal": true },
+      { "id": "medula", "nombre": "Médula espinal", "rol": "la motoneurona", "ficha": "medula_espinal", "color": "pizarra", "x": 480, "y": 60 },
+      { "id": "ganglios", "nombre": "Ganglios basales", "rol": "la puerta", "ficha": "ganglios_basales", "color": "carmin", "x": 100, "y": 210 },
+      { "id": "talamo", "nombre": "Tálamo", "rol": "el relevo", "ficha": "talamo", "color": "ocre", "x": 290, "y": 210 },
+      { "id": "mano", "nombre": "Mano", "rol": "músculo y taza", "color": "gris", "x": 480, "y": 210 },
+      { "id": "nigra", "nombre": "Sustancia negra", "rol": "la dopamina", "ficha": "sustancia_negra", "color": "teja", "x": 100, "y": 360 },
+      { "id": "puente", "nombre": "Puente y oliva", "rol": "relevo al cerebelo", "ficha": "puente", "color": "turquesa", "x": 290, "y": 360 },
+      { "id": "cerebelo", "nombre": "Cerebelo", "rol": "el corrector", "ficha": "cerebelo", "color": "azul", "x": 480, "y": 360 }
+    ],
+    "vias": [
+      { "id": "plan_motora", "de": "plan", "a": "motora", "verbo": "excita", "etiqueta": "el plan" },
+      { "id": "plan_ganglios", "de": "plan", "a": "ganglios", "verbo": "excita", "etiqueta": "copia" },
+      { "id": "nigra_ganglios", "de": "nigra", "a": "ganglios", "verbo": "modula", "etiqueta": "dopamina" },
+      { "id": "ganglios_talamo", "de": "ganglios", "a": "talamo", "verbo": "inhibe", "etiqueta": "freno tónico" },
+      { "id": "talamo_motora", "de": "talamo", "a": "motora", "verbo": "excita" },
+      { "id": "motora_medula", "de": "motora", "a": "medula", "verbo": "excita", "etiqueta": "corticoespinal" },
+      { "id": "medula_mano", "de": "medula", "a": "mano", "verbo": "excita", "etiqueta": "motoneurona" },
+      { "id": "motora_puente", "de": "motora", "a": "puente", "verbo": "excita", "etiqueta": "copia de la orden", "desvio": [-95, 0] },
+      { "id": "puente_cerebelo", "de": "puente", "a": "cerebelo", "verbo": "excita", "etiqueta": "musgosas y trepadoras" },
+      { "id": "medula_cerebelo", "de": "medula", "a": "cerebelo", "verbo": "excita", "etiqueta": "propiocepción", "desvio": [85, 0] },
+      { "id": "cerebelo_talamo", "de": "cerebelo", "a": "talamo", "verbo": "excita", "etiqueta": "corrección" }
+    ]
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "tres puertas de entrada",
+      "pieza": "plan",
+      "lineas": [
+        "**Por decisión propia.** Quieres la taza. La corteza premotora selecciona el plan de movimiento adecuado y el área motora suplementaria lo arma como secuencia; sus neuronas disparan durante la preparación, antes de que nada se mueva.[^3] Es el caso que vamos a seguir.",
+        "**Por una señal de fuera.** Alguien te pasa la taza: la corteza parietal posterior calcula dónde está en el espacio para que la mano llegue bien.[^3]",
+        "**Por reflejo.** La taza resbala y la mano se cierra antes de que lo decidas: ese camino se cierra en la [[medula_espinal|médula]], sin pasar por la corteza. Lo veremos en el recorrido del dolor.[^4]"
+      ],
+      "letreros": [ { "pieza": "plan", "texto": "quiero la taza" } ],
+      "pie": "Todo empieza en un plan. Hoy: alcanzar la taza."
+    },
+    {
+      "id": "motora",
+      "tipo": "estructura",
+      "titulo": "Corteza motora",
+      "rol": "la que firma la orden",
+      "pieza": "motora",
+      "base": "motora",
+      "vias": ["plan_motora"],
+      "estado": [
+        { "id": "m1", "texto": "Tiene el plan: alcanzar la taza, recibido de la premotora y del área motora suplementaria.[^3]" },
+        { "id": "m2", "texto": "Codifica la fuerza y la dirección del movimiento; sus neuronas disparan entre 5 y 100 milisegundos antes de que el músculo se mueva.[^3]" },
+        { "id": "m3", "texto": "Le falta el empujón del tálamo: la salida de los ganglios basales frena al tálamo todo el tiempo. La orden todavía no sale.[^1]" }
+      ],
+      "letreros": [ { "pieza": "motora", "texto": "tengo el plan, falta el empujón" } ],
+      "fuera": "La corteza motora recibe también de la somatosensitiva y de la parietal posterior, que le dicen dónde está la mano; se quedan fuera porque seguimos solo la salida de la orden.[^3]",
+      "pie": "Primero la base sola: la corteza motora con el plan, antes de que nadie la toque."
+    },
+    {
+      "id": "via_ganglios",
+      "tipo": "via",
+      "titulo": "De la corteza al estriado",
+      "rol": "una copia para la puerta",
+      "piezas": ["plan"],
+      "vias": ["plan_ganglios"],
+      "lineas": [
+        { "texto": "Toda la corteza manda una copia de lo que procesa al estriado, la puerta de entrada de los [[ganglios_basales|ganglios basales]]; la conexión es excitadora.[^1][^5]", "sinapsis": { "de": ["plan"], "a": ["ganglios"], "verbo": "excita", "etiqueta": "excita · la copia del plan" } },
+        "El [[putamen]] es la parte del estriado que recibe de la corteza motora y de la somatosensitiva, ordenado como un mapa del cuerpo; por eso es la entrada para el movimiento.[^1]"
+      ],
+      "fuera": "La fuente no nombra el [[neurotransmisor]] de esta conexión; el dibujo la marca solo como excitadora.[^1]",
+      "pie": "Corteza → estriado: la puerta se entera del plan."
+    },
+    {
+      "id": "ganglios",
+      "tipo": "estructura",
+      "titulo": "Ganglios basales",
+      "rol": "la puerta",
+      "pieza": "ganglios",
+      "base": "motora",
+      "lineas": [
+        "No inician el movimiento, eso lo hace la corteza: lo permiten o lo retienen, y comparan lo que la corteza procesa con el estado general de actividad del sistema nervioso.[^1][^5]",
+        "Su salida, el segmento interno del [[globo_palido|globo pálido]] y la pars reticulata de la [[sustancia_negra]], frena al [[talamo|tálamo]] de forma continua con GABA.[^1]",
+        "Dentro compiten dos vías. La **directa** frena a esa salida y suelta al tálamo. La **indirecta** da un rodeo por el pálido externo y el núcleo subtalámico y acaba frenando al tálamo todavía más.[^1][^5]"
+      ],
+      "efecto": [
+        { "id": "m3", "texto": "Sigue sin empujón, pero la vía directa del estriado está a punto de frenar al freno.[^1]" }
+      ],
+      "mecanismo": {
+        "ancho": 620, "alto": 70,
+        "nodos": [
+          { "id": "e", "nombre": "Estriado", "sub": "vía directa, GABA", "letrero": "recibe el plan", "x": 70, "y": 35, "color": "carmin" },
+          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida, GABA", "letrero": "se apaga", "x": 240, "y": 35, "color": "inhibe" },
+          { "id": "t", "nombre": "Tálamo", "sub": "ventral lateral", "letrero": "queda libre", "x": 400, "y": 35, "color": "ocre" },
+          { "id": "c", "nombre": "Corteza motora", "sub": "la orden", "letrero": "se enciende", "x": 555, "y": 35, "color": "violeta" }
+        ],
+        "aristas": [
+          { "de": "e", "a": "gpi", "verbo": "inhibe", "etiqueta": "GABA" },
+          { "de": "gpi", "a": "t", "verbo": "inhibe", "etiqueta": "GABA · tónico" },
+          { "de": "t", "a": "c", "verbo": "excita", "etiqueta": "excita" }
+        ]
+      },
+      "llano": "Frenar al freno es soltar: la vía directa no empuja a la corteza, le quita el freno de encima. Por eso un «doble negativo» acaba en movimiento.",
+      "fuera": "La vía **hiperdirecta**, de la corteza al núcleo subtalámico, frena la salida de golpe antes de que la directa la suelte; participa en elegir y detener movimientos, pero las fuentes abiertas de este recorrido no la describen, así que el tren no la dibuja.[^15]",
+      "pie": "Nueva estructura: la puerta, todavía cerrada."
+    },
+    {
+      "id": "nigra",
+      "tipo": "estructura",
+      "titulo": "Sustancia negra",
+      "rol": "la que inclina la balanza",
+      "pieza": "nigra",
+      "base": "motora",
+      "mantener": ["ganglios"],
+      "vias": ["nigra_ganglios"],
+      "lineas": [
+        "Su pars compacta libera [[dopamina]] en el estriado.[^1][^5]",
+        "Las neuronas de la vía directa tienen receptores D1, que las acercan al umbral con dopamina; las de la indirecta tienen D2, que las alejan.[^1]",
+        "Resultado: con dopamina, la directa gana y la indirecta pierde fuerza. La puerta se abre con menos esfuerzo; sin dopamina, la balanza cae del lado de la indirecta y moverse cuesta.[^1][^5]"
+      ],
+      "efecto": [
+        { "id": "m3", "texto": "La balanza se inclina a abrir: con dopamina la vía directa gana y la indirecta pierde fuerza.[^1]" }
+      ],
+      "mecanismo": {
+        "ancho": 620, "alto": 150,
+        "nodos": [
+          { "id": "sn", "nombre": "Sustancia negra", "sub": "pars compacta", "x": 80, "y": 75, "color": "teja" },
+          { "id": "d1", "nombre": "Estriado D1", "sub": "vía directa", "letrero": "más directa", "x": 260, "y": 30, "color": "carmin" },
+          { "id": "d2", "nombre": "Estriado D2", "sub": "vía indirecta", "letrero": "menos indirecta", "x": 260, "y": 120, "color": "carmin" },
+          { "id": "gpe", "nombre": "Pálido externo", "sub": "GABA", "x": 420, "y": 120, "color": "inhibe" },
+          { "id": "stn", "nombre": "Subtalámico", "sub": "glutamato", "x": 555, "y": 120, "color": "excita" },
+          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida", "letrero": "se apaga", "x": 480, "y": 30, "color": "inhibe" }
+        ],
+        "aristas": [
+          { "de": "sn", "a": "d1", "verbo": "modula", "etiqueta": "dopamina · D1" },
+          { "de": "sn", "a": "d2", "verbo": "modula", "etiqueta": "dopamina · D2" },
+          { "de": "d1", "a": "gpi", "verbo": "inhibe", "etiqueta": "GABA" },
+          { "de": "d2", "a": "gpe", "verbo": "inhibe", "etiqueta": "GABA", "silenciosa": true },
+          { "de": "gpe", "a": "stn", "verbo": "inhibe", "etiqueta": "GABA", "silenciosa": true },
+          { "de": "stn", "a": "gpi", "verbo": "excita", "etiqueta": "glutamato", "silenciosa": true }
+        ]
+      },
+      "llano": "La dopamina no mueve nada por sí sola: hace que la puerta se abra con menos esfuerzo. Cuando falta, la puerta se queda cerrada; eso es el Parkinson.",
+      "fuera": "La dopamina de la sustancia negra también llega al núcleo caudado y a la corteza, y la del área tegmental vecina al núcleo accumbens: participan en los bucles cognitivos y de recompensa, que son otro recorrido.[^1] El [[subtalamo|núcleo subtalámico]] es el único eslabón puramente excitador del circuito interno; aparece en el dibujo pero el tren no se detiene en él.[^1]",
+      "pie": "Modula: no abre ni cierra la puerta; cambia cuánto cuesta abrirla."
+    },
+    {
+      "id": "via_talamo",
+      "tipo": "via",
+      "titulo": "Soltar el freno",
+      "rol": "el doble negativo",
+      "piezas": ["ganglios"],
+      "vias": ["ganglios_talamo", "talamo_motora"],
+      "lineas": [
+        { "texto": "El pálido interno frena al tálamo (núcleos ventral anterior y ventral lateral) con GABA, todo el tiempo.[^1]", "sinapsis": { "de": ["ganglios"], "a": ["talamo"], "verbo": "inhibe", "etiqueta": "GABA · frena, tónico" } },
+        { "texto": "Cuando la vía directa frena al pálido, el tálamo queda libre y excita a la corteza motora.[^1][^5]", "sinapsis": { "de": ["talamo"], "a": ["motora"], "verbo": "excita", "etiqueta": "excita · el tálamo empuja" } }
+      ],
+      "llano": "Frenar al freno libera: la cadena acaba en una corteza motora más activa, aunque dos de sus tres enlaces sean frenos.",
+      "pie": "Ganglios basales → tálamo → corteza: la puerta se abre."
+    },
+    {
+      "id": "talamo",
+      "tipo": "estructura",
+      "titulo": "Tálamo",
+      "rol": "el relevo obligado",
+      "pieza": "talamo",
+      "base": "motora",
+      "mantener": ["ganglios"],
+      "lineas": [
+        "Por sus núcleos ventral anterior y ventral lateral pasa todo lo que los ganglios basales y el cerebelo le dicen a la corteza motora: la corteza los oye siempre a través del tálamo.[^3][^1]",
+        "No decide: transmite la suma de lo que recibe. Si el freno del pálido se levanta, empuja; si el cerebelo manda una corrección, la empuja también.[^1][^2]"
+      ],
+      "efecto": [
+        { "id": "m3", "texto": "Encendida: el tálamo, libre del freno, la empuja. La orden sale.[^1]" }
+      ],
+      "letreros": [ { "pieza": "talamo", "texto": "libre: empujo" } ],
+      "pie": "La base cambia por primera vez: la orden puede salir."
+    },
+    {
+      "id": "via_medula",
+      "tipo": "via",
+      "titulo": "La orden baja",
+      "rol": "y una copia se va al cerebelo",
+      "piezas": ["motora"],
+      "vias": ["motora_medula", "motora_puente"],
+      "lineas": [
+        { "texto": "Las neuronas piramidales de la capa 5 forman el [[tracto]] corticoespinal, que baja por la [[capsula_interna|cápsula interna]] hasta el [[bulbo_raquideo|bulbo]].[^3][^4]", "sinapsis": { "de": ["motora"], "a": ["medula"], "verbo": "excita", "etiqueta": "corticoespinal · excita" } },
+        "En las pirámides del bulbo, cerca del 90 % de las fibras cruzan al otro lado ([[decusacion|decusación]]) y bajan como tracto corticoespinal lateral, el que gobierna los músculos distales y los dedos: la corteza izquierda mueve la mano derecha.[^4]",
+        { "texto": "Al mismo tiempo sale una copia de la orden hacia los [[nucleos_pontinos|núcleos del puente]] y la [[oliva_inferior]]: el cerebelo va a saber qué se ordenó.[^3][^2]", "sinapsis": { "de": ["motora"], "a": ["puente"], "verbo": "excita", "etiqueta": "copia de la orden · excita" } }
+      ],
+      "fuera": "Los tractos que nacen en el tronco (rubroespinal, reticuloespinal, vestibuloespinal) sostienen la postura y el tronco mientras la mano se mueve; se quedan fuera porque seguimos solo la mano.[^4] Las fuentes no nombran el neurotransmisor del corticoespinal; el dibujo lo marca solo como excitador.[^4]",
+      "pie": "Corteza → médula, y corteza → puente: la misma orden, dos destinos."
+    },
+    {
+      "id": "medula",
+      "tipo": "estructura",
+      "titulo": "Médula espinal",
+      "rol": "la vía final común",
+      "pieza": "medula",
+      "vias": ["medula_mano"],
+      "lineas": [
+        "La [[motoneurona]] alfa del asta anterior recibe la orden; el corticoespinal lateral es la única vía descendente que hace [[sinapsis]] directa con ella.[^4]",
+        "Es la única salida: cualquier orden, venga de la corteza o de un [[reflejo]], llega al músculo por ella.[^4]",
+        "Los [[huso_muscular|husos musculares]] informan de cuánto se estiró el músculo; de ahí sale la [[propiocepcion|propiocepción]] que subirá al cerebelo.[^4][^2]"
+      ],
+      "letreros": [ { "pieza": "medula", "texto": "motoneurona: ¡contrae!" }, { "pieza": "mano", "texto": "la mano se cierra" } ],
+      "pie": "Nueva estructura; la orden llega al músculo."
+    },
+    {
+      "id": "mano",
+      "tipo": "estructura",
+      "titulo": "Mano",
+      "rol": "la taza pesa más",
+      "pieza": "mano",
+      "mantener": ["medula"],
+      "lineas": [
+        "El músculo se contrae con la fuerza que la corteza ordenó para una taza medio vacía.[^3]",
+        "La taza está llena: el brazo se hunde un instante. Los husos registran un estiramiento que no estaba previsto.[^4]",
+        "Esa diferencia entre lo ordenado y lo ocurrido es justo lo que el cerebelo necesita.[^5][^2]"
+      ],
+      "letreros": [ { "pieza": "mano", "texto": "¡pesa más!" } ],
+      "pie": "Final de la primera vuelta: el movimiento salió, pero no del todo bien."
+    },
+    {
+      "id": "via_cerebelo",
+      "tipo": "via",
+      "titulo": "Lo que vuelve al cerebelo",
+      "rol": "la orden, el resultado y el error",
+      "piezas": ["puente", "medula"],
+      "vias": ["puente_cerebelo", "medula_cerebelo"],
+      "lineas": [
+        { "texto": "**La orden.** Los núcleos del puente mandan la copia por el [[pedunculos_cerebelosos|pedúnculo medio]] como [[fibra_musgosa|fibras musgosas]], que excitan a las células granulares y a los núcleos del cerebelo.[^2]", "sinapsis": { "de": ["puente"], "a": ["cerebelo"], "verbo": "excita", "etiqueta": "fibras musgosas · excita" } },
+        { "texto": "**Lo que pasó.** La propiocepción sube desde la médula por el tracto espinocerebeloso, entra por el pedúnculo inferior y llega también como fibras musgosas.[^2][^6]", "sinapsis": { "de": ["medula"], "a": ["cerebelo"], "verbo": "excita", "etiqueta": "espinocerebeloso · excita" } },
+        { "texto": "**El error.** La oliva inferior manda las [[fibra_trepadora|fibras trepadoras]], una por célula de Purkinje; se cree que llevan la señal de error.[^2]", "sinapsis": { "de": ["puente"], "a": ["cerebelo"], "verbo": "excita", "etiqueta": "fibras trepadoras · excita" } }
+      ],
+      "llano": "Al cerebelo le llegan tres cosas: qué se pidió, qué pasó y en qué se diferencian. Con eso puede corregir.",
+      "fuera": "El oído interno y los [[nucleos_vestibulares]] también mandan fibras musgosas (equilibrio) y la [[formacion_reticular]] otras más; se quedan fuera porque aquí seguimos la mano, no la postura.[^2]",
+      "pie": "Puente y médula → cerebelo: tres entradas, todas excitadoras."
+    },
+    {
+      "id": "cerebelo",
+      "tipo": "estructura",
+      "titulo": "Cerebelo",
+      "rol": "el corrector",
+      "pieza": "cerebelo",
+      "base": "motora",
+      "mantener": ["talamo"],
+      "vias": ["cerebelo_talamo"],
+      "lineas": [
+        "Compara la orden con lo que el cuerpo informa y, si no coinciden, genera una corrección.[^5][^6]",
+        "Dentro, la [[celula_de_purkinje|célula de Purkinje]] es la única salida de la [[corteza_cerebelosa|corteza cerebelosa]] y es inhibidora: frena a los [[nucleo|núcleos]] profundos, que son la única salida del cerebelo. Si la Purkinje frena menos, el núcleo dispara más.[^2]",
+        "Para la mano trabajan los [[hemisferios_cerebelosos|hemisferios laterales]] y el [[nucleo_dentado|núcleo dentado]], que proyecta al tálamo ventral lateral y de ahí a la corteza motora: la corrección vuelve por el mismo tálamo.[^2]",
+        "El cerebelo trabaja con el **mismo lado** del cuerpo: el hemisferio derecho corrige la mano derecha.[^2]",
+        "Aprende: la trepadora provoca un pico de calcio que cambia la fuerza de las sinapsis entre fibras paralelas y Purkinje, y la próxima vez el mismo contexto produce una salida ya corregida.[^2]",
+        "Más que corregir después, se adelanta: contiene modelos internos que predicen qué sentirá el cuerpo al ejecutar la orden, y se ajustan con el error de esa predicción.[^11][^12]"
+      ],
+      "efecto": [
+        { "id": "m2", "texto": "Corrige la orden en marcha: más fuerza. El brazo deja de hundirse.[^5][^6]" }
+      ],
+      "nuevas": [
+        { "id": "m4", "texto": "La orden siguiente sale corregida desde el principio: el cerebelo guardó que la taza pesa más.[^2][^12]" }
+      ],
+      "mecanismo": {
+        "ancho": 640, "alto": 150,
+        "nodos": [
+          { "id": "mu", "nombre": "F. musgosa", "sub": "del puente", "x": 70, "y": 30, "color": "turquesa" },
+          { "id": "gr", "nombre": "Granular", "sub": "fibras paralelas", "letrero": "se enciende", "x": 230, "y": 30, "color": "excita" },
+          { "id": "pk", "nombre": "Purkinje", "sub": "GABA, la única salida", "letrero": "frena al núcleo", "x": 400, "y": 30, "color": "inhibe" },
+          { "id": "tr", "nombre": "F. trepadora", "sub": "de la oliva: error", "x": 230, "y": 120, "color": "turquesa" },
+          { "id": "dn", "nombre": "N. dentado", "sub": "la salida", "letrero": "frenado por Purkinje", "x": 560, "y": 30, "color": "azul" },
+          { "id": "th", "nombre": "Tálamo", "sub": "→ corteza motora", "letrero": "lleva la corrección", "x": 560, "y": 120, "color": "ocre" }
+        ],
+        "aristas": [
+          { "de": "mu", "a": "gr", "verbo": "excita", "etiqueta": "excita" },
+          { "de": "gr", "a": "pk", "verbo": "excita", "etiqueta": "paralelas · excita" },
+          { "de": "tr", "a": "pk", "verbo": "modula", "etiqueta": "error · cambia la sinapsis" },
+          { "de": "pk", "a": "dn", "verbo": "inhibe", "etiqueta": "GABA" },
+          { "de": "mu", "a": "dn", "verbo": "excita", "etiqueta": "colateral · excita", "silenciosa": true },
+          { "de": "dn", "a": "th", "verbo": "excita", "etiqueta": "excita" }
+        ]
+      },
+      "llano": "La Purkinje frena a la salida. Si frena menos, la salida sube; si frena más, baja. Así una corteza hecha de frenos puede subir o bajar la fuerza de la orden. La trepadora no decide el movimiento: enseña a la Purkinje cuánto frenar la próxima vez.",
+      "fuera": "El [[vermis]] y la zona intermedia, con el [[nucleo_fastigio|fastigio]] y los [[nucleos_interpuestos|interpuestos]], corrigen la postura y el tronco a través del [[nucleo_rojo]] y los núcleos vestibulares; participan en sostener el brazo, pero aquí seguimos solo la mano, que es trabajo del hemisferio lateral y el dentado.[^2] Los receptores y segundos mensajeros de la plasticidad quedan fuera: lo que este recorrido necesita es que la sinapsis cambia y que ese cambio es el aprendizaje.[^2]",
+      "pie": "Segundo cambio en la base: la orden corregida, ahora y la próxima vez."
+    },
+    {
+      "id": "ganglios_otra_vez",
+      "tipo": "estructura",
+      "titulo": "Ganglios basales, otra vez",
+      "rol": "no se mueve lo que no quieres",
+      "pieza": "ganglios",
+      "base": "motora",
+      "mantener": ["talamo", "cerebelo"],
+      "vias": ["ganglios_talamo"],
+      "lineas": [
+        "Mientras la mano derecha se mueve, la salida de los ganglios basales sigue frenando al tálamo para todo lo demás: el freno tónico es la regla, y soltarlo es la excepción.[^1][^5]",
+        "El ejemplo de la fuente: un estudiante sentado en clase tiene ganas de levantarse y gritar, y los ganglios basales lo retienen; su sustancia negra está callada.[^5]",
+        "Cuando se pierden las neuronas estriatales de la vía indirecta, en la corea de Huntington, la balanza cae del lado de la directa y aparecen movimientos involuntarios continuos: la puerta no cierra.[^1][^13]"
+      ],
+      "nuevas": [
+        { "id": "m5", "texto": "Solo la orden que pasó la puerta se ejecuta: los demás programas motores siguen frenados en el tálamo.[^1][^5]" }
+      ],
+      "letreros": [ { "pieza": "ganglios", "texto": "lo demás, frenado" } ],
+      "llano": "La puerta no solo deja pasar: sobre todo retiene. Por eso la otra mano sigue quieta.",
+      "pie": "Última parada: el estado completo de la corteza motora."
+    }
+  ],
+  "caso": {
+    "titulo": "Los adictos que se quedaron inmóviles",
+    "subtitulo": "California, 1982",
+    "parrafos": [
+      "Cuatro personas de entre 26 y 42 años se inyectaron una «heroína sintética» y en menos de una semana empezaron a quedarse rígidas y lentas; en una o dos semanas estaban casi inmóviles, con rigidez marcada, mirada fija, babeo, habla casi ininteligible y, en una de ellas, el temblor de reposo típico de la enfermedad de Parkinson.[^9]",
+      "La droga contenía sobre todo MPTP, un subproducto de la síntesis casera de un análogo de la meperidina. Todas mejoraron con levodopa (el precursor de la dopamina) y empeoraban al suspenderla: una volvió a la inmovilidad casi completa en cinco días.[^9][^5]",
+      "Los autores propusieron que el MPTP destruye selectivamente las células de la sustancia negra, apoyados en la autopsia de un caso anterior con pérdida neuronal en esa región.[^9]"
+    ],
+    "pregunta": "¿Qué pieza del tren faltaba en estas personas? ¿Por qué la corteza, que tenía el plan intacto, no conseguía mover el cuerpo? ¿Y por qué ayudaba la levodopa?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "No era una enfermedad lenta sino una lesión química de días que reprodujo el Parkinson entero: la prueba de que «no poder arrancar» sale de la falta de dopamina en la puerta, no de la corteza que planea ni del músculo que obedece.[^9][^1]",
+        "La levodopa funcionaba porque el estriado estaba intacto: las neuronas que quedaban podían fabricar más dopamina y volver a inclinar la balanza hacia la vía directa.[^9][^5]",
+        "El MPTP se convirtió en la herramienta para fabricar modelos animales del Parkinson, con los que se construyó el modelo de vías directa e indirecta que este recorrido dibuja.[^14][^13]"
+      ]
+    },
+    "apagar": ["nigra"]
+  },
+  "si_falla": {
+    "titulo": "Dos formas de fallar",
+    "subtitulo": "la puerta que no abre y el corrector que no corrige",
+    "parrafos": [
+      "**Ganglios basales.** Sin dopamina de la pars compacta, la balanza cae del lado de la vía indirecta: lentitud o ausencia de movimiento (bradicinesia, acinesia), rigidez y temblor de reposo; cuesta iniciar cada movimiento.[^1] El modelo clásico de 1989–1990 lo resume así: en los trastornos hipocinéticos la salida de los ganglios basales está demasiado alta; en los hipercinéticos, como la corea de Huntington, demasiado baja.[^13][^14]",
+      "**Cerebelo.** La lesión produce ataxia: pérdida de coordinación del movimiento voluntario.[^6] Holmes la describió en soldados heridos en la Primera Guerra Mundial: hipotonía, la mano que se pasa o no llega al objetivo, temblor que crece al acercarse a él y movimientos que se descomponen en partes, todo del mismo lado de la herida.[^10][^2]",
+      "El cerebelo es muy sensible al alcohol: con etanol en la sangre no coordina bien y mantener el equilibrio se hace difícil. Por eso la exploración del cerebelo y la del conductor ebrio se parecen: dedo a la nariz, movimientos alternantes rápidos, andar en línea recta, mantenerse de pie con los ojos cerrados.[^6]"
+    ],
+    "sintomas": [
+      { "texto": "Le cuesta arrancar cualquier movimiento; camina a pasos cortos", "pieza": "nigra", "etiqueta": "sin dopamina, la puerta no abre" },
+      { "texto": "Temblor en reposo y rigidez", "pieza": "ganglios", "etiqueta": "salida demasiado alta" },
+      { "texto": "Movimientos involuntarios continuos (corea)", "pieza": "ganglios", "etiqueta": "la puerta no cierra" },
+      { "texto": "La mano se pasa del objetivo y tiembla al acercarse", "pieza": "cerebelo", "etiqueta": "sin corrección en marcha" },
+      { "texto": "Anda con las piernas separadas, como borracho", "pieza": "cerebelo", "etiqueta": "equilibrio y postura" },
+      { "texto": "El movimiento sale a trozos, articulación por articulación", "pieza": "cerebelo", "etiqueta": "descomposición" },
+      { "texto": "Parálisis del lado contrario con reflejos exagerados y signo de Babinski", "pieza": "motora", "etiqueta": "corticoespinal roto" }
+    ],
+    "nota": "Síntomas tomados de Neuroscience Online (capítulos 4 y 5), OpenStax §16.4 y §16.5 y Holmes 1939; la asignación a piezas es la lectura didáctica de este recorrido.[^1][^2][^6][^8][^10]",
+    "fuera": "Los tratamientos (levodopa, estimulación cerebral profunda, rehabilitación) salvo lo que el caso del MPTP ilustra, y la lesión de la motoneurona inferior (parálisis flácida), que cae en el recorrido de la médula.[^8]"
+  },
+  "vuelta": {
+    "titulo": "Los mismos cinco momentos, ahora con nombre",
+    "texto": "Nadie en este tren «mueve la mano» solo. La corteza planea y ordena, la puerta decide si la orden sale, el tálamo la empuja, la médula la ejecuta y el cerebelo la corrige y la aprende. Las piezas se hablan sobre todo con frenos: entender el movimiento es contar los frenos hasta el final.",
+    "pregunta": "Si un paciente con Parkinson mueve la mano con normalidad cuando alguien le lanza una pelota, pero no cuando quiere alcanzar la taza, ¿qué puerta se abrió en el primer caso y por qué?",
+    "momentos": [
+      { "texto": "Decides tomar la taza y la mano arranca sin pensar en músculos.", "pieza": "ganglios", "etiqueta": "premotora → estriado → la vía directa suelta al tálamo" },
+      { "texto": "El brazo va derecho al asa, aunque sigues mirando el libro.", "pieza": "motora", "etiqueta": "corteza motora → corticoespinal (cruza) → motoneurona" },
+      { "texto": "La taza pesa más: el brazo se hunde y se corrige.", "pieza": "cerebelo", "etiqueta": "copia de la orden + propiocepción → dentado → tálamo → corteza" },
+      { "texto": "A la segunda vez la orden sale bien desde el principio.", "pieza": "cerebelo", "etiqueta": "trepadora → Purkinje: la sinapsis cambió" },
+      { "texto": "La otra mano sigue quieta.", "pieza": "ganglios", "etiqueta": "pálido interno → tálamo: freno tónico" }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "La vía directa del estriado frena al pálido interno. ¿Por qué eso produce movimiento?",
+      "pieza": "ganglios",
+      "opciones": [
+        { "texto": "Porque el pálido interno frena al tálamo; si se frena al pálido, el tálamo queda libre y excita a la corteza motora.", "correcta": true, "porque": "Es el doble negativo: frenar a un freno suelta.[^1][^5]" },
+        { "texto": "Porque el estriado excita directamente a la corteza motora.", "correcta": false, "porque": "El estriado no proyecta a la corteza; toda su influencia pasa por el pálido y el tálamo.[^1]" },
+        { "texto": "Porque el pálido interno excita al músculo y, al frenarlo, el músculo se relaja y puede moverse.", "correcta": false, "porque": "El pálido interno no llega al músculo ni a la médula: su destino es el tálamo.[^1]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "En la enfermedad de Parkinson, ¿qué falta y qué consecuencia tiene en la balanza de las dos vías?",
+      "pieza": "nigra",
+      "opciones": [
+        { "texto": "Falta dopamina en el estriado; sin ella la vía indirecta gana y la salida frena más al tálamo: cuesta arrancar.", "correcta": true, "porque": "La pérdida de las neuronas de la pars compacta inclina la balanza hacia la indirecta.[^1][^5]" },
+        { "texto": "Falta GABA en el pálido interno; el tálamo queda libre y aparecen movimientos de más.", "correcta": false, "porque": "Eso describe el lado hipercinético (corea), no el Parkinson.[^1][^13]" },
+        { "texto": "Falta glutamato en la corteza motora, que ya no puede planear.", "correcta": false, "porque": "El plan está intacto; lo que falla es la puerta que lo deja salir. Por eso la levodopa ayuda.[^9]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "La taza pesa más de lo esperado. ¿Cómo se entera el cerebelo de que la orden no bastó?",
+      "pieza": "cerebelo",
+      "opciones": [
+        { "texto": "Compara la copia de la orden, que llega por el puente, con la propiocepción que sube de la médula; la diferencia es el error.", "correcta": true, "porque": "Las dos entradas llegan como fibras musgosas; la trepadora de la oliva se cree que lleva la señal de error.[^2][^5]" },
+        { "texto": "La corteza motora le avisa después de ver que la mano se hundió.", "correcta": false, "porque": "La copia de la orden sale al mismo tiempo que la orden, no después; y la corrección no espera a la vista.[^3][^2]" },
+        { "texto": "El músculo le manda dopamina.", "correcta": false, "porque": "El músculo informa por los husos musculares, por el tracto espinocerebeloso; la dopamina no interviene aquí.[^4][^2]" }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Una lesión del hemisferio cerebeloso derecho y otra de la corteza motora izquierda. ¿Qué mano afecta cada una?",
+      "pieza": "cerebelo",
+      "opciones": [
+        { "texto": "Las dos afectan a la mano derecha: el cerebelo trabaja con el mismo lado y la corteza con el contrario.", "correcta": true, "porque": "El corticoespinal cruza en las pirámides; el cerebelo recibe y controla el lado ipsilateral.[^4][^2]" },
+        { "texto": "El cerebelo derecho afecta a la mano izquierda y la corteza izquierda a la derecha.", "correcta": false, "porque": "El cerebelo no cruza: su salida al tálamo cruza, pero el tálamo manda a la corteza contraria, que vuelve a cruzar hacia el mismo lado del cerebelo.[^2]" },
+        { "texto": "Las dos afectan a la mano izquierda.", "correcta": false, "porque": "La corteza motora izquierda gobierna la mano derecha, porque el 90 % del corticoespinal cruza.[^4]" }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "En un control de alcoholemia piden tocarse la nariz con el dedo y caminar en línea recta. Explica con el tren por qué esas dos pruebas, y qué parte del movimiento sigue intacta en una persona ebria.",
+      "respuesta": "El cerebelo es muy sensible al etanol: deja de comparar bien la orden con lo que informa el cuerpo, y la corrección en marcha falla.[^6] Dedo a la nariz explora la corrección fina de la mano (hemisferios laterales y dentado); caminar en línea explora el equilibrio y la postura (vermis y lóbulo floculonodular).[^2][^6] El plan y la orden siguen intactos: la persona quiere y ordena el movimiento, y la motoneurona obedece; lo que falta es el ajuste, por eso se pasa del objetivo y se tambalea.[^5][^6]"
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "La célula de Purkinje, única salida de la corteza cerebelosa, es inhibidora. ¿Cómo puede entonces el cerebelo *aumentar* la fuerza de una orden, como hizo con la taza?",
+      "respuesta": "Porque la Purkinje frena a los núcleos profundos, que son la salida real del cerebelo y además reciben excitación directa de las fibras musgosas y trepadoras.[^2] Si la Purkinje frena menos, el núcleo dentado dispara más, excita más al tálamo y la corteza motora recibe un empujón mayor: más fuerza.[^2] Es la misma regla de los ganglios basales: frenar a un freno suelta.[^1]"
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Knierim J. Basal Ganglia. En: Byrne JH (ed.). Neuroscience Online, sección 3, capítulo 4. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§4.1 a 4.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter04.html"
+    },
+    {
+      "obra": "Knierim J. Cerebellum. En: Byrne JH (ed.). Neuroscience Online, sección 3, capítulo 5. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§5.1 a 5.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter05.html"
+    },
+    {
+      "obra": "Knierim J. Motor Cortex. En: Byrne JH (ed.). Neuroscience Online, sección 3, capítulo 3. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§3.3 a 3.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html"
+    },
+    {
+      "obra": "Knierim J. Spinal Reflexes and Descending Motor Pathways. En: Byrne JH (ed.). Neuroscience Online, sección 3, capítulo 2. Houston: UTHealth McGovern Medical School",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§2.1 y 2.2",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter02.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartados Basal Nuclei y Cerebellum",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.5 The Coordination and Gait Exams",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-5-the-coordination-and-gait-exams"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §12.5 Communication Between Neurons",
+      "paginas": "",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.4 The Sensory and Motor Exams",
+      "paginas": "apartado Motor Exam (motoneurona superior e inferior)",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-4-the-sensory-and-motor-exams"
+    },
+    {
+      "obra": "Langston JW, Ballard P, Tetrud JW, Irwin I. Chronic Parkinsonism in humans due to a product of meperidine-analog synthesis. Science",
+      "edicion": "1983; 219(4587)",
+      "paginas": "979–980",
+      "doi": "10.1126/science.6823561"
+    },
+    {
+      "obra": "Holmes G. The cerebellum of man. Brain",
+      "edicion": "1939; 62(1)",
+      "paginas": "1–30",
+      "doi": "10.1093/brain/62.1.1"
+    },
+    {
+      "obra": "Wolpert DM, Miall RC, Kawato M. Internal models in the cerebellum. Trends in Cognitive Sciences",
+      "edicion": "1998; 2(9)",
+      "paginas": "338–347",
+      "doi": "10.1016/S1364-6613(98)01221-2"
+    },
+    {
+      "obra": "Shadmehr R, Smith MA, Krakauer JW. Error correction, sensory prediction, and adaptation in motor control. Annual Review of Neuroscience",
+      "edicion": "2010; 33",
+      "paginas": "89–108",
+      "doi": "10.1146/annurev-neuro-060909-153135"
+    },
+    {
+      "obra": "Albin RL, Young AB, Penney JB. The functional anatomy of basal ganglia disorders. Trends in Neurosciences",
+      "edicion": "1989; 12(10)",
+      "paginas": "366–375",
+      "doi": "10.1016/0166-2236(89)90074-X"
+    },
+    {
+      "obra": "DeLong MR. Primate models of movement disorders of basal ganglia origin. Trends in Neurosciences",
+      "edicion": "1990; 13(7)",
+      "paginas": "281–285",
+      "doi": "10.1016/0166-2236(90)90110-V"
+    },
+    {
+      "obra": "Nambu A, Tokuno H, Takada M. Functional significance of the cortico-subthalamo-pallidal 'hyperdirect' pathway. Neuroscience Research",
+      "edicion": "2002; 43(2)",
+      "paginas": "111–117",
+      "doi": "10.1016/S0168-0102(02)00027-5"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador"
+}
