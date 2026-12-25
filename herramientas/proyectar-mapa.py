@@ -133,6 +133,7 @@ LAMINAS = {
                 'ganglios_basales': ('Caudate', 'Putamen', 'Globus_pallidus', 'Lentiform'),
                 'hipocampo': ('^Hippocampus',),
                 'amigdala': ('Amygdaloid',),
+                'nucleos_septales': ('Septal_nuclei',),
             },
         },
         {   # cara medial del hemisferio derecho: corteza y cuerpo calloso
@@ -140,6 +141,7 @@ LAMINAS = {
             'partes': {
                 'corteza_cerebral': ('@Neo-cortex',),
                 'cuerpo_calloso': ('Corpus_callosum',),
+                'fornix': ('^Fornix',),
             },
         },
     ],
@@ -239,6 +241,25 @@ LAMINAS = {
             },
         },
     ],
+    'lobulo_limbico': [{
+        # cara medial (hemisección derecha): el cíngulo sobre el cuerpo calloso, la circunvolución
+        # parahipocampal (en Z-Anatomy, «occipitotemporal medial») y el hipocampo bajo ella
+        'eje': 'partes', 'vista': 'medial', 'mallas': 'telencefalo',
+        'partes': {
+            'circunvolucion_cingulada': ('Cingulate_gyrus',),
+            'circunvolucion_parahipocampal': ('Medial_occipitotemporal',),
+            'hipocampo': ('^Hippocampus',),
+        },
+    }],
+    'hipocampo': [{
+        # cara lateral: el hipocampo visto a través del hemisferio y el fórnix que sale de él;
+        # Z-Anatomy no separa la circunvolución dentada, el asta de Amón ni el subículo
+        'eje': 'partes', 'vista': 'lateral', 'mallas': 'telencefalo',
+        'partes': {
+            'hipocampo': ('^Hippocampus',),
+            'fornix': ('^Fornix',),
+        },
+    }],
     'medula_espinal': [{
         # corte transversal cervical (donde la malla es perpendicular al plano): Z-Anatomy modela la
         # sustancia blanca por cordones y fascículos y la gris por astas y núcleos, a lo largo

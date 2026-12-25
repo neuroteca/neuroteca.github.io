@@ -1,0 +1,72 @@
+{
+  "id": "circunvolucion_parahipocampal",
+  "tipo": "estructura",
+  "nombre": "Circunvolución parahipocampal",
+  "termino_latin": "Gyrus parahippocampalis",
+  "sinonimos": [
+    "giro parahipocampal",
+    "circunvolución del hipocampo"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Circunvolución de la cara medial del [[lobulo_temporal]], entre el surco colateral y el [[hipocampo]], que por delante se dobla en un gancho, el uncus.[^1][^5] Su corteza anterior es la [[corteza_entorrinal]], de seis capas, y el [[subiculo]] es la transición gradual entre ella y la corteza de tres capas del hipocampo.[^2] Por detrás se continúa con el istmo de la [[circunvolucion_cingulada]] y forma con ella el [[lobulo_limbico]].[^1][^5] En Z-Anatomy es la «circunvolución occipitotemporal medial», el nombre con que la TA2 designa su continuación posterior, y con esa malla se dibuja la lámina.[^6][^5]"
+  ],
+  "fisiologia": [
+    "Participa en el aprendizaje y la [[memoria]]: es la puerta del hipocampo.[^1][^2] La corteza entorrinal es la fuente principal de entrada al hipocampo, por la vía perforante, y recibe de vuelta la salida de la corteza cingulada, con lo que cierra el [[circuito_de_papez|circuito de Papez]].[^2] Con la parte anterior y ventral del lóbulo temporal forma el área de asociación límbica, que une emoción y memoria; el paciente H. M., sin esas regiones, no pudo formar recuerdos explícitos nuevos.[^3] La [[amigdala|amígdala]] proyecta directamente a la corteza entorrinal.[^4]"
+  ],
+  "vistazo": {
+    "que_hace": "Es la puerta de entrada y salida del hipocampo: por su corteza entorrinal pasa lo que se va a recordar.[^2][^1]",
+    "conexiones": "Recibe de la corteza cingulada y de la amígdala; envía al hipocampo por la vía perforante.[^2][^4]"
+  },
+  "fuentes": [
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Wright A. Higher Cortical Functions: Association and Executive Processing. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 9",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§9.1 a 9.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5501 (gyrus occipitotemporalis medialis), 5515 (gyrus parahippocampalis), 5516 (uncus) y 5519 (subiculum)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [
+    {
+      "eje": "partes",
+      "nombre_visible": "Por partes",
+      "principal": true,
+      "partes": [
+        "corteza_entorrinal"
+      ]
+    }
+  ],
+  "activos": []
+}
