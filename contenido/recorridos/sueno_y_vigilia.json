@@ -592,14 +592,22 @@
             "de": "v",
             "a": "al",
             "verbo": "inhibe",
-            "etiqueta": "frena"
+            "etiqueta": "frena",
+            "desvio": [
+              -22,
+              0
+            ]
           },
           {
             "de": "al",
             "a": "v",
             "verbo": "inhibe",
             "etiqueta": "frena",
-            "silenciosa": true
+            "silenciosa": true,
+            "desvio": [
+              22,
+              0
+            ]
           },
           {
             "de": "al",
