@@ -10,7 +10,7 @@
   ],
   "nivel_detalle": "N3",
   "resumen": [
-    "Este recorrido sigue algo tan común como una panadería de camino a clase: por qué el olor te hace girar la cabeza antes de decidir nada, por qué el primer bocado inesperado se graba y por qué, un mes después, tomas esa calle aunque te hayas propuesto no gastar.[^4][^8][^7] Las piezas son unas neuronas de [[dopamina]] del [[mesencefalo]], el núcleo accumbens de los [[ganglios_basales]], el [[hipocampo]], la [[corteza_prefrontal]] y la [[amigdala|amígdala]] extendida.[^7]",
+    "Este recorrido sigue algo tan común como una panadería de camino a clase: por qué el olor te hace girar la cabeza antes de decidir nada, por qué el primer bocado inesperado se graba y por qué, un mes después, tomas esa calle aunque te hayas propuesto no gastar.[^4][^8][^7] Las piezas son unas neuronas de [[dopamina]] del [[area_tegmental_ventral|área tegmental ventral]], el [[nucleo_accumbens|núcleo accumbens]] de los [[ganglios_basales]], el [[hipocampo]], la [[corteza_prefrontal]] y la [[amigdala|amígdala]] extendida.[^7]",
     "Después cambiamos el pan por una sustancia y vemos qué piezas se alteran para que un hábito se convierta en adicción: el mismo circuito, otra intensidad y sin tope.[^7][^5] El caso de los enfermos de Parkinson que empezaron a apostar al tomar un fármaco que imita a la dopamina pone a prueba la idea de que la dopamina es «la molécula del placer».[^10][^8]"
   ],
   "escena": {
@@ -49,13 +49,13 @@
         "verbo": "excita",
         "titulo": "Empuja a la neurona a disparar",
         "etiqueta": "glutamato",
-        "texto": "El glutamato acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio.[^11]"
+        "texto": "El [[glutamato]] acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio.[^11]"
       },
       {
         "verbo": "inhibe",
         "titulo": "La aleja de disparar",
         "etiqueta": "GABA",
-        "texto": "El GABA la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^11]"
+        "texto": "El [[gaba|GABA]] la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^11]"
       },
       {
         "verbo": "modula",
@@ -113,7 +113,7 @@
       }
     },
     "nota": "La dopamina aparece en la tabla de [[neurotransmisor|neurotransmisores]] ligada al ánimo, el sueño y el aprendizaje, con el placer como efecto posible; en este recorrido veremos que «placer» es justo la palabra que más hay que vigilar.[^3][^8]",
-    "fuera": "Los opioides propios del cuerpo (endorfinas) y los endocannabinoides, que dan el gusto en los puntos hedónicos del accumbens; la serotonina y la noradrenalina, que los estimulantes también alteran; y la plasticidad del glutamato en la corteza prefrontal, que la fuente nombra como parte del deterioro del control.[^8][^2][^7] Los nombramos y no los dibujamos porque el mecanismo central se sigue con la dopamina sola."
+    "fuera": "Los opioides propios del cuerpo (endorfinas) y los endocannabinoides, que dan el gusto en los puntos hedónicos del accumbens; la [[serotonina]] y la [[noradrenalina]], que los estimulantes también alteran; y la plasticidad del [[glutamato]] en la corteza prefrontal, que la fuente nombra como parte del deterioro del control.[^8][^2][^7] Los nombramos y no los dibujamos porque el mecanismo central se sigue con la dopamina sola."
   },
   "diagrama": {
     "ancho": 560,
@@ -139,7 +139,7 @@
         "id": "atv",
         "nombre": "Tegmento ventral",
         "rol": "dopamina (ATV)",
-        "ficha": "mesencefalo",
+        "ficha": "area_tegmental_ventral",
         "color": "ocre",
         "x": 215,
         "y": 250
@@ -148,7 +148,7 @@
         "id": "accumbens",
         "nombre": "N. accumbens",
         "rol": "el querer",
-        "ficha": "ganglios_basales",
+        "ficha": "nucleo_accumbens",
         "color": "carmin",
         "x": 395,
         "y": 250,
@@ -305,7 +305,7 @@
       ],
       "lineas": [
         {
-          "texto": "Los axones del área tegmental ventral sueltan dopamina en el núcleo accumbens, la parte ventral del cuerpo estriado; todas las drogas que las personas consumen por placer suben la dopamina ahí, más que en el estriado dorsal.[^5]",
+          "texto": "Los axones del área tegmental ventral sueltan dopamina en el [[nucleo_accumbens|núcleo accumbens]], la parte ventral del cuerpo estriado; todas las drogas que las personas consumen por placer suben la dopamina ahí, más que en el estriado dorsal.[^5]",
           "sinapsis": {
             "de": [
               "atv"
@@ -567,7 +567,7 @@
           }
         },
         {
-          "texto": "**Opioides.** No tocan a las neuronas de dopamina: actúan sobre interneuronas GABA vecinas del área tegmental ventral, las hiperpolarizan y así quitan el freno que esas interneuronas ejercían sobre la dopamina. Inhibir a un freno, acelera.[^6]",
+          "texto": "**Opioides.** No tocan a las neuronas de dopamina: actúan sobre interneuronas [[gaba|GABA]] vecinas del área tegmental ventral, las hiperpolarizan y así quitan el freno que esas interneuronas ejercían sobre la dopamina. Inhibir a un freno, acelera.[^6]",
           "sinapsis": {
             "de": [
               "sustancia"
@@ -579,7 +579,7 @@
             "etiqueta": "receptor mu · calla al freno GABA"
           }
         },
-        "**Alcohol y sedantes** actúan como agonistas del GABA; **la nicotina**, sobre receptores de acetilcolina, que en el sistema nervioso central participa en la alerta y la recompensa.[^2] Por puertas distintas, todas las drogas de consumo suben la dopamina en el accumbens; las sustancias con efecto aversivo la bajan.[^5]"
+        "**Alcohol y sedantes** actúan como agonistas del [[gaba|GABA]]; **la nicotina**, sobre receptores de acetilcolina, que en el sistema nervioso central participa en la alerta y la recompensa.[^2] Por puertas distintas, todas las drogas de consumo suben la dopamina en el accumbens; las sustancias con efecto aversivo la bajan.[^5]"
       ],
       "mecanismo": {
         "ancho": 600,
