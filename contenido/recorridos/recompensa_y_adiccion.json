@@ -1,0 +1,1121 @@
+{
+  "id": "recompensa_y_adiccion",
+  "tipo": "recorrido",
+  "nombre": "Cómo funciona la recompensa, y cómo se vuelve adicción",
+  "termino_latin": "",
+  "sinonimos": [
+    "sistema de recompensa",
+    "circuito mesolímbico",
+    "adicción"
+  ],
+  "nivel_detalle": "N3",
+  "resumen": [
+    "Este recorrido sigue algo tan común como una panadería de camino a clase: por qué el olor te hace girar la cabeza antes de decidir nada, por qué el primer bocado inesperado se graba y por qué, un mes después, tomas esa calle aunque te hayas propuesto no gastar.[^4][^8][^7] Las piezas son unas neuronas de [[dopamina]] del [[mesencefalo]], el núcleo accumbens de los [[ganglios_basales]], el [[hipocampo]], la corteza prefrontal del [[lobulo_frontal|lóbulo frontal]] y la [[amigdala|amígdala]] extendida.[^7]",
+    "Después cambiamos el pan por una sustancia y vemos qué piezas se alteran para que un hábito se convierta en adicción: el mismo circuito, otra intensidad y sin tope.[^7][^5] El caso de los enfermos de Parkinson que empezaron a apostar al tomar un fármaco que imita a la dopamina pone a prueba la idea de que la dopamina es «la molécula del placer».[^10][^8]"
+  ],
+  "escena": {
+    "titulo": "La panadería de la esquina",
+    "texto": "Pasas frente a una panadería y el olor te hace girar la cabeza antes de que decidas nada. Compras un pan y el primer bocado es mejor de lo que esperabas. Al día siguiente, desde la esquina, el olor ya te hace salivar y desviar el paso. Una semana después no llevas dinero: pasas de largo y sientes un vacío raro, casi irritación. Al mes tomas esa calle aunque te desvíe, aunque te hayas propuesto no gastar.",
+    "pregunta": "¿Qué pasó primero el primer día: el gusto del pan o las ganas de pan? ¿Y qué fue lo que cambió para que, al día siguiente, el olor bastara?",
+    "momentos": [
+      {
+        "texto": "El primer bocado es mejor de lo que esperabas.",
+        "pista": "algo mejor de lo previsto"
+      },
+      {
+        "texto": "Al día siguiente, el olor desde la esquina ya te hace desviar el paso.",
+        "pista": "la señal se adelanta"
+      },
+      {
+        "texto": "El pan sabe igual, pero lo buscas más.",
+        "pista": "querer y gustar no son lo mismo"
+      },
+      {
+        "texto": "Sin dinero, pasas de largo y sientes un vacío.",
+        "pista": "lo previsto que no llega"
+      },
+      {
+        "texto": "Al mes tomas esa calle sin pensarlo, aunque te propusiste no hacerlo.",
+        "pista": "el hábito y el freno"
+      }
+    ],
+    "nota": "Cinco momentos. Cambia el pan por un cigarro, una copa o una apuesta: las piezas son las mismas; lo que cambia es la intensidad y el tope, y eso es lo que veremos en la segunda mitad del tren."
+  },
+  "fundamentos": {
+    "titulo": "Tres verbos para leer cualquier circuito",
+    "intro": "Las piezas del mapa se hablan con sustancias liberadas en la [[sinapsis]]; para este recorrido bastan tres acciones, y cada una tendrá siempre el mismo dibujo.[^11]",
+    "verbos": [
+      {
+        "verbo": "excita",
+        "titulo": "Empuja a la neurona a disparar",
+        "etiqueta": "glutamato",
+        "texto": "El glutamato acerca la neurona receptora a su umbral de disparo: potencial postsináptico excitatorio.[^11]"
+      },
+      {
+        "verbo": "inhibe",
+        "titulo": "La aleja de disparar",
+        "etiqueta": "GABA",
+        "texto": "El GABA la aleja del umbral: potencial postsináptico inhibitorio; si llegan varias señales a la vez, se suman.[^11]"
+      },
+      {
+        "verbo": "modula",
+        "titulo": "Cambia cuánto responde",
+        "etiqueta": "dopamina",
+        "texto": "No decide por sí sola si la neurona dispara: sube o baja la ganancia con la que responde a lo demás. La dopamina hará eso todo el recorrido. Es la definición de trabajo de este recorrido, no un término de las fuentes."
+      }
+    ],
+    "regla": {
+      "titulo": "La regla que evita confusiones",
+      "texto": "Excitar e inhibir hablan de la *neurona siguiente*, no de las ganas. Para saber qué pasa con las ganas hay que leer la cadena hasta el final. **Excitar a un freno, frena. Inhibir a un freno, acelera.** En este recorrido la regla explica cómo un opioide, que solo sabe inhibir, consigue disparar la dopamina.",
+      "mecanismo": {
+        "ancho": 330,
+        "alto": 70,
+        "nodos": [
+          {
+            "id": "a",
+            "nombre": "Opioide",
+            "x": 34,
+            "y": 35
+          },
+          {
+            "id": "f",
+            "nombre": "Freno",
+            "sub": "interneurona GABA",
+            "letrero": "el freno calla",
+            "x": 158,
+            "y": 35,
+            "color": "inhibe"
+          },
+          {
+            "id": "s",
+            "nombre": "Dopamina",
+            "sub": "sube",
+            "letrero": "la salida se suelta",
+            "x": 282,
+            "y": 35,
+            "color": "ocre"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "a",
+            "a": "f",
+            "verbo": "inhibe",
+            "etiqueta": "calla"
+          },
+          {
+            "de": "f",
+            "a": "s",
+            "verbo": "inhibe",
+            "etiqueta": "frenaba"
+          }
+        ]
+      }
+    },
+    "nota": "La dopamina aparece en la tabla de [[neurotransmisor|neurotransmisores]] ligada al ánimo, el sueño y el aprendizaje, con el placer como efecto posible; en este recorrido veremos que «placer» es justo la palabra que más hay que vigilar.[^3][^8]",
+    "fuera": "Los opioides propios del cuerpo (endorfinas) y los endocannabinoides, que dan el gusto en los puntos hedónicos del accumbens; la serotonina y la noradrenalina, que los estimulantes también alteran; y la plasticidad del glutamato en la corteza prefrontal, que la fuente nombra como parte del deterioro del control.[^8][^2][^7] Los nombramos y no los dibujamos porque el mecanismo central se sigue con la dopamina sola."
+  },
+  "diagrama": {
+    "ancho": 560,
+    "alto": 400,
+    "piezas": [
+      {
+        "id": "clave",
+        "nombre": "Clave",
+        "rol": "olor, lugar, hora",
+        "color": "gris",
+        "x": 62,
+        "y": 160
+      },
+      {
+        "id": "sustancia",
+        "nombre": "Sustancia",
+        "rol": "cocaína, opioide…",
+        "color": "teja",
+        "x": 68,
+        "y": 320
+      },
+      {
+        "id": "atv",
+        "nombre": "Tegmento ventral",
+        "rol": "dopamina (ATV)",
+        "ficha": "mesencefalo",
+        "color": "ocre",
+        "x": 215,
+        "y": 250
+      },
+      {
+        "id": "accumbens",
+        "nombre": "N. accumbens",
+        "rol": "el querer",
+        "ficha": "ganglios_basales",
+        "color": "carmin",
+        "x": 395,
+        "y": 250,
+        "principal": true
+      },
+      {
+        "id": "hipocampo",
+        "nombre": "Hipocampo",
+        "rol": "dónde y cuándo",
+        "ficha": "hipocampo",
+        "color": "verde",
+        "x": 395,
+        "y": 130
+      },
+      {
+        "id": "prefrontal",
+        "nombre": "C. prefrontal",
+        "rol": "plan y freno",
+        "ficha": "lobulo_frontal",
+        "color": "violeta",
+        "x": 215,
+        "y": 60
+      },
+      {
+        "id": "estriado_dorsal",
+        "nombre": "Estriado dorsal",
+        "rol": "el hábito",
+        "ficha": "ganglios_basales",
+        "color": "azul",
+        "x": 492,
+        "y": 188
+      },
+      {
+        "id": "amigdala_ext",
+        "nombre": "Amígdala ext.",
+        "rol": "el malestar",
+        "ficha": "amigdala",
+        "color": "pizarra",
+        "x": 492,
+        "y": 345
+      }
+    ],
+    "vias": [
+      {
+        "id": "clave_atv",
+        "de": "clave",
+        "a": "atv",
+        "verbo": "excita",
+        "etiqueta": "la clave aprendida"
+      },
+      {
+        "id": "atv_acc",
+        "de": "atv",
+        "a": "accumbens",
+        "verbo": "modula",
+        "etiqueta": "dopamina"
+      },
+      {
+        "id": "sust_atv",
+        "de": "sustancia",
+        "a": "atv",
+        "verbo": "inhibe",
+        "etiqueta": "a un freno"
+      },
+      {
+        "id": "sust_acc",
+        "de": "sustancia",
+        "a": "accumbens",
+        "verbo": "modula",
+        "etiqueta": "dopamina sin tope",
+        "desvio": [
+          40,
+          70
+        ]
+      },
+      {
+        "id": "hip_acc",
+        "de": "hipocampo",
+        "a": "accumbens",
+        "verbo": "excita",
+        "etiqueta": "contexto"
+      },
+      {
+        "id": "pfc_acc",
+        "de": "prefrontal",
+        "a": "accumbens",
+        "verbo": "modula",
+        "etiqueta": "plan y freno"
+      },
+      {
+        "id": "acc_dorsal",
+        "de": "accumbens",
+        "a": "estriado_dorsal",
+        "verbo": "modula",
+        "etiqueta": "con la repetición"
+      },
+      {
+        "id": "amig_acc",
+        "de": "amigdala_ext",
+        "a": "accumbens",
+        "verbo": "modula",
+        "etiqueta": "malestar"
+      }
+    ]
+  },
+  "paradas": [
+    {
+      "id": "inicio",
+      "tipo": "inicio",
+      "titulo": "Cómo puede empezar",
+      "rol": "algo mejor de lo esperado",
+      "pieza": "clave",
+      "lineas": [
+        "**Un refuerzo.** En el condicionamiento operante, reforzar es que una consecuencia aumente la conducta que la produjo; el refuerzo positivo (añadir algo agradable) es la forma más eficaz de enseñar una conducta nueva.[^1] El pan es el caso que vamos a seguir.[^1]",
+        "**Un refuerzo primario o uno aprendido.** Comida, agua, sueño y contacto refuerzan de nacimiento; el dinero, los elogios o una ficha solo refuerzan cuando se han asociado a un refuerzo primario.[^1]",
+        "**Una sustancia.** Entra más adelante, por otra puerta: una que no pasa por los sentidos ni por la saciedad.[^7]"
+      ],
+      "letreros": [
+        {
+          "pieza": "clave",
+          "texto": "huele a pan"
+        }
+      ],
+      "pie": "Todo empieza en algo mejor de lo previsto. Hoy: un pan recién hecho."
+    },
+    {
+      "id": "atv",
+      "tipo": "estructura",
+      "titulo": "Área tegmental ventral",
+      "rol": "fabrica dopamina",
+      "pieza": "atv",
+      "lineas": [
+        "Un grupo de neuronas de [[dopamina]] en el tegmento del [[mesencefalo]], junto a la [[sustancia_negra]]; en los monos de los experimentos clásicos, estas neuronas se activan cuando llega un premio que no se esperaba, por ejemplo una gota de jugo.[^4]",
+        "Su señal es breve, un pulso: no dice «esto es rico», dice «esto fue mejor de lo previsto».[^4]"
+      ],
+      "letreros": [
+        {
+          "pieza": "atv",
+          "texto": "¡mejor de lo previsto!"
+        }
+      ],
+      "pie": "El pulso de dopamina marca la sorpresa, no el sabor."
+    },
+    {
+      "id": "via_dopamina",
+      "tipo": "via",
+      "titulo": "La dopamina sube al accumbens",
+      "rol": "el camino mesolímbico",
+      "piezas": [
+        "atv"
+      ],
+      "vias": [
+        "atv_acc"
+      ],
+      "lineas": [
+        {
+          "texto": "Los axones del área tegmental ventral sueltan dopamina en el núcleo accumbens, la parte ventral del cuerpo estriado; todas las drogas que las personas consumen por placer suben la dopamina ahí, más que en el estriado dorsal.[^5]",
+          "sinapsis": {
+            "de": [
+              "atv"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamina · modula"
+          }
+        },
+        "La dopamina no excita ni inhibe al accumbens como lo haría el glutamato: cambia cuánto responde a lo demás que le llega, y eso es lo que dibujamos como modular.[^11]",
+        "Que estimular este camino es por sí mismo un premio se supo en 1954: ratas con un electrodo en el cerebro apretaban una palanca una y otra vez para darse ellas mismas la corriente.[^9]"
+      ],
+      "llano": "La dopamina es un volumen, no un botón: sube la ganancia del accumbens justo cuando algo salió mejor de lo esperado.",
+      "pie": "Área tegmental ventral → accumbens: el camino de la dopamina."
+    },
+    {
+      "id": "accumbens",
+      "tipo": "estructura",
+      "titulo": "Núcleo accumbens",
+      "rol": "el querer",
+      "pieza": "accumbens",
+      "base": "accumbens",
+      "estado": [
+        {
+          "id": "r1",
+          "texto": "Recibe un pulso de dopamina del área tegmental ventral cuando algo resulta mejor de lo esperado.[^4]"
+        },
+        {
+          "id": "r2",
+          "texto": "Con esa dopamina, el pan pasa a ser algo que vale la pena buscar: es el «querer», la saliencia de incentivo.[^8]"
+        },
+        {
+          "id": "r3",
+          "texto": "El gusto del bocado, el «gustar», lo dan pequeños puntos hedónicos del propio accumbens y el pálido ventral con señales opioides; la dopamina sola no aumenta el gusto.[^8]"
+        }
+      ],
+      "lineas": [
+        "Querer y gustar son dos procesos cerebrales distintos y separables: en ratas, cambiar la dopamina cambia cuánto buscan un premio sin cambiar las muecas de gusto al probarlo.[^8]"
+      ],
+      "letreros": [
+        {
+          "pieza": "accumbens",
+          "texto": "vale la pena buscarlo"
+        }
+      ],
+      "fuera": "Los núcleos vecinos que leen la salida del accumbens (pálido ventral, tálamo) y la devuelven a la corteza: el bucle existe, pero el recorrido se sigue con la entrada de dopamina y la salida al hábito.[^7]",
+      "pie": "Primero la base sola: el accumbens con el primer bocado."
+    },
+    {
+      "id": "via_clave",
+      "tipo": "via",
+      "titulo": "La clave aprende a anunciar",
+      "rol": "la señal se adelanta",
+      "piezas": [
+        "clave"
+      ],
+      "vias": [
+        "clave_atv"
+      ],
+      "lineas": [
+        {
+          "texto": "Tras unas repeticiones, las neuronas de dopamina ya no se activan con el jugo: se activan con la luz que lo anuncia.[^4]",
+          "sinapsis": {
+            "de": [
+              "clave"
+            ],
+            "a": [
+              "atv"
+            ],
+            "verbo": "excita",
+            "etiqueta": "la clave · excita · tras aprender"
+          }
+        },
+        "En las personas pasa igual: las células de dopamina llegan a disparar ante las señales que predicen el premio más que ante el premio; en la adicción, las claves ligadas al consumo disparan picos rápidos que producen el ansia.[^7]"
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "p",
+            "nombre": "Pan",
+            "sub": "el premio",
+            "x": 80,
+            "y": 35,
+            "color": "gris"
+          },
+          {
+            "id": "c",
+            "nombre": "Olor",
+            "sub": "la clave",
+            "letrero": "ahora anuncia",
+            "x": 80,
+            "y": 118,
+            "color": "gris"
+          },
+          {
+            "id": "d",
+            "nombre": "Área tegmental ventral",
+            "sub": "dopamina",
+            "letrero": "el pulso se mudó al olor",
+            "x": 330,
+            "y": 76,
+            "color": "ocre"
+          },
+          {
+            "id": "n",
+            "nombre": "Accumbens",
+            "sub": "querer",
+            "letrero": "giras la cabeza",
+            "x": 530,
+            "y": 76,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "p",
+            "a": "d",
+            "verbo": "excita",
+            "etiqueta": "antes de aprender",
+            "silenciosa": true
+          },
+          {
+            "de": "c",
+            "a": "d",
+            "verbo": "excita",
+            "etiqueta": "después"
+          },
+          {
+            "de": "d",
+            "a": "n",
+            "verbo": "modula",
+            "etiqueta": "dopamina"
+          }
+        ]
+      },
+      "llano": "La dopamina se mueve del premio a lo que lo anuncia. Por eso el olor desde la esquina te hace desviar el paso antes de decidir nada: el pulso ya sonó.",
+      "fuera": "Por dónde llega la clave al área tegmental ventral (corteza, amígdala, hipocampo): las fuentes abiertas de este recorrido no detallan esa entrada, así que la flecha va directa.[^7]",
+      "pie": "Clave → área tegmental ventral: la señal aprendida."
+    },
+    {
+      "id": "atv_error",
+      "tipo": "estructura",
+      "titulo": "Área tegmental ventral, otra vez",
+      "rol": "el error de predicción",
+      "pieza": "atv",
+      "base": "accumbens",
+      "vias": [
+        "atv_acc"
+      ],
+      "lineas": [
+        "Si el premio llega cuando ya se esperaba, las neuronas de dopamina no responden; si el premio esperado no llega, su actividad **baja** justo en el momento en que debía llegar.[^4]",
+        "Por eso se dice que codifican un error de predicción: la diferencia entre el premio recibido y el premio previsto, positiva o negativa.[^4]"
+      ],
+      "efecto": [
+        {
+          "id": "r1",
+          "texto": "Ahora el pulso llega con el olor, que anuncia el pan; el pan en sí, ya previsto, no lo dispara.[^4]"
+        }
+      ],
+      "nuevas": [
+        {
+          "id": "r4",
+          "texto": "Si lo previsto no llega (sin dinero, de largo), la dopamina cae por debajo de su nivel: el vacío de la escena.[^4]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "atv",
+          "texto": "previsto: silencio · ausente: baja"
+        }
+      ],
+      "llano": "La dopamina no es el placer: es el aviso de que algo salió mejor (o peor) de lo previsto. Cuando ya lo prevés, calla; cuando falta, protesta.",
+      "pie": "Recuperamos el estado de la base y lo modificamos encima."
+    },
+    {
+      "id": "hipocampo",
+      "tipo": "estructura",
+      "titulo": "Hipocampo",
+      "rol": "dónde y cuándo",
+      "pieza": "hipocampo",
+      "base": "accumbens",
+      "vias": [
+        "hip_acc"
+      ],
+      "lineas": [
+        "Guarda el contexto de la escena: esa esquina, esa hora, de camino a clase; es la pieza del reconocimiento y de la memoria espacial.[^12]",
+        "En la adicción, las claves que se aprenden no son solo el olor: son los lugares y las personas ligados al consumo, y esas respuestas aprendidas pueden persistir mucho después de dejarlo.[^7]"
+      ],
+      "nuevas": [
+        {
+          "id": "r5",
+          "texto": "Con el contexto del hipocampo, la calle entera se vuelve clave: no hace falta ni el olor.[^12][^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "hipocampo",
+          "texto": "esta esquina, esta hora"
+        }
+      ],
+      "pie": "El hipocampo no da ganas: les pone lugar y fecha. Cómo lo hace está en el recorrido de la memoria."
+    },
+    {
+      "id": "prefrontal",
+      "tipo": "estructura",
+      "titulo": "Corteza prefrontal",
+      "rol": "el plan y el freno",
+      "pieza": "prefrontal",
+      "base": "accumbens",
+      "vias": [
+        "pfc_acc"
+      ],
+      "lineas": [
+        "Es la parte del [[lobulo_frontal|lóbulo frontal]] que sopesa, decide, atribuye importancia a las cosas y vigila los errores; con ella puedes decir «hoy no, que mañana hay examen».[^7]",
+        "Los estimulantes que se usan en el déficit de atención actúan sobre la corteza prefrontal y los ganglios basales, regiones ligadas al control de impulsos.[^2]"
+      ],
+      "nuevas": [
+        {
+          "id": "r6",
+          "texto": "La prefrontal puede frenar la búsqueda: el querer sigue ahí, pero no manda.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "hoy no"
+        }
+      ],
+      "pie": "Final de la primera vuelta: el circuito completo, con freno."
+    },
+    {
+      "id": "via_sustancia",
+      "tipo": "via",
+      "titulo": "Por dónde entran las sustancias",
+      "rol": "cada una por su puerta, todas al mismo sitio",
+      "piezas": [
+        "sustancia"
+      ],
+      "vias": [
+        "sust_atv",
+        "sust_acc"
+      ],
+      "lineas": [
+        {
+          "texto": "**Cocaína y anfetaminas.** La cocaína bloquea la recaptación de dopamina en la sinapsis; las anfetaminas, además, estimulan su liberación: la dopamina se queda más tiempo y en más cantidad en el accumbens.[^2]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamina · sin recaptar · sube"
+          }
+        },
+        {
+          "texto": "**Opioides.** No tocan a las neuronas de dopamina: actúan sobre interneuronas GABA vecinas del área tegmental ventral, las hiperpolarizan y así quitan el freno que esas interneuronas ejercían sobre la dopamina. Inhibir a un freno, acelera.[^6]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "atv"
+            ],
+            "verbo": "inhibe",
+            "etiqueta": "receptor mu · calla al freno GABA"
+          }
+        },
+        "**Alcohol y sedantes** actúan como agonistas del GABA; **la nicotina**, sobre receptores de acetilcolina, que en el sistema nervioso central participa en la alerta y la recompensa.[^2] Por puertas distintas, todas las drogas de consumo suben la dopamina en el accumbens; las sustancias con efecto aversivo la bajan.[^5]"
+      ],
+      "mecanismo": {
+        "ancho": 600,
+        "alto": 155,
+        "nodos": [
+          {
+            "id": "o",
+            "nombre": "Opioide",
+            "sub": "morfina, heroína",
+            "x": 80,
+            "y": 35,
+            "color": "teja"
+          },
+          {
+            "id": "g",
+            "nombre": "Interneurona GABA",
+            "sub": "el freno local",
+            "letrero": "se calla",
+            "x": 300,
+            "y": 35,
+            "color": "inhibe"
+          },
+          {
+            "id": "d",
+            "nombre": "Neurona de dopamina",
+            "sub": "área tegmental ventral",
+            "letrero": "sin freno: dispara",
+            "x": 300,
+            "y": 118,
+            "color": "ocre"
+          },
+          {
+            "id": "n",
+            "nombre": "Accumbens",
+            "sub": "",
+            "letrero": "dopamina arriba",
+            "x": 530,
+            "y": 118,
+            "color": "carmin"
+          }
+        ],
+        "aristas": [
+          {
+            "de": "o",
+            "a": "g",
+            "verbo": "inhibe",
+            "etiqueta": "receptor mu"
+          },
+          {
+            "de": "g",
+            "a": "d",
+            "verbo": "inhibe",
+            "etiqueta": "frenaba"
+          },
+          {
+            "de": "d",
+            "a": "n",
+            "verbo": "modula",
+            "etiqueta": "dopamina"
+          }
+        ]
+      },
+      "llano": "Un opioide solo sabe inhibir y, sin embargo, dispara la dopamina: porque a quien inhibe es al freno. La cocaína no toca el freno: deja la dopamina en la sinapsis más tiempo.",
+      "fuera": "Qué hace cada sustancia fuera de este circuito (los opioides quitan el dolor, el alcohol deprime todo el sistema nervioso) se queda en la ficha de cada una; aquí solo seguimos la puerta a la dopamina.[^2]",
+      "pie": "Puertas distintas, misma salida: más dopamina en el accumbens."
+    },
+    {
+      "id": "accumbens_sin_tope",
+      "tipo": "estructura",
+      "titulo": "Núcleo accumbens, otra vez",
+      "rol": "sin tope",
+      "pieza": "accumbens",
+      "base": "accumbens",
+      "vias": [
+        "sust_acc"
+      ],
+      "lineas": [
+        "Con un premio natural, las células de dopamina dejan de disparar cuando el premio se repite y ya está previsto: el pan del día quince no sorprende a nadie.[^7]",
+        "Una droga se salta esa saciedad: sube la dopamina de forma directa cada vez, sin tope, y por eso el consumo compulsivo aparece con drogas mucho más que con premios naturales.[^7]",
+        "Con el uso repetido, el querer se sensibiliza: se vuelve más intenso y lo disparan las claves, sin que el gustar aumente, y a veces disminuyendo.[^8]"
+      ],
+      "efecto": [
+        {
+          "id": "r1",
+          "texto": "Con la sustancia, el pulso de dopamina llega siempre, aunque ya esté previsto: no se sacia.[^7]"
+        },
+        {
+          "id": "r2",
+          "texto": "El querer está sensibilizado: más fuerte, disparado por las claves, y separado del gustar, que no crece.[^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "accumbens",
+          "texto": "quiero más, aunque ya no me guste tanto"
+        }
+      ],
+      "llano": "Quien tiene una adicción quiere la sustancia cada vez más y la disfruta cada vez menos. No es una contradicción: son dos piezas distintas, y la droga solo infla una.",
+      "pie": "Mismo accumbens, otra intensidad: la base cambia por dentro."
+    },
+    {
+      "id": "estriado_dorsal",
+      "tipo": "estructura",
+      "titulo": "Estriado dorsal",
+      "rol": "el hábito",
+      "pieza": "estriado_dorsal",
+      "base": "accumbens",
+      "mantener": [
+        "accumbens"
+      ],
+      "vias": [
+        "acc_dorsal"
+      ],
+      "lineas": [
+        "Con la repetición, el control de la conducta se desplaza del accumbens al estriado dorsal ([[nucleo_caudado|caudado]] y [[putamen]]): la búsqueda se vuelve automática, un hábito disparado por la clave, sin que haga falta un plan.[^7]",
+        "Los programas de refuerzo lo alimentan: cuando el premio llega tras un número imprevisible de intentos (razón variable), la conducta es alta, constante y la que más resiste a extinguirse; la fuente lo da como una razón de que el juego de azar enganche tanto.[^1]"
+      ],
+      "nuevas": [
+        {
+          "id": "r7",
+          "texto": "Repetido, el control pasa al estriado dorsal: automático, sin plan, disparado por la clave.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "estriado_dorsal",
+          "texto": "sin pensarlo"
+        }
+      ],
+      "fuera": "Cómo se pasa el control del estriado ventral al dorsal (los bucles con la dopamina de la sustancia negra) no está en las fuentes abiertas de este recorrido; la flecha «con la repetición» es la lectura didáctica del desplazamiento que la fuente describe.[^7]",
+      "pie": "Nueva pieza: el hábito, que ya no necesita al freno para fallar."
+    },
+    {
+      "id": "amigdala_ext",
+      "tipo": "estructura",
+      "titulo": "Amígdala extendida",
+      "rol": "el malestar",
+      "pieza": "amigdala_ext",
+      "base": "accumbens",
+      "vias": [
+        "amig_acc"
+      ],
+      "lineas": [
+        "Con la exposición repetida, los circuitos del estrés de la [[amigdala|amígdala]] extendida, en el prosencéfalo basal, se adaptan: sus transmisores de estrés (factor liberador de corticotropina, dinorfina) quedan hiperactivos y producen malestar cuando falta la sustancia.[^7]",
+        "Los síntomas de abstinencia suelen ser lo contrario del efecto de la droga: agitación tras un sedante, por ejemplo.[^2]",
+        "Quitar algo desagradable también refuerza (refuerzo negativo): ahora la sustancia se busca para aliviar el malestar, no por el gusto.[^1][^7]"
+      ],
+      "nuevas": [
+        {
+          "id": "r8",
+          "texto": "Sin la sustancia, malestar (CRF, dinorfina): ahora también se busca para quitárselo de encima.[^7]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "amigdala_ext",
+          "texto": "sin ella, estoy mal"
+        }
+      ],
+      "llano": "Al principio se consume para sentirse bien; después, para dejar de sentirse mal. La segunda razón la pone una pieza que al principio no estaba en el circuito.",
+      "pie": "Se añade al circuito; cambia por qué se busca la sustancia."
+    },
+    {
+      "id": "prefrontal_gastado",
+      "tipo": "estructura",
+      "titulo": "Corteza prefrontal, otra vez",
+      "rol": "el freno gastado",
+      "pieza": "prefrontal",
+      "base": "accumbens",
+      "vias": [
+        "pfc_acc"
+      ],
+      "lineas": [
+        "En la adicción, la señal de dopamina en la corteza prefrontal baja, y con ella la autorregulación, la toma de decisiones, la flexibilidad y la vigilancia de los errores; eso explica que alguien pueda querer dejarlo con toda sinceridad y no lograrlo.[^7]",
+        "Contra lo que se pensaba, en las personas con adicción la droga produce **menos** subida de dopamina que en las demás: la respuesta está embotada, también para los premios que no son la droga.[^7]"
+      ],
+      "efecto": [
+        {
+          "id": "r6",
+          "texto": "El freno prefrontal falla: menos dopamina en la prefrontal, peor control; quiere parar y no lo consigue.[^7]"
+        },
+        {
+          "id": "r3",
+          "texto": "Lo demás (comida, compañía, logros) produce menos: la respuesta de dopamina está embotada; el gusto no creció.[^7][^8]"
+        }
+      ],
+      "letreros": [
+        {
+          "pieza": "prefrontal",
+          "texto": "quiero parar… y no"
+        }
+      ],
+      "llano": "El acelerador se volvió sensible a la clave, el gusto se apagó, el malestar empuja y el freno perdió fuerza. Las cuatro cosas a la vez son la adicción.",
+      "pie": "Última estructura: el estado de la base, con el freno gastado."
+    },
+    {
+      "id": "via_ciclo",
+      "tipo": "via",
+      "titulo": "El ciclo de tres etapas",
+      "rol": "una vuelta que se repite",
+      "piezas": [
+        "accumbens",
+        "amigdala_ext",
+        "prefrontal"
+      ],
+      "vias": [
+        "sust_acc",
+        "amig_acc",
+        "pfc_acc"
+      ],
+      "lineas": [
+        {
+          "texto": "**Atracón e intoxicación.** El consumo y la subida de dopamina en el accumbens y el estriado dorsal.[^7]",
+          "sinapsis": {
+            "de": [
+              "sustancia"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "dopamina · sin tope"
+          }
+        },
+        {
+          "texto": "**Abstinencia y afecto negativo.** El malestar de la amígdala extendida cuando la sustancia falta.[^7]",
+          "sinapsis": {
+            "de": [
+              "amigdala_ext"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "CRF, dinorfina · malestar"
+          }
+        },
+        {
+          "texto": "**Preocupación y anticipación.** El ansia, con una corteza prefrontal que ya no frena; la fuente llama a estas tres etapas una división heurística, útil para enseñar, no tres compartimentos.[^7]",
+          "sinapsis": {
+            "de": [
+              "prefrontal"
+            ],
+            "a": [
+              "accumbens"
+            ],
+            "verbo": "modula",
+            "etiqueta": "freno debilitado"
+          }
+        }
+      ],
+      "llano": "Consumir, estar mal sin consumir, pensar en consumir: tres etapas, tres piezas, y la vuelta empieza otra vez.",
+      "pie": "Tres etapas sobre el mismo diagrama: accumbens, amígdala extendida, prefrontal."
+    }
+  ],
+  "caso": {
+    "titulo": "El fármaco que hizo apostar",
+    "subtitulo": "enfermos de Parkinson con agonistas de la dopamina",
+    "parrafos": [
+      "En la enfermedad de Parkinson mueren neuronas de [[dopamina]] de la [[sustancia_negra]], y uno de los tratamientos son los agonistas de la dopamina: fármacos que imitan a la dopamina en sus receptores.[^3][^10]",
+      "En 2010 se estudió a 3090 pacientes de Parkinson en 46 centros de Estados Unidos y Canadá: el 13,6 % tenía algún trastorno del control de impulsos (juego patológico 5 %, compras compulsivas 5,7 %, conducta sexual compulsiva 3,5 %, atracones 4,3 %).[^10] Entre quienes tomaban un agonista de la dopamina, el 17,1 %; entre quienes no, el 6,9 %: entre dos y tres veces y media más probabilidad.[^10]"
+    ],
+    "pregunta": "Si a alguien le das un fármaco que imita a la dopamina, ¿qué predices con lo visto en el tren: que disfrutará más de las cosas, o que las buscará más?",
+    "giro": {
+      "titulo": "El giro",
+      "parrafos": [
+        "Lo que apareció no fue más placer: fue más búsqueda compulsiva, de apuestas, compras, sexo o comida.[^10] La teoría de la sensibilización del incentivo usa justo este caso: inflar la señal de dopamina infla el querer, no el gustar, y lo extiende a conductas sin sustancia como el juego o las compras.[^8]",
+        "Es la misma lección que la cocaína y el pan, vista desde una pastilla: la dopamina no es la molécula del placer, es la del «vale la pena ir a por ello».[^8][^4]"
+      ]
+    }
+  },
+  "si_falla": {
+    "titulo": "Trastorno por consumo de sustancias",
+    "subtitulo": "cuando el circuito ya no se sacia ni se frena",
+    "parrafos": [
+      "Una persona con trastorno por consumo sigue usando la sustancia a pesar de consecuencias adversas importantes, y a menudo consume más de lo que pretendía; los criterios están en el DSM-5.[^2]",
+      "La tolerancia es necesitar cada vez más para el efecto que antes daban dosis menores, lo que puede llevar a la sobredosis; la abstinencia es el conjunto de síntomas al dejar de consumir, normalmente contrarios al efecto de la droga.[^2] La dependencia física son cambios en funciones del cuerpo; la psicológica es una necesidad emocional de la droga, el ansia, que el DSM-5 añadió a sus criterios.[^2]"
+    ],
+    "sintomas": [
+      {
+        "texto": "Necesita más cantidad para el mismo efecto (tolerancia)",
+        "pieza": "accumbens",
+        "etiqueta": "respuesta de dopamina embotada"
+      },
+      {
+        "texto": "Malestar, agitación o tristeza al dejarlo",
+        "pieza": "amigdala_ext",
+        "etiqueta": "CRF y dinorfina hiperactivos"
+      },
+      {
+        "texto": "El ansia se dispara con ciertos lugares y personas, años después",
+        "pieza": "hipocampo",
+        "etiqueta": "claves y contexto aprendidos"
+      },
+      {
+        "texto": "Quiere dejarlo de verdad y no lo consigue",
+        "pieza": "prefrontal",
+        "etiqueta": "freno con poca dopamina"
+      },
+      {
+        "texto": "Consume de forma automática, sin decidirlo",
+        "pieza": "estriado_dorsal",
+        "etiqueta": "hábito"
+      },
+      {
+        "texto": "Lo demás ya no le interesa",
+        "pieza": "accumbens",
+        "etiqueta": "menos respuesta a premios naturales"
+      }
+    ],
+    "nota": "Criterios y definiciones tomados de OpenStax Psychology 2e §4.5; la asignación de cada síntoma a una pieza sigue las tres etapas de Volkow, Koob y McLellan 2016 y es la lectura didáctica de este recorrido, no una afirmación de las fuentes sobre cada paciente.",
+    "fuera": "Los tratamientos: la fuente dice que los fármacos actuales son limitados y que uno eficaz tendría que revertir la hiperreactividad a las claves sin anular la motivación normal; qué funciona es otra clase.[^8] También la vulnerabilidad: genética, sexo, estrés y vía de consumo cambian quién se sensibiliza, y no las explicamos aquí.[^8]"
+  },
+  "vuelta": {
+    "titulo": "Los mismos cinco momentos, ahora con nombre",
+    "texto": "Esto es lo que vale la pena llevarse: la dopamina no es el placer, es el aviso de «mejor de lo previsto» que se muda a lo que lo anuncia. La adicción no es querer algo que gusta mucho: es un querer inflado y sin tope, un gusto apagado, un malestar nuevo y un freno gastado, sobre las mismas piezas que la panadería.",
+    "pregunta": "Alguien que lleva meses sin consumir pasa por el barrio donde consumía y siente un ansia enorme, aunque ya no recuerda la sustancia como algo agradable. ¿Qué piezas explican cada parte de esa frase?",
+    "momentos": [
+      {
+        "texto": "El primer bocado es mejor de lo que esperabas.",
+        "pieza": "atv",
+        "etiqueta": "área tegmental ventral → accumbens: pulso de dopamina"
+      },
+      {
+        "texto": "Al día siguiente, el olor desde la esquina ya te hace desviar el paso.",
+        "pieza": "clave",
+        "etiqueta": "la dopamina se mudó a la clave; hipocampo: la esquina"
+      },
+      {
+        "texto": "El pan sabe igual, pero lo buscas más.",
+        "pieza": "accumbens",
+        "etiqueta": "querer (dopamina) ≠ gustar (opioides)"
+      },
+      {
+        "texto": "Sin dinero, pasas de largo y sientes un vacío.",
+        "pieza": "atv",
+        "etiqueta": "error de predicción negativo"
+      },
+      {
+        "texto": "Al mes tomas esa calle sin pensarlo, aunque te propusiste no hacerlo.",
+        "pieza": "estriado_dorsal",
+        "etiqueta": "hábito (estriado dorsal) frente a freno (prefrontal)"
+      }
+    ]
+  },
+  "ejercicios": [
+    {
+      "tipo": "opcion",
+      "pregunta": "«La dopamina es la molécula del placer.» ¿Qué dice el recorrido?",
+      "pieza": "accumbens",
+      "opciones": [
+        {
+          "texto": "Es cierto: a más dopamina, más gusto.",
+          "correcta": false,
+          "porque": "Cambiar la dopamina en ratas cambia cuánto buscan el premio, no las muecas de gusto; el gusto depende de puntos hedónicos con señales opioides.[^8]"
+        },
+        {
+          "texto": "Es impreciso: la dopamina marca «mejor de lo previsto» y da el querer; el gusto lo ponen otras señales.",
+          "correcta": true,
+          "porque": "Las neuronas de dopamina codifican el error de predicción, y el querer y el gustar son procesos separables.[^4][^8]"
+        },
+        {
+          "texto": "Es falso: la dopamina solo sirve para el movimiento.",
+          "correcta": false,
+          "porque": "Participa en el movimiento (de ahí el Parkinson), pero también en el ánimo, el sueño, el aprendizaje y la recompensa.[^3]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Un opioide inhibe neuronas del área tegmental ventral. ¿Cómo consigue entonces subir la dopamina?",
+      "pieza": "atv",
+      "opciones": [
+        {
+          "texto": "Porque las neuronas que inhibe son interneuronas GABA que frenaban a las de dopamina: inhibir a un freno, acelera.",
+          "correcta": true,
+          "porque": "Los opioides hiperpolarizan interneuronas GABA locales por receptores mu y así desinhiben a las neuronas de dopamina.[^6]"
+        },
+        {
+          "texto": "Porque bloquea la recaptación de dopamina, como la cocaína.",
+          "correcta": false,
+          "porque": "Eso es lo que hace la cocaína; los opioides actúan sobre receptores opioides, no sobre el transportador de dopamina.[^2][^6]"
+        },
+        {
+          "texto": "No la sube: los opioides solo quitan el dolor.",
+          "correcta": false,
+          "porque": "Los opiáceos suben la dopamina en el accumbens, como las demás drogas de consumo.[^5]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "¿Por qué el olor de la panadería te hace girar la cabeza antes de que decidas nada?",
+      "pieza": "clave",
+      "opciones": [
+        {
+          "texto": "Porque el olor en sí es un refuerzo primario.",
+          "correcta": false,
+          "porque": "El refuerzo primario es el pan; el olor es una clave que se asoció a él, como un refuerzo secundario.[^1]"
+        },
+        {
+          "texto": "Porque, tras aprender, el pulso de dopamina se dispara con la clave que anuncia el premio, no con el premio.",
+          "correcta": true,
+          "porque": "Es el desplazamiento del error de predicción al estímulo que predice el premio; en personas, las claves disparan picos rápidos de dopamina.[^4][^7]"
+        },
+        {
+          "texto": "Porque la corteza prefrontal decidió comprar antes de que te dieras cuenta.",
+          "correcta": false,
+          "porque": "La prefrontal es el plan y el freno; el giro automático lo pone la clave sobre la dopamina y, con repetición, el hábito del estriado dorsal.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Una máquina tragamonedas paga tras un número imprevisible de jugadas. ¿Qué programa de refuerzo es y qué conducta produce?",
+      "pieza": "estriado_dorsal",
+      "opciones": [
+        {
+          "texto": "Intervalo fijo: respuesta baja con pausas tras cada premio.",
+          "correcta": false,
+          "porque": "El intervalo fijo es el menos productivo y el que antes se extingue; no es el de las máquinas.[^1]"
+        },
+        {
+          "texto": "Razón variable: respuesta alta y constante, la que más resiste a extinguirse.",
+          "correcta": true,
+          "porque": "La fuente lo da como una de las razones de que el juego enganche tanto y cueste tanto dejarlo.[^1]"
+        },
+        {
+          "texto": "Refuerzo continuo: cada jugada paga.",
+          "correcta": false,
+          "porque": "El continuo es el más rápido para aprender algo nuevo, pero también se extingue pronto cuando deja de pagar.[^1]"
+        }
+      ]
+    },
+    {
+      "tipo": "opcion",
+      "pregunta": "Una persona con adicción dice que ya no disfruta la sustancia y aun así la consume. ¿Qué dos piezas lo explican mejor?",
+      "pieza": "amigdala_ext",
+      "opciones": [
+        {
+          "texto": "Un querer sensibilizado por las claves y un malestar de la amígdala extendida que el consumo alivia.",
+          "correcta": true,
+          "porque": "El querer se infla sin que el gusto crezca, y la abstinencia añade un refuerzo negativo: consumir para dejar de estar mal.[^8][^7]"
+        },
+        {
+          "texto": "Un gusto cada vez mayor y un hipocampo que lo recuerda.",
+          "correcta": false,
+          "porque": "El gusto no aumenta y a veces disminuye; lo que crece es el querer.[^8]"
+        },
+        {
+          "texto": "Una corteza prefrontal que ha decidido seguir.",
+          "correcta": false,
+          "porque": "Al contrario: la prefrontal quiere parar, pero con menos dopamina frena peor.[^7]"
+        }
+      ]
+    },
+    {
+      "tipo": "abierta",
+      "pregunta": "Un amigo te dice que la adicción es «falta de voluntad». Con el tren, explícale qué cuatro cambios ocurren en el circuito y por qué «voluntad» es solo una de las piezas.",
+      "respuesta": "Una respuesta posible: (1) la dopamina sube sin tope y el querer queda sensibilizado y disparado por las claves;[^7][^8] (2) el gusto no crece y la respuesta a los demás premios se embota;[^8][^7] (3) la amígdala extendida produce malestar cuando falta la sustancia, y consumir lo alivia;[^7] (4) la corteza prefrontal, con menos dopamina, frena peor, así que el deseo de parar es sincero y aun así no basta.[^7] La «voluntad» es la cuarta pieza, y es la que la propia adicción debilita.[^7]"
+    }
+  ],
+  "fuentes": [
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §6.3 Operant Conditioning",
+      "paginas": "apartados Reinforcement, Primary and Secondary Reinforcers, Reinforcement Schedules",
+      "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §4.5 Substance Use and Abuse",
+      "paginas": "apartados Substance Use Disorders, Stimulants, Opioids, Depressants",
+      "url": "https://openstax.org/books/psychology-2e/pages/4-5-substance-use-and-abuse"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §3.2 Cells of the Nervous System",
+      "paginas": "tabla 3.1 y apartado Neurotransmitters",
+      "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system"
+    },
+    {
+      "obra": "Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. Science",
+      "edicion": "1997;275(5306)",
+      "paginas": "1593-1599",
+      "doi": "10.1126/science.275.5306.1593"
+    },
+    {
+      "obra": "Di Chiara G, Imperato A. Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats. Proceedings of the National Academy of Sciences",
+      "edicion": "1988;85(14)",
+      "paginas": "5274-5278",
+      "doi": "10.1073/pnas.85.14.5274"
+    },
+    {
+      "obra": "Johnson SW, North RA. Opioids excite dopamine neurons by hyperpolarization of local interneurons. Journal of Neuroscience",
+      "edicion": "1992;12(2)",
+      "paginas": "483-488",
+      "doi": "10.1523/JNEUROSCI.12-02-00483.1992"
+    },
+    {
+      "obra": "Volkow ND, Koob GF, McLellan AT. Neurobiologic advances from the brain disease model of addiction. New England Journal of Medicine",
+      "edicion": "2016;374(4)",
+      "paginas": "363-371",
+      "doi": "10.1056/NEJMra1511480"
+    },
+    {
+      "obra": "Berridge KC, Robinson TE. Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist",
+      "edicion": "2016;71(8)",
+      "paginas": "670-679",
+      "doi": "10.1037/amp0000059"
+    },
+    {
+      "obra": "Olds J, Milner P. Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain. Journal of Comparative and Physiological Psychology",
+      "edicion": "1954;47(6)",
+      "paginas": "419-427",
+      "doi": "10.1037/h0058775"
+    },
+    {
+      "obra": "Weintraub D, Koester J, Potenza MN, et al. Impulse control disorders in Parkinson disease: a cross-sectional study of 3090 patients. Archives of Neurology",
+      "edicion": "2010;67(5)",
+      "paginas": "589-595",
+      "doi": "10.1001/archneurol.2010.65"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §12.5 Communication Between Neurons",
+      "paginas": "apartados Graded Potentials y Synapses",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons"
+    },
+    {
+      "obra": "Spielman RM, Jenkins WJ, Lovett MD. Psychology 2e. Houston: OpenStax",
+      "edicion": "2020, §8.2 Parts of the Brain Involved with Memory",
+      "paginas": "apartado The Hippocampus",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-2-parts-of-the-brain-involved-with-memory"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador"
+}
