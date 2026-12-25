@@ -1,0 +1,20 @@
+{
+  "id": "hipotalamo",
+  "idioma": "en",
+  "nombre": "Hypothalamus",
+  "sinonimos": [
+    "floor of the third ventricle"
+  ],
+  "anatomia": [
+    "It lies below and in front of the [[talamo]] and forms the floor and the lower part of the walls of the third [[ventriculo]].[^1][^2][^3] In front it is bounded by the optic chiasm and behind by the mammillary bodies; below, the tuber cinereum and the median eminence continue into the infundibular stalk, from which the [[hipofisis]] hangs; laterally, the [[capsula_interna|internal capsule]].[^4][^2]",
+    "It is described in three longitudinal zones (periventricular, medial and lateral) and three regions from front to back (anterior, tuberal and posterior), with eleven main [[nucleo|nuclei]].[^4] Among them: the supraoptic, just above the chiasm, and the paraventricular, both neuroendocrine; the [[nucleo_supraquiasmatico|suprachiasmatic]], the circadian clock; the arcuate, in the floor of the tuberal region, neuroendocrine; the ventromedial and the lateral tuberal complex, for appetite; and the mammillary nuclei, for emotion and [[memoria]].[^4]"
+  ],
+  "fisiologia": [
+    "It is the centre of [[homeostasis]]: it concentrates the nuclei in which the set points of the organism are encoded.[^4] It is the executive region of the [[sistema_nervioso_autonomo]] and of the endocrine system, and it also controls the [[sistema_limbico|limbic system]].[^1][^4] It regulates temperature, food intake and fluid balance, and its suprachiasmatic nucleus is the master clock of the [[ritmo_circadiano|circadian rhythms]].[^4]",
+    "It controls the [[hipofisis]] in two ways.[^5] The magnocellular neurons of the supraoptic and paraventricular nuclei send their axons to the neurohypophysis and release vasopressin and oxytocin directly into the blood.[^5][^2] The parvocellular neurons of the arcuate, the paraventricular and other nuclei release releasing and inhibiting [[hormona|hormones]] into the capillaries of the median eminence, which the hypophyseal portal circulation carries to the adenohypophysis.[^5][^2]",
+    "Its circuitry is the most complex in the brain: it exchanges fibres with the limbic system through the medial forebrain bundle, the fornix and the stria terminalis, receives fibres carrying [[noradrenalina|noradrenaline]] and [[serotonina|serotonin]] from the brainstem, and its descending outputs end in the parasympathetic nuclei of the brainstem.[^4]"
+  ],
+  "ejes": {
+    "partes": "By part"
+  }
+}

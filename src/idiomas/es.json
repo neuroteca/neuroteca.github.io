@@ -164,5 +164,12 @@
   "recorrido_incorrecto": "No es así.",
   "recorrido_ver_respuesta": "Ver una respuesta posible",
   "recorrido_ver_parada": "Volver a la parada: {nombre}",
-  "recorrido_marcador": "{aciertos} de {total} aciertos a la primera"
+  "recorrido_marcador": "{aciertos} de {total} aciertos a la primera",
+  "prueba_titulo": "Modo prueba activo.",
+  "prueba_texto": "Este navegador anota qué páginas de Neuroteca abres y cuánto tiempo pasas en cada una. Nada se envía a ningún sitio: al terminar, pulsa «Copiar registro» y pégalo en el formulario.",
+  "prueba_paginas": "{n} páginas anotadas",
+  "prueba_copiar": "Copiar registro",
+  "prueba_copiado": "Registro copiado. Si no, selecciona el texto de abajo y cópialo.",
+  "prueba_terminar": "Terminar y borrar",
+  "prueba_registro_aria": "Registro de uso, para copiar"
 }

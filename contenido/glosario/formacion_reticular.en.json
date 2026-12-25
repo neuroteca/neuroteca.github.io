@@ -1,0 +1,11 @@
+{
+  "id": "formacion_reticular",
+  "idioma": "en",
+  "nombre": "Reticular formation",
+  "sinonimos": [],
+  "definicion": "A diffuse network of grey matter that runs the whole length of the brainstem, without sharp boundaries.",
+  "explicacion": [
+    "It is a large, loosely organised collection of neurons spread through the [[mesencefalo]], the [[puente]] and the [[bulbo_raquideo]].[^1][^2][^3] It contains the [[nucleos_del_rafe]] and takes part in sleep and wakefulness, in attention and in the overall level of activity of the [[telencefalo|cerebrum]].[^1]",
+    "Its pontine and medullary portions give rise to the reticulospinal [[tracto|tracts]], which support posture, balance and the coarse control of the muscles of the trunk and the root of the limbs.[^2] It sends [[fibra_musgosa|mossy fibres]] to the [[cerebelo]] and receives the output of its [[nucleo_fastigio]].[^4]"
+  ]
+}

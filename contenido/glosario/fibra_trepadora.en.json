@@ -1,0 +1,11 @@
+{
+  "id": "fibra_trepadora",
+  "idioma": "en",
+  "nombre": "Climbing fibre",
+  "sinonimos": [],
+  "definicion": "An axon that arises in the inferior olive and powerfully excites a single Purkinje cell.",
+  "explicacion": [
+    "They arise exclusively in the [[oliva_inferior]] of the [[bulbo_raquideo]].[^1] They make excitatory projections onto the cerebellar nuclei and onto the [[celula_de_purkinje|Purkinje cells]]; each Purkinje cell receives a single, extremely powerful input from one climbing fibre.[^1]",
+    "They are thought to carry the error signal: when a movement does not turn out as expected, the climbing fibre fires, calcium enters the Purkinje cell and the strength of its [[sinapsis|synapses]] with the parallel fibres changes.[^1] This is the proposed mechanism of cerebellar motor learning, which is lost when the cerebellum is damaged.[^1]"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "lateralizacion_hemisferica",
+  "idioma": "en",
+  "nombre": "Hemispheric lateralisation",
+  "sinonimos": [
+    "hemispheric dominance"
+  ],
+  "definicion": "The unequal distribution of a function between the two cerebral hemispheres.",
+  "explicacion": [
+    "Language is lateralised to the left hemisphere in about 95 % of the population, somewhat less among left-handers than among right-handers.[^1][^2] The evidence comes from lesion studies, functional imaging, electrical stimulation during surgery and patients whose [[cuerpo_calloso|corpus callosum]] has been sectioned.[^2]",
+    "The right hemisphere produces and understands prosody, the intonation of speech.[^2] Each hemisphere controls the opposite side of the body.[^1]"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dermatoma",
+  "idioma": "en",
+  "nombre": "Dermatome",
+  "sinonimos": [],
+  "definicion": "A strip of skin innervated by the sensory fibres of a single spinal nerve.",
+  "explicacion": [
+    "Each [[segmentos_medulares|segment]] of the [[medula_espinal]] innervates one dermatome through the [[ganglio]] of its posterior root.[^1] The [[nervio_espinal|spinal nerves]] connect to the skin in an orderly way, so that testing sensation by dermatomes locates the level of a lesion.[^2]"
+  ]
+}

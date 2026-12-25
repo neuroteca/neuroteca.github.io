@@ -1,0 +1,13 @@
+{
+  "id": "sistema_limbico",
+  "idioma": "en",
+  "nombre": "Limbic system",
+  "sinonimos": [
+    "limbic lobe"
+  ],
+  "definicion": "A set of structures at the border between the neocortex and the subcortical structures, tied to emotion, memory and behaviour.",
+  "explicacion": [
+    "“Limbic” comes from the Latin limbus, border: it lies between the neocortex and the subcortical structures.[^1] It comprises the [[hipocampo|hippocampal]] formation, the [[amigdala|amygdala]], the [[nucleos_septales]] and the [[circunvolucion_cingulada|cingulate]], [[corteza_entorrinal|entorhinal]], perirhinal and [[circunvolucion_parahipocampal|parahippocampal]] cortices; some authors add parts of the [[hipotalamo]], the [[talamo]], the [[formacion_reticular]] and olfactory areas.[^1]",
+    "Its cortex, the cingulate and parahippocampal gyri of the medial surface of the hemisphere, forms the so-called [[lobulo_limbico|limbic lobe]], which is not a true lobe.[^2][^5] That limbic cortex is the part of the cerebral cortex that belongs to the system, which is involved in emotion, [[memoria]] and behaviour.[^3] The hypothalamus controls the limbic system, and the amygdala sends the autonomic responses of emotion through it.[^3][^4]"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ganglios_basales",
+  "idioma": "en",
+  "nombre": "Basal ganglia",
+  "sinonimos": [
+    "basal nuclei",
+    "corpus striatum"
+  ],
+  "anatomia": [
+    "A set of [[nucleo|nuclei]] located deep in the [[telencefalo]], beneath the [[corteza_cerebral]].[^1] In the telencephalon they are the [[nucleo_caudado|caudate nucleus]], the [[putamen]], the [[nucleo_accumbens]] and the [[globo_palido]], which together form the corpus striatum; working with them are the subthalamic nucleus, of the [[subtalamo]], and the [[sustancia_negra]], of the [[mesencefalo]].[^2][^4]",
+    "Caudate and putamen form the striatum: the same tissue, separated by the anterior limb of the [[capsula_interna]] and joined by bridges of cells; putamen and globus pallidus form the lentiform nucleus.[^2][^1][^4] The globus pallidus has an external and an internal segment, and the substantia nigra a dopaminergic pars compacta and a pars reticulata.[^1][^2]"
+  ],
+  "fisiologia": [
+    "They do not initiate voluntary movement: they permit and regulate it by acting on the motor programmes stored in the cortex, and they compare what the cortex processes with the overall state of activity of the nervous system to influence whether a movement happens.[^2][^1]",
+    "All their input arrives from the cortex to the striatum.[^1] The output arises in the internal segment of the globus pallidus and in the pars reticulata of the substantia nigra, both GABAergic, which tonically inhibit the ventral anterior and ventral lateral nuclei of the [[talamo]].[^2]",
+    "Two internal pathways compete.[^1] In the direct pathway, the striatum inhibits the internal pallidum, the thalamus is disinhibited and excites the cortex: a “double negative”.[^2][^1] In the indirect pathway, the striatum inhibits the external pallidum, which stops restraining the subthalamic nucleus, which excites the internal pallidum, and the thalamus is more inhibited.[^2][^1] The [[dopamina]] of the pars compacta excites the direct pathway through D1 receptors and inhibits the indirect one through D2 receptors.[^2][^1]",
+    "Other, similar loops pass through the prefrontal and limbic cortices and select cognitive and emotional programmes; the striatum supports the [[memoria]] of skills and habits.[^2][^3] Their failure produces movement disorders: the loss of the dopaminergic neurons causes Parkinson's disease, with slowness, rigidity and resting tremor; the loss of the striatal neurons of the indirect pathway, Huntington's chorea.[^2]"
+  ],
+  "ejes": {
+    "partes": "By part"
+  },
+  "vistazo": {
+    "que_hace": "They do not initiate movement: they select and regulate the motor, cognitive and emotional programmes of the cortex, and store habits.[^2][^1][^3]",
+    "si_falla": "Parkinson's disease if dopamine is missing (slowness, rigidity, resting tremor); Huntington's chorea if the indirect pathway is lost.[^2]",
+    "conexiones": "All their input arrives from the cortex to the striatum; their output, through the internal pallidum and the substantia nigra pars reticulata, inhibits the thalamus, which returns to the cortex.[^1][^2]",
+    "neurotransmisores": "The output of the internal pallidum is GABAergic; the dopamine of the substantia nigra excites the direct pathway (D1) and inhibits the indirect one (D2).[^2][^1]"
+  }
+}

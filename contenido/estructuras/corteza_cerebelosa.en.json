@@ -1,0 +1,14 @@
+{
+  "id": "corteza_cerebelosa",
+  "idioma": "en",
+  "nombre": "Cerebellar cortex",
+  "sinonimos": [],
+  "anatomia": [
+    "A layer of [[sustancia_gris]] that covers the whole surface of the [[cerebelo]], folded into [[folia]] like the cortex of the [[telencefalo|cerebrum]].[^1][^2][^3] It contains almost all the neurons of the cerebellum: the granule cells alone are more than half of the neurons of the entire brain.[^1]",
+    "It has three layers.[^1] The granular layer, the deepest, is made of some 5 × 10¹⁰ small, tightly packed granule cells.[^1] The Purkinje layer, in the middle, is a single cell thick.[^1] The molecular layer, the outermost, is formed by the axons of the granule cells and the dendrites of the [[celula_de_purkinje|Purkinje cells]], plus a few interneurons: Golgi, basket and stellate cells.[^1]"
+  ],
+  "fisiologia": [
+    "It receives two kinds of input, both excitatory.[^1] The [[fibra_musgosa|mossy fibres]], which come from the [[nucleos_pontinos]], the [[medula_espinal|spinal cord]], the [[formacion_reticular]] and the [[nucleos_vestibulares]], excite the granule cells; the axons of these, the parallel fibres, make excitatory [[sinapsis|synapses]] with the Purkinje cells.[^1] The [[fibra_trepadora|climbing fibres]], which arise only in the [[oliva_inferior]], give each Purkinje cell a single, extremely powerful input.[^1]",
+    "The Purkinje cell is the only output of the cortex and is inhibitory: it fires about 70 impulses per second at rest and tonically restrains the cerebellar [[nucleo|nuclei]].[^1] Climbing fibre activity can lastingly change the strength of the synapses between the parallel fibres and the Purkinje cell; that change is the proposed cellular basis of cerebellar motor learning.[^1]"
+  ]
+}

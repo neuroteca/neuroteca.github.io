@@ -1,0 +1,13 @@
+{
+  "id": "motoneurona",
+  "idioma": "en",
+  "nombre": "Motor neuron",
+  "sinonimos": [
+    "motoneuron"
+  ],
+  "definicion": "A neuron whose axon leaves the central nervous system to make a muscle contract.",
+  "explicacion": [
+    "Alpha motor neurons, or lower motor neurons, innervate skeletal muscle: those for the trunk and limbs lie in the anterior horn of the [[sustancia_gris_medular|spinal grey matter]] and those for the head in the motor nuclei of the [[tronco_encefalico]].[^1] A motor neuron and all the muscle fibres it innervates form a motor unit, and those that innervate the same muscle are grouped in the same nucleus.[^1] Sherrington called them the “final common pathway”: every command to move passes through them.[^1]",
+    "They are distinguished from upper motor neurons, those of the motor cortex whose axon descends through the corticospinal [[tracto]] to reach them.[^2] A lower motor neuron lesion produces flaccid paralysis and loss of [[reflejo|reflexes]]; an upper motor neuron lesion, weakness with spasticity and exaggerated reflexes.[^2]"
+  ]
+}

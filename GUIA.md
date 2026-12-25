@@ -166,7 +166,11 @@ la construcción falla si la ruta no existe.
    mejora encima, nunca un requisito. Si una pieza falla, el resto sigue.
 7. **Sin dependencias que caduquen**: nada de gestor de paquetes ni CDN para lo esencial.
 8. **Móvil, teclado, contraste AA, `prefers-reduced-motion`, equivalente textual de todo lo
-   visual.** Sin analítica ni rastreo.
+   visual.** Sin analítica ni rastreo. La única excepción es el **modo prueba** para las
+   pruebas con alumnos: se enciende solo con `?prueba=1`, anota en el propio navegador qué
+   rutas del sitio abre el lector y cuántos segundos pasa en cada una, no envía nada a ningún
+   sitio (el lector copia el registro y lo pega en el formulario) y «Terminar y borrar» lo
+   elimina. La página «Acerca de» lo explica al lector.
 9. **Todo activo visual declara origen, licencia, nivel y estado** (`provisional` o
    `definitivo`), y el lector lo ve. Al repositorio entra solo el export optimizado.
 10. **Idiomas.** El español es el archivo canónico de cada ficha. Cada idioma adicional es una

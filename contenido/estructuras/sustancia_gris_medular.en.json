@@ -1,0 +1,15 @@
+{
+  "id": "sustancia_gris_medular",
+  "idioma": "en",
+  "nombre": "Spinal grey matter",
+  "sinonimos": [
+    "horns of the spinal cord"
+  ],
+  "anatomia": [
+    "It occupies the centre of the [[medula_espinal]] in the shape of an H or a butterfly; the two halves are joined by the grey and white commissures around the central canal, which is lined with ependymal cells.[^1][^2][^3] Each half has three horns, or columns.[^2][^1] The posterior horn receives the sensory fibres; at its tip lie the marginal zone and the substantia gelatinosa, which relay pain, temperature and light touch.[^1][^3] The anterior horn contains the [[motoneurona|motor neurons]] of skeletal muscle, large multipolar neurons whose axon can be a metre long.[^2][^1] The lateral horn, only in the thoracic, upper lumbar and sacral segments, houses the neurons of the [[sistema_nervioso_autonomo]].[^2][^1]",
+    "Rexed divided it into ten laminae according to cell type: laminae I to IV process exteroceptive sensation, V and VI [[propiocepcion]], VII is the intermediate zone with the visceral nuclei, VIII and IX contain the motor neurons and X surrounds the central canal.[^1][^3]"
+  ],
+  "fisiologia": [
+    "It is where sensory information makes its first [[sinapsis|synapse]] and where [[reflejo|reflexes]] are closed: in the stretch reflex, the fibre from the [[huso_muscular]] enters through the posterior root and synapses directly onto the motor neuron of the anterior horn that contracts the muscle.[^4] The motor neurons of the same muscle are grouped in columns, the motor nuclei.[^5]"
+  ]
+}

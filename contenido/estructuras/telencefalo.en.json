@@ -1,0 +1,29 @@
+{
+  "id": "telencefalo",
+  "idioma": "en",
+  "nombre": "Telencephalon",
+  "sinonimos": [
+    "cerebrum",
+    "cerebral hemispheres"
+  ],
+  "anatomia": [
+    "It is the largest portion of the human brain and its highest level of neuronal organisation.[^1][^2] It is formed by two cerebral hemispheres, partly separated by the longitudinal fissure, which holds the falx cerebri; another fissure, the transverse fissure, separates them from the [[cerebelo]].[^3][^2][^7]",
+    "In the embryo it arises from the prosencephalon, which divides into telencephalon and [[diencefalo]]: the telencephalon becomes the cerebrum and its cavity, the lateral [[ventriculo|ventricles]].[^1] The TA2 groups telencephalon and diencephalon under the Latin name “cerebrum”; in these entries “cerebrum” is used, as in everyday speech, for the telencephalon.[^7]",
+    "Its surface is the [[corteza_cerebral]], a continuous layer of [[sustancia_gris]] folded into [[circunvolucion|gyri]] and [[surco|sulci]]; beneath it lies [[sustancia_blanca]] of myelinated fibres and, within it, grey nuclei.[^3][^2] Each hemisphere is divided into four lobes, [[lobulo_frontal|frontal]], [[lobulo_parietal|parietal]], [[lobulo_temporal|temporal]] and [[lobulo_occipital|occipital]], plus the [[insula]], hidden at the bottom of the lateral sulcus, and the so-called [[lobulo_limbico|limbic lobe]], on the medial surface, which are not true lobes.[^3][^2] The [[cuerpo_calloso]], a large bundle of white matter, connects the two hemispheres.[^3][^2]",
+    "Among the subcortical structures of each hemisphere are the [[ganglios_basales|basal ganglia]], the [[amigdala|amygdala]] and the [[hipocampo|hippocampal]] formation.[^2]"
+  ],
+  "fisiologia": [
+    "The cerebral cortex is in charge of the higher functions of the nervous system: [[memoria]], emotion and consciousness are the result of cerebral function.[^3] Each hemisphere controls the opposite side of the body, and the two communicate through the corpus callosum.[^4]",
+    "Broadly speaking, the frontal lobe moves and plans, the parietal lobe feels the body, the temporal lobe hears and keeps long-term memory, and the occipital lobe sees.[^3] What is left between those primary cortices, the [[corteza_de_asociacion]], integrates the information and supports language, attention and reasoning.[^4][^6]",
+    "All sensory information reaching the cortex first passes through the [[talamo]], except smell, which connects directly with the cerebrum.[^3] Motor output descends from the cortex through the corticospinal tract to the [[medula_espinal]], and the basal ganglia and cerebellum adjust that command.[^5]"
+  ],
+  "vistazo": {
+    "que_hace": "It supports the higher functions: [[memoria]], emotion, consciousness, language, attention and reasoning; each hemisphere controls the opposite side of the body.[^3][^4][^6]",
+    "conexiones": "It receives all sensation through the [[talamo]], except smell; it sends motor output through the corticospinal tract to the [[medula_espinal]]; the two hemispheres communicate through the [[cuerpo_calloso]].[^3][^5][^4]"
+  },
+  "ejes": {
+    "lobulos": "By lobe",
+    "interior": "Inside",
+    "nucleos": "By nuclei"
+  }
+}
