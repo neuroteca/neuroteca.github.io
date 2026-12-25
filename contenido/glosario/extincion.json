@@ -1,0 +1,39 @@
+{
+  "id": "extincion",
+  "tipo": "fundacional",
+  "nombre": "Extinción del miedo",
+  "termino_latin": "",
+  "sinonimos": [
+    "extinción"
+  ],
+  "nivel_detalle": "N1",
+  "definicion": "Disminución de la respuesta condicionada cuando el estímulo condicionado se repite sin el incondicionado; no borra el recuerdo, lo frena con un aprendizaje nuevo.",
+  "explicacion": [
+    "Tras la extinción, el recuerdo del [[condicionamiento]] sigue ahí: lo que se aprende es un freno.[^1] La corteza prefrontal medial excita a las [[celulas_intercaladas]] de la [[amigdala|amígdala]], gabaérgicas, y estas inhiben al [[nucleo_central_amigdala]]; estimular la prefrontal medial reduce la respuesta de sus neuronas de salida.[^3][^1] Si las células intercaladas se destruyen después de la extinción, el miedo condicionado vuelve: son necesarias para expresarla.[^2]",
+    "En palabras llanas: excitar a un freno frena. Por eso una prefrontal más activa significa menos miedo, aunque la cadena empiece por una excitación.[^1]"
+  ],
+  "fuentes": [
+    {
+      "obra": "Paré D, Quirk GJ, LeDoux JE. New vistas on amygdala networks in conditioned fear. Journal of Neurophysiology",
+      "edicion": "2004; 92(1)",
+      "paginas": "1-9",
+      "doi": "10.1152/jn.00153.2004"
+    },
+    {
+      "obra": "Likhtik E, Popa D, Apergis-Schoute J, Fidacaro GA, Paré D. Amygdala intercalated neurons are required for expression of fear extinction. Nature",
+      "edicion": "2008; 454",
+      "paginas": "642-645",
+      "doi": "10.1038/nature07167"
+    },
+    {
+      "obra": "Quirk GJ, Likhtik E, Pelletier JG, Paré D. Stimulation of medial prefrontal cortex decreases the responsiveness of central amygdala output neurons. Journal of Neuroscience",
+      "edicion": "2003; 23(25)",
+      "paginas": "8800-8807",
+      "doi": "10.1523/JNEUROSCI.23-25-08800.2003"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

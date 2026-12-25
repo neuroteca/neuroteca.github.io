@@ -1,0 +1,40 @@
+{
+  "id": "condicionamiento",
+  "tipo": "fundacional",
+  "nombre": "Condicionamiento clásico",
+  "termino_latin": "",
+  "sinonimos": [
+    "condicionamiento pavloviano",
+    "condicionamiento del miedo"
+  ],
+  "nivel_detalle": "N1",
+  "definicion": "Aprendizaje en el que un estímulo neutro, emparejado con otro que ya provoca una respuesta, pasa a provocarla por sí solo.",
+  "explicacion": [
+    "El estímulo que provoca la respuesta sin aprendizaje es el incondicionado; el neutro que la adquiere, el condicionado; lo esencial es el emparejamiento de los dos.[^1][^2] Es una forma de [[memoria]] no declarativa: un saber hacer que no exige recordar el hecho.[^1]",
+    "En el condicionamiento del miedo, un sonido o una luz emparejados con una descarga leve pasan a provocar inmovilidad, subida del pulso y de la presión y sobresalto.[^2] Depende de la [[amigdala|amígdala]]: el estímulo llega a sus [[nucleos_basolaterales]] por una vía talámica rápida y tosca y por otra cortical lenta y precisa, y la corteza solo hace falta para discriminar entre estímulos parecidos.[^2][^3] El paciente con lesión amigdalina no se condiciona, aunque recuerde qué color iba seguido de la bocina; el de lesión hipocampal se condiciona sin recordarlo.[^2] Lo contrario, dejar de responder cuando la señal ya no anuncia nada, es la [[extincion|extinción]].[^3]"
+  ],
+  "fuentes": [
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "LeDoux JE. Emotion circuits in the brain. Annual Review of Neuroscience",
+      "edicion": "2000; 23",
+      "paginas": "155-184",
+      "doi": "10.1146/annurev.neuro.23.1.155"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

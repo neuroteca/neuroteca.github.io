@@ -1,0 +1,40 @@
+{
+  "id": "celulas_intercaladas",
+  "tipo": "fundacional",
+  "nombre": "Células intercaladas de la amígdala",
+  "termino_latin": "",
+  "sinonimos": [
+    "masas intercaladas",
+    "ITC"
+  ],
+  "nivel_detalle": "N1",
+  "definicion": "Grupos de neuronas inhibidoras, gabaérgicas, situadas entre los núcleos basolaterales y el núcleo central de la amígdala, que frenan la salida del miedo.",
+  "explicacion": [
+    "Reciben la proyección excitadora de los [[nucleos_basolaterales]] y la de la corteza prefrontal medial, e inhiben con [[gaba|GABA]] a las neuronas de salida del [[nucleo_central_amigdala]].[^1][^3] Son la pieza que explica la [[extincion|extinción]] del miedo: estimular la prefrontal medial reduce la respuesta del núcleo central, y destruirlas tras la extinción hace que el miedo condicionado vuelva.[^3][^2]",
+    "En palabras llanas: la prefrontal excita a un freno, y excitar a un freno frena; por eso más actividad prefrontal significa menos miedo.[^1]"
+  ],
+  "fuentes": [
+    {
+      "obra": "Paré D, Quirk GJ, LeDoux JE. New vistas on amygdala networks in conditioned fear. Journal of Neurophysiology",
+      "edicion": "2004; 92(1)",
+      "paginas": "1-9",
+      "doi": "10.1152/jn.00153.2004"
+    },
+    {
+      "obra": "Likhtik E, Popa D, Apergis-Schoute J, Fidacaro GA, Paré D. Amygdala intercalated neurons are required for expression of fear extinction. Nature",
+      "edicion": "2008; 454",
+      "paginas": "642-645",
+      "doi": "10.1038/nature07167"
+    },
+    {
+      "obra": "Quirk GJ, Likhtik E, Pelletier JG, Paré D. Stimulation of medial prefrontal cortex decreases the responsiveness of central amygdala output neurons. Journal of Neuroscience",
+      "edicion": "2003; 23(25)",
+      "paginas": "8800-8807",
+      "doi": "10.1523/JNEUROSCI.23-25-08800.2003"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
