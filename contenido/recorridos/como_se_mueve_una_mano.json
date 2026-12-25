@@ -34,11 +34,11 @@
       "titulo": "La regla que evita confusiones",
       "texto": "Excitar e inhibir dicen qué le pasa a la *neurona siguiente*, no al movimiento. Para saber qué le pasa al movimiento hay que leer la cadena hasta el final. **Frenar a un freno, suelta. Excitar a un freno, frena.** En los ganglios basales casi todo son frenos encadenados, así que esta regla se usa en cada parada.[^1][^5]",
       "mecanismo": {
-        "ancho": 460, "alto": 70,
+        "ancho": 460, "alto": 96,
         "nodos": [
-          { "id": "a", "nombre": "Estriado", "sub": "neurona GABA", "x": 60, "y": 35, "color": "carmin" },
-          { "id": "f", "nombre": "Freno", "sub": "pálido interno, GABA", "letrero": "el freno se apaga", "x": 230, "y": 35, "color": "inhibe" },
-          { "id": "s", "nombre": "Tálamo", "sub": "queda libre", "letrero": "la salida se enciende", "x": 400, "y": 35, "color": "ocre" }
+          { "id": "a", "nombre": "Estriado", "sub": "neurona GABA", "x": 60, "y": 40, "color": "carmin" },
+          { "id": "f", "nombre": "Freno", "sub": "pálido interno, GABA", "letrero": "el freno se apaga", "x": 230, "y": 40, "color": "inhibe" },
+          { "id": "s", "nombre": "Tálamo", "sub": "queda libre", "letrero": "la salida se enciende", "x": 400, "y": 40, "color": "ocre" }
         ],
         "aristas": [
           { "de": "a", "a": "f", "verbo": "inhibe", "etiqueta": "frena al freno" },
@@ -50,18 +50,18 @@
     "fuera": "Acetilcolina, serotonina y otros moduladores también actúan sobre el estriado y la corteza, pero no hacen falta para seguir el mecanismo de este recorrido. La acetilcolina del propio estriado participa en el equilibrio con la dopamina y en el Parkinson; queda fuera porque las fuentes abiertas de este recorrido no la describen con el detalle necesario para dibujarla."
   },
   "diagrama": {
-    "ancho": 580,
+    "ancho": 700,
     "alto": 420,
     "piezas": [
-      { "id": "plan", "nombre": "Corteza premotora", "rol": "el plan", "ficha": "lobulo_frontal", "color": "verde", "x": 100, "y": 60 },
-      { "id": "motora", "nombre": "Corteza motora", "rol": "la orden", "ficha": "corteza_cerebral", "color": "violeta", "x": 290, "y": 60, "principal": true },
-      { "id": "medula", "nombre": "Médula espinal", "rol": "la motoneurona", "ficha": "medula_espinal", "color": "pizarra", "x": 480, "y": 60 },
-      { "id": "ganglios", "nombre": "Ganglios basales", "rol": "la puerta", "ficha": "ganglios_basales", "color": "carmin", "x": 100, "y": 210 },
-      { "id": "talamo", "nombre": "Tálamo", "rol": "el relevo", "ficha": "talamo", "color": "ocre", "x": 290, "y": 210 },
-      { "id": "mano", "nombre": "Mano", "rol": "músculo y taza", "color": "gris", "x": 480, "y": 210 },
-      { "id": "nigra", "nombre": "Sustancia negra", "rol": "la dopamina", "ficha": "sustancia_negra", "color": "teja", "x": 100, "y": 360 },
-      { "id": "puente", "nombre": "Puente y oliva", "rol": "relevo al cerebelo", "ficha": "puente", "color": "turquesa", "x": 290, "y": 360 },
-      { "id": "cerebelo", "nombre": "Cerebelo", "rol": "el corrector", "ficha": "cerebelo", "color": "azul", "x": 480, "y": 360 }
+      { "id": "plan", "nombre": "Corteza premotora", "rol": "el plan", "ficha": "lobulo_frontal", "color": "verde", "x": 90, "y": 60 },
+      { "id": "motora", "nombre": "Corteza motora", "rol": "la orden", "ficha": "corteza_cerebral", "color": "violeta", "x": 260, "y": 60, "principal": true },
+      { "id": "medula", "nombre": "Médula espinal", "rol": "la motoneurona", "ficha": "medula_espinal", "color": "pizarra", "x": 430, "y": 60 },
+      { "id": "ganglios", "nombre": "Ganglios basales", "rol": "la puerta", "ficha": "ganglios_basales", "color": "carmin", "x": 90, "y": 210 },
+      { "id": "talamo", "nombre": "Tálamo", "rol": "el relevo", "ficha": "talamo", "color": "ocre", "x": 260, "y": 210 },
+      { "id": "mano", "nombre": "Mano", "rol": "músculo y taza", "color": "gris", "x": 600, "y": 60 },
+      { "id": "nigra", "nombre": "Sustancia negra", "rol": "la dopamina", "ficha": "sustancia_negra", "color": "teja", "x": 90, "y": 360 },
+      { "id": "puente", "nombre": "Puente y oliva", "rol": "relevo al cerebelo", "ficha": "puente", "color": "turquesa", "x": 430, "y": 210 },
+      { "id": "cerebelo", "nombre": "Cerebelo", "rol": "el corrector", "ficha": "cerebelo", "color": "azul", "x": 600, "y": 210 }
     ],
     "vias": [
       { "id": "plan_motora", "de": "plan", "a": "motora", "verbo": "excita", "etiqueta": "el plan" },
@@ -71,10 +71,10 @@
       { "id": "talamo_motora", "de": "talamo", "a": "motora", "verbo": "excita" },
       { "id": "motora_medula", "de": "motora", "a": "medula", "verbo": "excita", "etiqueta": "corticoespinal" },
       { "id": "medula_mano", "de": "medula", "a": "mano", "verbo": "excita", "etiqueta": "motoneurona" },
-      { "id": "motora_puente", "de": "motora", "a": "puente", "verbo": "excita", "etiqueta": "copia de la orden", "desvio": [-95, 0] },
+      { "id": "motora_puente", "de": "motora", "a": "puente", "verbo": "excita", "etiqueta": "copia de la orden" },
       { "id": "puente_cerebelo", "de": "puente", "a": "cerebelo", "verbo": "excita", "etiqueta": "musgosas y trepadoras" },
-      { "id": "medula_cerebelo", "de": "medula", "a": "cerebelo", "verbo": "excita", "etiqueta": "propiocepción", "desvio": [85, 0] },
-      { "id": "cerebelo_talamo", "de": "cerebelo", "a": "talamo", "verbo": "excita", "etiqueta": "corrección" }
+      { "id": "medula_cerebelo", "de": "medula", "a": "cerebelo", "verbo": "excita", "etiqueta": "propiocepción" },
+      { "id": "cerebelo_talamo", "de": "cerebelo", "a": "talamo", "verbo": "excita", "etiqueta": "corrección", "desvio": [0, 110] }
     ]
   },
   "paradas": [
@@ -139,12 +139,12 @@
         { "id": "m3", "texto": "Sigue sin empujón, pero la vía directa del estriado está a punto de frenar al freno.[^1]" }
       ],
       "mecanismo": {
-        "ancho": 620, "alto": 70,
+        "ancho": 620, "alto": 96,
         "nodos": [
-          { "id": "e", "nombre": "Estriado", "sub": "vía directa, GABA", "letrero": "recibe el plan", "x": 70, "y": 35, "color": "carmin" },
-          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida, GABA", "letrero": "se apaga", "x": 240, "y": 35, "color": "inhibe" },
-          { "id": "t", "nombre": "Tálamo", "sub": "ventral lateral", "letrero": "queda libre", "x": 400, "y": 35, "color": "ocre" },
-          { "id": "c", "nombre": "Corteza motora", "sub": "la orden", "letrero": "se enciende", "x": 555, "y": 35, "color": "violeta" }
+          { "id": "e", "nombre": "Estriado", "sub": "vía directa, GABA", "letrero": "recibe el plan", "x": 70, "y": 40, "color": "carmin" },
+          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida, GABA", "letrero": "se apaga", "x": 240, "y": 40, "color": "inhibe" },
+          { "id": "t", "nombre": "Tálamo", "sub": "ventral lateral", "letrero": "queda libre", "x": 400, "y": 40, "color": "ocre" },
+          { "id": "c", "nombre": "Corteza motora", "sub": "la orden", "letrero": "se enciende", "x": 555, "y": 40, "color": "violeta" }
         ],
         "aristas": [
           { "de": "e", "a": "gpi", "verbo": "inhibe", "etiqueta": "GABA" },
@@ -174,14 +174,14 @@
         { "id": "m3", "texto": "La balanza se inclina a abrir: con dopamina la vía directa gana y la indirecta pierde fuerza.[^1]" }
       ],
       "mecanismo": {
-        "ancho": 620, "alto": 150,
+        "ancho": 620, "alto": 190,
         "nodos": [
-          { "id": "sn", "nombre": "Sustancia negra", "sub": "pars compacta", "x": 80, "y": 75, "color": "teja" },
-          { "id": "d1", "nombre": "Estriado D1", "sub": "vía directa", "letrero": "más directa", "x": 260, "y": 30, "color": "carmin" },
-          { "id": "d2", "nombre": "Estriado D2", "sub": "vía indirecta", "letrero": "menos indirecta", "x": 260, "y": 120, "color": "carmin" },
-          { "id": "gpe", "nombre": "Pálido externo", "sub": "GABA", "x": 420, "y": 120, "color": "inhibe" },
-          { "id": "stn", "nombre": "Subtalámico", "sub": "glutamato", "x": 555, "y": 120, "color": "excita" },
-          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida", "letrero": "se apaga", "x": 480, "y": 30, "color": "inhibe" }
+          { "id": "sn", "nombre": "Sustancia negra", "sub": "pars compacta", "x": 80, "y": 85, "color": "teja" },
+          { "id": "d1", "nombre": "Estriado D1", "sub": "vía directa", "letrero": "más directa", "x": 260, "y": 40, "color": "carmin" },
+          { "id": "d2", "nombre": "Estriado D2", "sub": "vía indirecta", "letrero": "menos indirecta", "x": 260, "y": 130, "color": "carmin" },
+          { "id": "gpe", "nombre": "Pálido externo", "sub": "GABA", "x": 420, "y": 130, "color": "inhibe" },
+          { "id": "stn", "nombre": "Subtalámico", "sub": "glutamato", "x": 555, "y": 130, "color": "excita" },
+          { "id": "gpi", "nombre": "Pálido interno", "sub": "la salida", "letrero": "se apaga", "x": 480, "y": 40, "color": "inhibe" }
         ],
         "aristas": [
           { "de": "sn", "a": "d1", "verbo": "modula", "etiqueta": "dopamina · D1" },
@@ -313,14 +313,14 @@
         { "id": "m4", "texto": "La orden siguiente sale corregida desde el principio: el cerebelo guardó que la taza pesa más.[^2][^12]" }
       ],
       "mecanismo": {
-        "ancho": 640, "alto": 150,
+        "ancho": 640, "alto": 190,
         "nodos": [
-          { "id": "mu", "nombre": "F. musgosa", "sub": "del puente", "x": 70, "y": 30, "color": "turquesa" },
-          { "id": "gr", "nombre": "Granular", "sub": "fibras paralelas", "letrero": "se enciende", "x": 230, "y": 30, "color": "excita" },
-          { "id": "pk", "nombre": "Purkinje", "sub": "GABA, la única salida", "letrero": "frena al núcleo", "x": 400, "y": 30, "color": "inhibe" },
-          { "id": "tr", "nombre": "F. trepadora", "sub": "de la oliva: error", "x": 230, "y": 120, "color": "turquesa" },
-          { "id": "dn", "nombre": "N. dentado", "sub": "la salida", "letrero": "frenado por Purkinje", "x": 560, "y": 30, "color": "azul" },
-          { "id": "th", "nombre": "Tálamo", "sub": "→ corteza motora", "letrero": "lleva la corrección", "x": 560, "y": 120, "color": "ocre" }
+          { "id": "mu", "nombre": "F. musgosa", "sub": "del puente", "x": 70, "y": 40, "color": "turquesa" },
+          { "id": "gr", "nombre": "Granular", "sub": "fibras paralelas", "letrero": "se enciende", "x": 230, "y": 40, "color": "excita" },
+          { "id": "pk", "nombre": "Purkinje", "sub": "GABA, la única salida", "letrero": "frena al núcleo", "x": 400, "y": 40, "color": "inhibe" },
+          { "id": "tr", "nombre": "F. trepadora", "sub": "de la oliva: error", "x": 230, "y": 130, "color": "turquesa" },
+          { "id": "dn", "nombre": "N. dentado", "sub": "la salida", "letrero": "frenado por Purkinje", "x": 560, "y": 40, "color": "azul" },
+          { "id": "th", "nombre": "Tálamo", "sub": "→ corteza motora", "letrero": "lleva la corrección", "x": 560, "y": 130, "color": "ocre" }
         ],
         "aristas": [
           { "de": "mu", "a": "gr", "verbo": "excita", "etiqueta": "excita" },
