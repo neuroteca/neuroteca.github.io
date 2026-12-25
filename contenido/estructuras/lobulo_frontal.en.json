@@ -11,5 +11,13 @@
     "The primary motor cortex excites the neurons of the [[medula_espinal]] that contract skeletal muscle; the premotor cortex selects the motor plan and signals the preparation of movement, and the supplementary motor area programmes complex sequences and coordinates bilateral movements.[^4][^3]",
     "In the left inferior frontal gyrus (areas 44 and 45) lies Broca's area, responsible for the production of language; its lesion produces an expressive [[afasia|aphasia]], with slow, halting speech without prosody.[^1][^5][^2][^6]",
     "The rest of the lobe is the prefrontal cortex, where judgement, abstract reasoning and working [[memoria|memory]] are located; it supports the executive functions, those that lead to goal-directed behaviour, and attention, and it is related to personality, as the case of Phineas Gage showed.[^6][^4][^7] Its main thalamic input comes from the dorsomedial nucleus of the [[talamo]].[^7]"
-  ]
+  ],
+  "vistazo": {
+    "que_hace": "It moves and plans: the [[corteza_motora_primaria]] executes movement, the [[corteza_premotora|premotor cortex]] prepares it, [[area_de_broca|Broca's area]] produces language and the [[corteza_prefrontal]] judges, reasons and decides.[^3][^5][^6]",
+    "si_falla": "Depending on the area: expressive aphasia if it is Broca's area; impulsivity and personality change if it is the prefrontal cortex, as in Phineas Gage.[^5][^7]",
+    "conexiones": "It receives from the dorsomedial nucleus of the thalamus and, always through the thalamus, from the cerebellum and the basal ganglia; it sends the corticospinal tract to the spinal cord.[^7][^3][^4]"
+  },
+  "ejes": {
+    "areas": "By area"
+  }
 }

@@ -11,6 +11,11 @@
   ],
   "fisiologia": [
     "Taste reaches the insular cortex, and the area near the postcentral [[circunvolucion|gyrus]] that represents the tongue, from the ventral posteromedial nucleus of the [[talamo]].[^2] There is evidence linking it to nociception and to autonomic regulation.[^1]",
-    "It lies next to the language areas: Broca's lesion usually extends into it, patients with apraxia of speech without [[afasia|aphasia]] have insular lesions, and damage near the insula is associated with difficulty with verbs.[^3][^4]"
-  ]
+    "It lies next to the language areas: Broca's lesion usually extends into it, patients with apraxia of speech without [[afasia|aphasia]] have insular lesions, and damage near the insula is associated with difficulty with verbs.[^3][^4]",
+    "Together with the cingulate cortex, it receives from the intralaminar nuclei of the [[talamo]] the emotional component of pain, and integrates that sensory input with the cognitive components; the sensory part, where and how much it hurts, goes to the [[corteza_somatosensitiva_primaria]].[^6]"
+  ],
+  "vistazo": {
+    "que_hace": "It receives taste from the thalamus and takes part in nociception, in the emotional component of pain and in autonomic regulation.[^2][^1][^6]",
+    "conexiones": "It receives from the ventral posteromedial nucleus and the intralaminar nuclei of the thalamus; it is related to the neighbouring language areas.[^2][^6][^3]"
+  }
 }

@@ -57,7 +57,9 @@ qué revisa cada pull request y qué reglas no cambian: [`GUIA.md`](GUIA.md).
 > Licencia CC BY-SA 4.0.
 
 Metadatos de cita en [`CITATION.cff`](CITATION.cff). ORCID del autor:
-[0009-0000-7890-4569](https://orcid.org/0009-0000-7890-4569).
+[0009-0000-7890-4569](https://orcid.org/0009-0000-7890-4569). Cómo citar una versión con DOI o
+una ficha concreta: [neuroteca.github.io/citar](https://neuroteca.github.io/citar/). Cómo se
+escribe y se revisa cada ficha: [neuroteca.github.io/metodologia](https://neuroteca.github.io/metodologia/).
 
 ---
 
@@ -92,4 +94,5 @@ the data model supports per-entry translations into further languages.
 
 Neuroteca is a **teaching resource**, schematic by design. It is not a clinical or surgical
 reference. Code is MIT-licensed; content is CC BY-SA 4.0 unless an asset's metadata says
-otherwise. Citation metadata: [`CITATION.cff`](CITATION.cff).
+otherwise. Citation metadata: [`CITATION.cff`](CITATION.cff); [how to cite](https://neuroteca.github.io/en/citar/)
+and [methodology](https://neuroteca.github.io/en/metodologia/) pages.

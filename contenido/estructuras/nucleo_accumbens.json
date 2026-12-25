@@ -1,0 +1,86 @@
+{
+  "id": "nucleo_accumbens",
+  "tipo": "estructura",
+  "nombre": "Núcleo accumbens",
+  "termino_latin": "Nucleus accumbens",
+  "sinonimos": [
+    "estriado ventral",
+    "núcleo accumbens septi"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Parte ventral del estriado: el estriado ventral reúne parte del [[nucleo_caudado]], parte del [[putamen]] y el núcleo accumbens, que a menudo se nombra por el conjunto.[^2][^1][^8] Z-Anatomy no lo modela aparte del caudado y el putamen, así que no tiene lámina.[^9]"
+  ],
+  "fisiologia": [
+    "Es el estriado límbico: a diferencia del caudado y el putamen, recibe una gran entrada de la corteza límbica, del [[hipocampo]] por el [[fornix|fórnix]] precomisural y de la [[amigdala|amígdala]] por la vía amigdalófuga ventral.[^1][^3][^2] Sus proyecciones son eslabones de un bucle de los [[ganglios_basales|ganglios basales]] importante para aprender la relación entre un estímulo y una respuesta.[^2]",
+    "Recibe la [[dopamina]] del área tegmental ventral del [[mesencefalo]], el equivalente funcional de la pars compacta de la [[sustancia_negra]].[^1] Esas neuronas dopaminérgicas disparan ante una recompensa inesperada, pasan a disparar ante la señal que la anuncia y callan cuando la recompensa esperada falta: señalan el error de predicción de la recompensa, y con esa señal se afinan los hábitos que llevan a conseguirla.[^4][^1][^7]",
+    "Las drogas de abuso sobreactivan este circuito: la descarga de dopamina «enseña» al cerebro a buscar la droga a costa de otras metas, el circuito se adapta y baja su sensibilidad, de modo que las recompensas naturales dejan de dar placer y hace falta más droga para el mismo efecto.[^5] En el ciclo de la adicción esa es la etapa de intoxicación; la de malestar y abstinencia recae en la amígdala extendida, y la de preocupación y anticipación, en la corteza prefrontal.[^6][^5]",
+    "Quedan fuera de esta ficha el pálido ventral, su salida, y el área tegmental ventral, su fuente de dopamina: ninguno tiene ficha todavía.[^8][^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Convierte la recompensa en motivación y hábito: recibe la dopamina del área tegmental ventral y la entrada límbica, y aprende qué vale la pena repetir.[^1][^4]",
+    "si_falla": "Es el circuito que secuestran las drogas: tras el uso repetido, las recompensas naturales ya no bastan.[^5]",
+    "conexiones": "Recibe de la corteza límbica, del hipocampo, de la amígdala y del área tegmental ventral; sus salidas son eslabones del bucle límbico de los ganglios basales.[^1][^2][^3]",
+    "neurotransmisores": "La entrada del área tegmental ventral es dopaminérgica.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Knierim J. Basal Ganglia. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 4",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§4.2 a 4.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter04.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Hippocampus. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 5",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§5.1 a 5.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter05.html"
+    },
+    {
+      "obra": "Schultz W, Dayan P, Montague PR. A neural substrate of prediction and reward. Science",
+      "edicion": "1997; 275(5306)",
+      "paginas": "1593-1599",
+      "doi": "10.1126/science.275.5306.1593"
+    },
+    {
+      "obra": "National Institute on Drug Abuse. Drugs, Brains, and Behavior: The Science of Addiction. Bethesda: NIH",
+      "edicion": "2020",
+      "paginas": "capítulo Drugs and the Brain, apartados Parts of the brain affected by drug use y How does dopamine reinforce drug use?",
+      "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+    },
+    {
+      "obra": "Koob GF, Volkow ND. Neurobiology of addiction: a neurocircuitry analysis. The Lancet Psychiatry",
+      "edicion": "2016; 3(8)",
+      "paginas": "760-773",
+      "doi": "10.1016/S2215-0366(16)00104-8"
+    },
+    {
+      "obra": "Byrne JH. Learning and Memory. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 7",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§7.1, 7.3 y 7.4, figura 7.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter07.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5556 (pallidum ventrale), 5557 (striatum ventrale) y 5558 (nucleus accumbens)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

@@ -11,9 +11,9 @@ código, no está decidido: se pregunta en el pull request o se abre un issue, n
 
 | Carpeta | Qué contiene |
 |---|---|
-| `contenido/` | **El atlas, como datos.** `estructuras/<id>.json` (una ficha por estructura), `glosario/<id>.json` (fichas fundacionales: conceptos), `sistemas/<id>.json` (funciones que atraviesan varias estructuras, con su circuito), `<id>.<idioma>.json` junto a cada ficha (su traducción), `activos/` (modelos 3D, esquemas SVG y sus metadatos), `paginas/` (páginas sueltas como «Acerca de»). |
+| `contenido/` | **El atlas, como datos.** `estructuras/<id>.json` (una ficha por estructura), `glosario/<id>.json` (fichas fundacionales: conceptos), `sistemas/<id>.json` (funciones que atraviesan varias estructuras, con su circuito), `recorridos/<id>.json` (casos guiados en formato tren que enlazan fichas y traen ejercicios), `<id>.<idioma>.json` junto a cada ficha (su traducción), `activos/` (modelos 3D, esquemas SVG y sus metadatos), `paginas/` (páginas sueltas como «Acerca de»). |
 | `src/` | **La aplicación.** Plantillas, estilos, JavaScript, Three.js vendorizado, las fuentes tipográficas (`fuentes/`, OFL, servidas desde aquí), el mapa de orientación (`piezas/mapa-sagital.json`: siluetas de las regiones N1 en vista lateral, proyectadas desde las mallas de Z-Anatomy por `herramientas/proyectar-mapa.py`, nunca editadas a mano, con un color fijo por región en `estilos/tokens.css`) y las láminas por ficha (`piezas/laminas/<ficha>-<eje>.json`, del mismo script: las partes con ficha de un eje, cada una en un tono del color de su región, en vista lateral, medial, posterior o en corte; se muestran en la ficha dueña y en la de cada parte) y los textos de la interfaz por idioma (`idiomas/<idioma>.json`). Sin gestor de paquetes. |
-| `herramientas/` | `construir.py` valida el contenido y genera el sitio. `generar-geometria.py` produce el modelo provisional. `proyectar-mapa.py` regenera el mapa de orientación y las láminas a partir de las mallas de `fuentes-3d/` (fuera de git: Z-Anatomy, todo el sistema nervioso central; BodyParts3D queda como alternativa). `exportar-zanatomy.py` saca esas mallas del archivo de Blender de Z-Anatomy, una carpeta por región con un índice de colecciones, y es el único que necesita algo más que la biblioteca estándar (Blender o el módulo `bpy`); no forma parte de la construcción del sitio. |
+| `herramientas/` | `construir.py` valida el contenido y genera el sitio; `recorrido.py` es su módulo para el cuarto tipo de ficha (lo valida y lo dibuja) y no se ejecuta solo. `generar-geometria.py` produce el modelo provisional. `proyectar-mapa.py` regenera el mapa de orientación y las láminas a partir de las mallas de `fuentes-3d/` (fuera de git: Z-Anatomy, todo el sistema nervioso central; BodyParts3D queda como alternativa). `exportar-zanatomy.py` saca esas mallas del archivo de Blender de Z-Anatomy, una carpeta por región con un índice de colecciones, y es el único que necesita algo más que la biblioteca estándar (Blender o el módulo `bpy`); no forma parte de la construcción del sitio. |
 | `docs/` | **Salida generada.** Es lo que publica GitHub Pages. No se edita a mano; se regenera y se comitea. |
 | `archivo/` | Material retirado. No rige. |
 
@@ -37,8 +37,8 @@ puede llevar además `vistazo`, un objeto opcional con alguna de las claves `que
 fuente no sostiene se omite; no se rellena.
 
 Marcado permitido en la prosa: `[[id]]` o `[[id|texto]]` para enlazar al glosario, `**negrita**`,
-`*cursiva*`, `[texto](https://…)` para un enlace externo (fuentes abiertas, ORCID), `` `código` ``
-y `[^n]` al final de una frase para decir en qué fuente de la ficha (la número *n*) se apoya.
+`*cursiva*`, `[texto](https://…)` para un enlace externo (fuentes abiertas, ORCID), `[texto](/ruta/)` para
+otra página del sitio, `` `código` `` y `[^n]` al final de una frase para decir en qué fuente de la ficha (la número *n*) se apoya.
 Nada más. **La construcción falla** si un enlace no tiene destino, una referencia apunta a una
 fuente que no existe o falta un campo.
 
@@ -47,7 +47,7 @@ muestra como enlace. Una fuente abierta (libro de texto libre, terminología ofi
 con DOI) vale tanto como una de pago: lo que importa es que cualquiera pueda ir y comprobar.
 
 Para empezar una ficha sin consultar el esquema, copia `contenido/PLANTILLA-estructura.json`,
-`PLANTILLA-fundacional.json` o `PLANTILLA-sistema.json`: cada valor explica su campo. Viven fuera
+`PLANTILLA-fundacional.json`, `PLANTILLA-sistema.json` o `PLANTILLA-recorrido.json`: cada valor explica su campo. Viven fuera
 de las carpetas de contenido, así que el generador no las lee.
 
 El esquema completo, con la razón de cada campo, está en
@@ -67,11 +67,55 @@ generador dibuja el diagrama desde ahí; un nodo cuyo `id` es una ficha se convi
 los demás se marcan como «sin ficha todavía». La prosa de `circuito` es el equivalente textual
 del diagrama: tiene que contar lo mismo. La pieza `esquema` (JavaScript) solo añade el resaltado.
 
+### El recorrido
+
+El atlas por fichas responde «qué es»; el **recorrido** enseña «cómo funciona» con un ejemplo
+concreto, en el orden en que una persona lo vive, y enlaza las fichas sin convertirlas en
+presentación. Es el cuarto tipo, `recorrido`, vive en `contenido/recorridos/<id>.json`, se
+publica en `/recorrido/<id>/` y aparece en la portada antes que las regiones. Su esquema está
+explicado campo por campo en `contenido/PLANTILLA-recorrido.json`; `herramientas/recorrido.py`
+lo valida y lo dibuja. El primero es «Cómo funciona el miedo» (`miedo`), que fija la forma:
+
+- **Orden fijo de la página:** `resumen` → `escena` (una situación concreta, con una pregunta
+  que el lector responde *antes* de la explicación) → `fundamentos` (opcional; normalmente los
+  tres verbos) → el tren (`diagrama` + `paradas`) → `caso` (opcional) → `si_falla` (opcional) →
+  `vuelta` (los mismos momentos de la escena, ahora con nombre: la síntesis) → `ejercicios` →
+  fuentes.
+- **El tren.** Un diagrama fijo de **piezas** (estructuras, cada una con su color propio y, si la
+  tiene, su `ficha`) y **vías** (flechas con el glifo de su verbo). Las **paradas** alternan
+  `inicio` → `via` → `estructura` → `via` → … Una parada de estructura ilumina su pieza y muestra
+  el chip «Abrir la ficha»; una de vía hace circular un pulso por sus flechas e ilumina solo el
+  origen. Cada parada mantiene enfocado lo de la anterior. Con JavaScript se ve una parada por
+  pantalla; sin él, todas seguidas con el diagrama arriba.
+- **La base.** Cuando varias estructuras actúan sobre una (la amígdala en el miedo), esa es la
+  base: primero sola, con sus tarjetas de `estado`; después, cada parada que la modifica declara
+  `efecto` (cambia una tarjeta) o `nuevas` (añade), y el generador recompone el estado acumulado
+  y marca lo que cambia con la franja bicolor «quien → base».
+- **Tres verbos, tres glifos.** `excita` (flecha llena), `inhibe` (barra), `modula` (círculo),
+  iguales en todo el sitio; una vía sin verbo lleva punta hueca y no afirma ninguno. Las
+  sinapsis de una vía se declaran por línea (`sinapsis: {de, a, verbo, etiqueta}`) y los
+  mecanismos finos van en `mecanismo` (nodos y aristas pequeños, dentro de la parada).
+- **Lenguaje llano.** Todo mecanismo con doble negación o con más de dos enlaces lleva
+  `llano`: la cadena leída hasta el final en términos del resultado («excitar a un freno,
+  frena»). Las flechas se etiquetan con verbos; el neurotransmisor va en segundo plano.
+- **Regla de omisiones.** Lo que sí participa y no se explica se nombra en `fuera` con su
+  porqué (en la parada, en los fundamentos o en `si_falla`). Lo que no participa no se menciona.
+- **Ejercicios.** `opcion` (una sola correcta, cada opción con su `porque`) y `abierta` (con una
+  respuesta posible). Funcionan sin JavaScript (cada opción se despliega); con él se cuentan
+  los aciertos a la primera. Lo que se evalúa es si el razonamiento usa el circuito.
+- **Fuentes.** Como en toda ficha: una lista `fuentes` y `[^n]` al final de cada frase, también
+  dentro de las paradas, los mecanismos no (son dibujo del texto que los acompaña), las tarjetas
+  de estado y los `porque` de los ejercicios. El recorrido no tiene fuentes por parada.
+- **Traducción.** La superposición `<id>.<idioma>.json` traduce bloques enteros (`resumen`,
+  `escena`, `paradas`, …) con los mismos ids; `diagrama` se traduce por id
+  (`piezas: {id: {nombre, rol}}`, `vias: {id: etiqueta}`). Lo estructural (piezas, vías, base,
+  coordenadas) vive solo en el español.
+
 ### La traducción de una ficha
 
 `contenido/<carpeta>/<id>.<idioma>.json` con `id`, `idioma` y solo los campos que traduce:
 `nombre`, `sinonimos`, `anatomia`, `fisiologia`, `definicion`, `explicacion`, `funcion`,
-`circuito`, `vistazo` (solo las claves que la ficha tiene), `ejes` (nombre de cada eje de división) y `nodos` (nombre de cada nodo del esquema). Cualquier otro campo hace fallar la construcción: `fuentes`, `estado`,
+`circuito`, `vistazo` (solo las claves que la ficha tiene), `ejes` (nombre de cada eje de división), `nodos` (nombre de cada nodo del esquema) y, en un recorrido, sus bloques (ver arriba). Cualquier otro campo hace fallar la construcción: `fuentes`, `estado`,
 `nivel_detalle` y `divisiones` son una sola verdad y viven en la ficha en español. Un campo
 ausente se muestra en español con la insignia «traducción pendiente».
 
@@ -88,6 +132,11 @@ piezas) y `colores` (un color por `id` de parte; el generador los convierte en v
 
 `contenido/paginas/<id>.json` con un bloque por idioma (`titulo`, `descripcion`, `secciones`).
 A diferencia de las fichas, una página suelta **debe** estar en todos los idiomas del sitio.
+Una página con `menu` (un entero: su orden) aparece en la cabecera de todo el sitio con el
+`titulo_corto` de cada idioma; hoy son «Acerca de», «Metodología» y «Cómo citar». En los
+párrafos de una página vale el mismo marcado que en las fichas más `[texto](/ruta/)`, que
+enlaza a otra página del sitio en el idioma actual (`/metodologia/`, `/estructura/cerebelo/`);
+la construcción falla si la ruta no existe.
 
 ## Cómo se trabaja
 
@@ -149,5 +198,7 @@ de resolverla en silencio. `_referencia/` es privado y nunca entra a git.
 
 Código `MIT` (`LICENSE`). Contenido, modelos y diagramas `CC BY-SA 4.0` (`LICENSE-CONTENIDO`),
 salvo los activos derivados de terceros, que llevan su propia licencia en sus metadatos. Cómo
-citar el proyecto: `CITATION.cff`. Los metadatos que Zenodo lee al depositar cada etiqueta están
-en `.zenodo.json`; las dos cosas se actualizan juntas en cada versión.
+citar el proyecto: `CITATION.cff` y la página `/citar/`. Los metadatos que Zenodo lee al depositar
+cada etiqueta están en `.zenodo.json`; las tres cosas se actualizan juntas en cada versión
+(`version` y `date-released` en `CITATION.cff`; el DOI, cuando exista, en los tres sitios).
+Cómo se trabaja, contado para el lector: página `/metodologia/`.

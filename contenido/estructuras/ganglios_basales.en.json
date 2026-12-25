@@ -7,7 +7,7 @@
     "corpus striatum"
   ],
   "anatomia": [
-    "A set of [[nucleo|nuclei]] located deep in the [[telencefalo]], beneath the [[corteza_cerebral]].[^1] In the telencephalon they are the [[nucleo_caudado|caudate nucleus]], the [[putamen]], the nucleus accumbens and the [[globo_palido]], which together form the corpus striatum; working with them are the subthalamic nucleus, of the [[subtalamo]], and the [[sustancia_negra]], of the [[mesencefalo]].[^2][^4]",
+    "A set of [[nucleo|nuclei]] located deep in the [[telencefalo]], beneath the [[corteza_cerebral]].[^1] In the telencephalon they are the [[nucleo_caudado|caudate nucleus]], the [[putamen]], the [[nucleo_accumbens]] and the [[globo_palido]], which together form the corpus striatum; working with them are the subthalamic nucleus, of the [[subtalamo]], and the [[sustancia_negra]], of the [[mesencefalo]].[^2][^4]",
     "Caudate and putamen form the striatum: the same tissue, separated by the anterior limb of the [[capsula_interna]] and joined by bridges of cells; putamen and globus pallidus form the lentiform nucleus.[^2][^1][^4] The globus pallidus has an external and an internal segment, and the substantia nigra a dopaminergic pars compacta and a pars reticulata.[^1][^2]"
   ],
   "fisiologia": [
@@ -18,5 +18,11 @@
   ],
   "ejes": {
     "partes": "By part"
+  },
+  "vistazo": {
+    "que_hace": "They do not initiate movement: they select and regulate the motor, cognitive and emotional programmes of the cortex, and store habits.[^2][^1][^3]",
+    "si_falla": "Parkinson's disease if dopamine is missing (slowness, rigidity, resting tremor); Huntington's chorea if the indirect pathway is lost.[^2]",
+    "conexiones": "All their input arrives from the cortex to the striatum; their output, through the internal pallidum and the substantia nigra pars reticulata, inhibits the thalamus, which returns to the cortex.[^1][^2]",
+    "neurotransmisores": "The output of the internal pallidum is GABAergic; the dopamine of the substantia nigra excites the direct pathway (D1) and inhibits the indirect one (D2).[^2][^1]"
   }
 }

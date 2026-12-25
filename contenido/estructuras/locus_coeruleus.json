@@ -1,0 +1,60 @@
+{
+  "id": "locus_coeruleus",
+  "tipo": "estructura",
+  "nombre": "Locus coeruleus",
+  "termino_latin": "Nucleus caeruleus",
+  "sinonimos": [
+    "locus cerúleo",
+    "núcleo cerúleo",
+    "locus caeruleus"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Pequeño [[nucleo|núcleo]] pigmentado del tegmento del [[puente]], bajo el suelo del cuarto [[ventriculo]]: menos de 2000 neuronas por lado.[^1][^4] Z-Anatomy no lo modela: no tiene lámina.[^5]"
+  ],
+  "fisiologia": [
+    "Es el grupo de células de [[noradrenalina]] más influyente del encéfalo: con tan pocas neuronas, sus axones inervan casi todo el [[telencefalo]] y el [[diencefalo]], además del [[cerebelo]] y la [[medula_espinal]].[^1] Gran parte de esa noradrenalina se libera por transmisión de volumen, desde terminales sin sinapsis clásica, y difunde por el tejido.[^1]",
+    "Regula la vigilancia: está en silencio durante el sueño y los estados de baja alerta, y dispara con fuerza ante los estímulos intensos; así filtra los estímulos débiles y realza los moderados, con los receptores alfa-2 como pieza clave.[^1] Sus fibras descendentes, adrenérgicas, bajan por el funículo dorsolateral y forman parte, con la [[sustancia_gris_periacueductal]] y los [[nucleos_del_rafe]], de la vía que frena el dolor en el asta posterior.[^2] El [[hipotalamo]] recibe del tronco fibras con noradrenalina y serotonina.[^3]"
+  ],
+  "vistazo": {
+    "que_hace": "Reparte noradrenalina por todo el encéfalo y pone el nivel de alerta: calla en el sueño y dispara ante lo intenso.[^1]",
+    "conexiones": "Envía a casi toda la corteza, al tálamo y el hipotálamo, al cerebelo y a la médula espinal; recibe de la sustancia gris periacueductal.[^1][^2]",
+    "neurotransmisores": "Noradrenalina.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Waymire JC. Biogenic Amine Neurotransmitters. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 1, capítulo 12",
+      "edicion": "revisado el 28 de julio de 2020",
+      "paginas": "§12.5, 12.6, 12.8, 12.27 a 12.34",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s1/chapter12.html"
+    },
+    {
+      "obra": "Dafny N. Pain Modulation and Mechanisms. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 8",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§8.1 a 8.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter08.html"
+    },
+    {
+      "obra": "Dougherty P. Hypothalamus: Structural Organization. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 1",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§1.1 a 1.4",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter01.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5929 (tegmentum pontis) y 5944 (nucleus caeruleus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

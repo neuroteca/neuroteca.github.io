@@ -7,11 +7,19 @@
     "amygdaloid body"
   ],
   "anatomia": [
-    "A complex of [[nucleo|nuclei]] in the anterior medial temporal region, beneath the uncus, resting on the anterior part of the [[hipocampo]].[^1][^4] The basolateral nuclei and the central nucleus are distinguished.[^1]"
+    "A complex of [[nucleo|nuclei]] in the anterior medial temporal region, beneath the uncus, resting on the anterior part of the [[hipocampo]].[^1][^4] The [[nucleos_basolaterales|basolateral nuclei]] and the [[nucleo_central_amigdala|central nucleus]] are distinguished.[^1]"
   ],
   "fisiologia": [
-    "It is the integrating centre of emotions, emotional behaviour and motivation.[^1] It receives from all the senses: smell directly from the olfactory bulb, since it is part of the olfactory cortex; hearing, vision and somatic sensation from the temporal and anterior cingulate cortices; and a fast, coarse pathway from the [[talamo]], important in emotional learning.[^1][^2] It also receives visceral information from the [[hipotalamo]], the septal area, the orbital cortex and the parabrachial nucleus.[^1]",
-    "It sends output through the ventral amygdalofugal pathway to the orbitofrontal, anterior cingulate and piriform cortices and the ventral striatum, and through the stria terminalis to the septal area, the hypothalamus and the habenula.[^1] The central nucleus produces the autonomic components of emotion through its outputs to the lateral hypothalamus and the [[tronco_encefalico]].[^1]",
-    "It supports fear conditioning: a neutral stimulus paired with a shock comes to provoke freezing, a rise in blood pressure and heart rate, and startle; the thalamic pathway allows a fast response and the cortical one, discrimination between stimuli.[^1] It stores emotional [[memoria|memories]]: patients with amygdala lesions do not become conditioned but remember the pairing, and those with hippocampal lesions, the reverse.[^1][^3] Its stimulation produces fear or aggression; its destruction, placidity and emotional flattening, as in Klüver-Bucy syndrome; in Urbach-Wiethe disease, the recognition of emotions in faces fails.[^1]"
-  ]
+    "It is the integrating centre of emotions, emotional behaviour and motivation.[^1] It receives from all the senses: smell directly from the olfactory bulb, since it is part of the olfactory cortex; hearing, vision and somatic sensation from the temporal and anterior cingulate cortices; and a fast, coarse pathway from the [[talamo]], important in emotional learning.[^1][^2] It also receives visceral information from the [[hipotalamo]], the [[nucleos_septales|septal nuclei]], the orbital cortex and the parabrachial nucleus.[^1]",
+    "It sends output through the ventral amygdalofugal pathway to the orbitofrontal, anterior cingulate and piriform cortices and the [[nucleo_accumbens|ventral striatum]], and through the stria terminalis to the [[nucleos_septales|septal nuclei]], the hypothalamus and the [[habenula]].[^1] The central nucleus produces the autonomic components of emotion through its outputs to the lateral hypothalamus and the [[tronco_encefalico]].[^1]",
+    "It supports fear [[condicionamiento|conditioning]]: a neutral stimulus paired with a shock comes to provoke freezing, a rise in blood pressure and heart rate, and startle; the thalamic pathway allows a fast response and the cortical one, discrimination between stimuli.[^1] It stores emotional [[memoria|memories]]: patients with amygdala lesions do not become conditioned but remember the pairing, and those with hippocampal lesions, the reverse.[^1][^3] Its stimulation produces fear or aggression; its destruction, placidity and emotional flattening, as in Klüver-Bucy syndrome; in Urbach-Wiethe disease, the recognition of emotions in faces fails.[^1]"
+  ],
+  "vistazo": {
+    "que_hace": "It detects danger and the emotional value of what is perceived, and triggers the responses of fear and emotion.[^1]",
+    "si_falla": "Fear is not conditioned, although the pairing is remembered; placidity and emotional flattening, and emotions in faces are not recognised.[^1][^3]",
+    "conexiones": "It receives from all the senses, through the thalamus and the cortex, and from the hypothalamus; it sends through the ventral amygdalofugal pathway to the cortices and the ventral striatum, and through the stria terminalis to the hypothalamus.[^1][^2]"
+  },
+  "ejes": {
+    "partes": "By part"
+  }
 }

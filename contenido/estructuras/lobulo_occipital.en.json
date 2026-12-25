@@ -9,5 +9,13 @@
   "fisiologia": [
     "It houses the primary visual cortex ([[area_de_brodmann|areas]] 17 and 18) and the higher-order visual cortex.[^2][^1] The primary cortex lies mostly on the medial wall, within the longitudinal fissure, and receives from the lateral geniculate body of the [[talamo]] through the [[capsula_interna|internal capsule]]; the fovea is processed at its centre and takes up a disproportionate area.[^3][^4]",
     "The surrounding visual association areas, V2 and V3, add colour and movement and send the information along two streams: the ventral stream, towards the [[lobulo_temporal|temporal lobe]], identifies stimuli and their meaning; the dorsal stream, towards the parietal lobe, places them in space and guides movement.[^3] Its damage produces visual agnosias: with an occipital lesion the patient cannot draw an object that he can nevertheless name.[^5]"
-  ]
+  ],
+  "vistazo": {
+    "que_hace": "It sees: the [[corteza_visual_primaria]] receives the image from the retina and the surrounding areas add colour, movement and recognition.[^2][^3][^4]",
+    "si_falla": "A lesion of the primary cortex produces blindness of the opposite visual field; one of the association areas, visual agnosias.[^4][^5]",
+    "conexiones": "It receives from the lateral geniculate body of the thalamus through the internal capsule; it sends the ventral stream to the temporal lobe and the dorsal stream to the parietal lobe.[^3][^4]"
+  },
+  "ejes": {
+    "areas": "By area"
+  }
 }

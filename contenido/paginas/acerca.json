@@ -1,5 +1,6 @@
 {
   "id": "acerca",
+  "menu": 1,
   "es": {
     "titulo": "Acerca de Neuroteca",
     "descripcion": "Qué es Neuroteca, cómo se construye, cómo se verifica y cómo citarla.",
@@ -24,7 +25,8 @@
         "titulo": "Cómo se verifica",
         "parrafos": [
           "Ninguna afirmación se publica sin una fuente localizable: obra, edición y página, o DOI, o sección de un libro de acceso abierto. Cada ficha registra quién la redactó y si ya fue revisada; solo la revisión del autor cambia una ficha de *borrador* a *revisado*, y el lector ve ese estado.",
-          "Los modelos visuales declaran su origen, su licencia, su nivel de detalle y si son provisionales o definitivos. Un modelo aproximado nunca se presenta como definitivo."
+          "Los modelos visuales declaran su origen, su licencia, su nivel de detalle y si son provisionales o definitivos. Un modelo aproximado nunca se presenta como definitivo.",
+          "El método completo, con el porqué de cada regla y qué se revisa en cada cambio, está en la página de [metodología](/metodologia/)."
         ]
       },
       {
@@ -39,10 +41,11 @@
         "titulo": "Cómo citar",
         "parrafos": [
           "Alamilla Rodríguez, M. *Neuroteca: atlas vivo del sistema nervioso*. https://neuroteca.github.io. Licencia CC BY-SA 4.0.",
-          "Para citar una estructura concreta, usa la dirección de su ficha: es estable y no cambiará. Los metadatos de cita en formato legible por máquina están en el archivo `CITATION.cff` del repositorio."
+          "Cómo citar una ficha concreta o una versión con DOI, y qué pide la licencia al reutilizar el contenido: página [Cómo citar](/citar/)."
         ]
       }
-    ]
+    ],
+    "titulo_corto": "Acerca de"
   },
   "en": {
     "titulo": "About Neuroteca",
@@ -68,7 +71,8 @@
         "titulo": "How it is verified",
         "parrafos": [
           "No statement is published without a locatable source: work, edition and page, or DOI, or section of an open-access textbook. Every entry records who wrote it and whether it has been reviewed; only the author's review moves an entry from *draft* to *reviewed*, and readers see that status.",
-          "Visual models declare their origin, licence, level of detail and whether they are provisional or definitive. An approximate model is never presented as definitive."
+          "Visual models declare their origin, licence, level of detail and whether they are provisional or definitive. An approximate model is never presented as definitive.",
+          "The full method, with the reason behind each rule and what is reviewed in every change, is on the [methodology](/metodologia/) page."
         ]
       },
       {
@@ -83,9 +87,10 @@
         "titulo": "How to cite",
         "parrafos": [
           "Alamilla Rodríguez, M. *Neuroteca: a living atlas of the nervous system*. https://neuroteca.github.io. Licence CC BY-SA 4.0.",
-          "To cite a specific structure, use the address of its entry: it is stable and will not change. Machine-readable citation metadata is in the repository's `CITATION.cff` file."
+          "How to cite a specific entry or a version with a DOI, and what the licence asks when reusing the content: [How to cite](/citar/) page."
         ]
       }
-    ]
+    ],
+    "titulo_corto": "About"
   }
 }

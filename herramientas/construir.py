@@ -35,15 +35,18 @@ import unicodedata
 import shutil
 import sys
 
+import recorrido  # el cuarto tipo de ficha vive en su propio módulo; usa las utilidades de este
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENIDO = os.path.join(RAIZ, 'contenido')
 FUENTE = os.path.join(RAIZ, 'src')
 SALIDA = os.path.join(RAIZ, 'docs')
+recorrido.H = sys.modules[__name__]
 
 IDIOMA_BASE = 'es'
 
 NIVELES = ('N1', 'N2', 'N3', 'N4', 'N5')
-TIPOS = ('estructura', 'fundacional', 'sistema')
+TIPOS = ('estructura', 'fundacional', 'sistema', 'recorrido')
 ESTADOS = ('borrador', 'revisado')
 ESTADOS_ACTIVO = ('provisional', 'definitivo')
 ORIGENES_ACTIVO = ('propio', 'derivado', 'terceros')
@@ -54,13 +57,14 @@ PROPIOS = {
     'estructura': ('anatomia', 'fisiologia'),
     'fundacional': ('definicion', 'explicacion'),
     'sistema': ('funcion', 'circuito', 'estructuras', 'esquema'),
+    'recorrido': recorrido.OBLIGATORIOS,
 }
 # Campos de prosa donde se buscan enlaces de glosario, por tipo.
 PROSA = {'estructura': PROPIOS['estructura'], 'fundacional': PROPIOS['fundacional'],
-         'sistema': ('funcion', 'circuito')}
+         'sistema': ('funcion', 'circuito'), 'recorrido': ()}  # la prosa del recorrido la revisa su módulo
 # Campos que una superposición de idioma puede traducir.
 TRADUCIBLES = ('nombre', 'sinonimos', 'anatomia', 'fisiologia', 'definicion', 'explicacion',
-               'funcion', 'circuito', 'nodos', 'vistazo')
+               'funcion', 'circuito', 'nodos', 'vistazo') + recorrido.BLOQUES
 # «De un vistazo»: frases cortas, opcionales, cada una con su referencia. Solo estas claves.
 VISTAZO = ('que_hace', 'si_falla', 'conexiones', 'neurotransmisores')
 # Campos obligatorios de un activo visual.
@@ -112,7 +116,7 @@ def cargar_fichas(idiomas):
     """Devuelve {id: ficha}. Cada ficha lleva `_trad` = {idioma: superposición}."""
     fichas = {}
     superposiciones = []
-    for sub in ('estructuras', 'glosario', 'sistemas'):
+    for sub in ('estructuras', 'glosario', 'sistemas', 'recorridos'):
         carpeta = os.path.join(CONTENIDO, sub)
         if not os.path.isdir(carpeta):
             continue
@@ -137,6 +141,8 @@ def cargar_fichas(idiomas):
                 raise ErrorDeContenido(
                     '%s: el `id` («%s») debe coincidir con el nombre del archivo'
                     % (ficha['_ruta'], idf))
+            if ficha.get('tipo') == 'recorrido':
+                recorrido.preparar(ficha)
             fichas[idf] = ficha
 
     for idf, idioma, ruta in superposiciones:
@@ -318,6 +324,11 @@ def validar(fichas, activos, paginas, idiomas):
                         problemas.append('%s: traduce el nodo «%s», que el esquema no tiene'
                                          % (trad['_ruta'], idn))
 
+        if tipo == 'recorrido':
+            recorrido.validar(ficha, fichas, problemas)
+            for idioma, trad in ficha['_trad'].items():
+                recorrido.validar_traduccion(ficha, trad, problemas)
+
     for ida, activo in sorted(activos.items()):
         donde = activo['_ruta']
         for campo in ACTIVO:
@@ -346,10 +357,27 @@ def validar(fichas, activos, paginas, idiomas):
                 if parte not in fichas:
                     problemas.append('lámina %s/%s: «%s» no es una ficha' % (region, lam.get('eje'), parte))
 
+    rutas = {''} | {'%s/' % idp for idp in paginas} | {ruta_de(fichas, idf) for idf in fichas}
     for idp, pagina in sorted(paginas.items()):
+        if 'menu' in pagina and not isinstance(pagina['menu'], int):
+            problemas.append('%s: `menu` debe ser un número entero (orden en la cabecera)' % pagina['_ruta'])
         for idioma in idiomas:
             if idioma not in pagina:
                 problemas.append('%s: falta el bloque del idioma «%s»' % (pagina['_ruta'], idioma))
+                continue
+            bloque = pagina[idioma]
+            if 'menu' in pagina and not bloque.get('titulo_corto'):
+                problemas.append('%s: una página con `menu` necesita `titulo_corto` en «%s»'
+                                 % (pagina['_ruta'], idioma))
+            for seccion in bloque.get('secciones', []):
+                for parrafo in seccion.get('parrafos', []):
+                    for destino, _t in RE_ENLACE.findall(parrafo):
+                        if destino not in fichas:
+                            problemas.append('%s: el enlace [[%s]] no tiene destino' % (pagina['_ruta'], destino))
+                    for _texto, ruta in RE_INTERNO.findall(parrafo):
+                        if ruta.split('#')[0] not in rutas:
+                            problemas.append('%s: el enlace interno /%s no lleva a ninguna página'
+                                             % (pagina['_ruta'], ruta))
 
     if problemas:
         raise ErrorDeContenido('\n  - '.join(['%d problema(s):' % len(problemas)] + problemas))
@@ -369,6 +397,17 @@ def ver(ficha, idioma):
     trad = ficha['_trad'].get(idioma, {})
     vista = dict(ficha)
     pendientes = []
+    if ficha.get('tipo') == 'recorrido':
+        # Los bloques del recorrido se superponen por id; el módulo sabe cómo.
+        if 'nombre' in trad:
+            vista['nombre'] = trad['nombre']
+        else:
+            pendientes.append('nombre')
+        recorrido.aplicar_traduccion(vista, ficha, trad, pendientes)
+        if 'sinonimos' in trad:
+            vista['sinonimos'] = trad['sinonimos']
+        vista['_ejes'], vista['_nodos'] = {}, {}
+        return vista, pendientes
     for campo in ('nombre',) + PROPIOS.get(ficha.get('tipo'), ()):
         if campo in trad:
             vista[campo] = trad[campo]
@@ -398,6 +437,8 @@ def ruta_de(fichas, idf):
     """Ruta relativa de la página de una ficha. Los sistemas viven aparte de las estructuras."""
     if fichas[idf]['tipo'] == 'sistema':
         return 'sistema/%s/' % idf
+    if fichas[idf]['tipo'] == 'recorrido':
+        return 'recorrido/%s/' % idf
     return 'estructura/%s/' % idf
 
 
@@ -443,6 +484,8 @@ def _plantilla(nombre):
 
 
 RE_EXTERNO = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
+# [texto](/ruta/) enlaza a otra página del sitio, en el idioma actual: /metodologia/, /estructura/cerebelo/.
+RE_INTERNO = re.compile(r'\[([^\]]+)\]\(/([^)\s]*)\)')
 RE_CODIGO = re.compile(r'`([^`]+)`')
 
 
@@ -459,8 +502,9 @@ def _refs(m):
 def _marcado(texto, fichas, enlace, idioma):
     """Convierte el subconjunto permitido a HTML.
 
-    [[id|texto]] enlaza al glosario; [texto](https://…) a fuera; [^n] a la fuente n de la
-    ficha; **negrita**, *cursiva*, `código`. Nada más.
+    [[id|texto]] enlaza al glosario; [texto](/ruta/) a otra página del sitio en el mismo
+    idioma; [texto](https://…) a fuera; [^n] a la fuente n de la ficha; **negrita**,
+    *cursiva*, `código`. Nada más.
     """
     salida = _esc(texto)
 
@@ -471,6 +515,7 @@ def _marcado(texto, fichas, enlace, idioma):
                 % (enlace(ruta_de(fichas, destino)), _esc(visible or nombre.lower())))
 
     salida = RE_ENLACE.sub(glosario, salida)
+    salida = RE_INTERNO.sub(lambda m: '<a href="%s">%s</a>' % (enlace(m.group(2)), m.group(1)), salida)
     salida = RE_EXTERNO.sub(r'<a href="\2" rel="noopener">\1</a>', salida)
     salida = RE_REFS.sub(_refs, salida)
     salida = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', salida)
@@ -581,7 +626,7 @@ def _cabecera_html(ficha, vista, pendientes, fichas, padres, mapa, enlace, T, id
     regiones = []
     if tipo == 'estructura':
         regiones = [_region_de(ficha['id'], padres)]
-    elif tipo == 'sistema':
+    elif tipo in ('sistema', 'recorrido'):
         regiones = sorted(set(_region_de(e, padres) for e in ficha.get('estructuras', [])))
     regiones = [r for r in regiones if r in mapa['regiones']]
     localizador = ''
@@ -618,6 +663,8 @@ def _ficha_html(ficha, vista, pendientes, fichas, activo, enlace, T, idioma):
         secciones = [('anatomia', 'anatomia'), ('fisiologia', 'fisiologia')]
     elif ficha['tipo'] == 'sistema':
         secciones = [('funcion', 'funcion'), ('circuito', 'circuito')]
+    elif ficha['tipo'] == 'recorrido':
+        secciones = []  # el cuerpo lo dibuja recorrido.cuerpo_html; aquí solo quedan las fuentes
     else:
         # La definición va en la cabecera, como entradilla.
         secciones = [('explicacion', 'explicacion')]
@@ -631,15 +678,16 @@ def _ficha_html(ficha, vista, pendientes, fichas, activo, enlace, T, idioma):
             h.append('<p%s%s>%s</p>' % (clase, lang(campo), _marcado(parrafo, fichas, enlace, idioma)))
 
     if ficha['tipo'] == 'estructura':
-        sistemas = sorted(i for i, f in fichas.items()
-                          if f['tipo'] == 'sistema' and ficha['id'] in f.get('estructuras', []))
-        if sistemas:
-            h.append('<h2>%s</h2><ul class="sistemas-de">' % _esc(T['sistemas_de']))
-            for ids in sistemas:
-                h.append('<li><a href="%s">%s <span class="nv">%s</span></a></li>'
-                         % (enlace(ruta_de(fichas, ids)), _esc(nombre_de(fichas, ids, idioma)),
-                            fichas[ids]['nivel_detalle']))
-            h.append('</ul>')
+        for tipo_lista, clave in (('sistema', 'sistemas_de'), ('recorrido', 'recorridos_de')):
+            lista = sorted(i for i, f in fichas.items()
+                           if f['tipo'] == tipo_lista and ficha['id'] in f.get('estructuras', []))
+            if lista:
+                h.append('<h2>%s</h2><ul class="sistemas-de">' % _esc(T[clave]))
+                for ids in lista:
+                    h.append('<li><a href="%s">%s <span class="nv">%s</span></a></li>'
+                             % (enlace(ruta_de(fichas, ids)), _esc(nombre_de(fichas, ids, idioma)),
+                                fichas[ids]['nivel_detalle']))
+                h.append('</ul>')
 
     # Plegadas: son la credencial de la ficha, no su lectura. Una nota [^n] las abre.
     h.append('<details class="fuentes-caja" id="fuentes"><summary><h2>%s</h2></summary><ol class="fuentes">'
@@ -1030,6 +1078,18 @@ def _portada_html(fichas, padres, activos, enlace, T, idioma):
     h.append('<div class="entrada-mapa"><div class="mapa-caja">%s</div><p class="mapa-pie">%s</p>%s</div></section>'
              % (_mapa_interactivo(mapa, fichas, enlace, T, idioma), _esc(T['mapa_pie']), _mapa_credito(mapa, T)))
 
+    # Recorridos guiados: casos que enlazan fichas. Van antes que las regiones porque son
+    # la puerta de entrada pensada para quien aprende (decisión de Max, 2026-11-01).
+    recorridos = sorted((_clave(ver(f, idioma)[0]['nombre']), i)
+                        for i, f in fichas.items() if f['tipo'] == 'recorrido')
+    if recorridos:
+        h.append('<section class="bloque" id="recorridos"><h2>%s</h2><p class="nota">%s</p><ul class="recorridos-lista">'
+                 % (_esc(T['recorridos_guiados']), _esc(T['recorridos_texto'])))
+        for _n, idr in recorridos:
+            vista, _p = ver(fichas[idr], idioma)
+            h.append(recorrido.tarjeta_portada(fichas[idr], vista, fichas, enlace, T))
+        h.append('</ul></section>')
+
     # Regiones: una tarjeta por ficha raíz, con su localizador y su color.
     raices = [i for _n, i in sorted((_clave(ver(f, idioma)[0]['nombre']), i) for i, f in fichas.items()
                                     if i not in padres and f['tipo'] == 'estructura')]
@@ -1130,6 +1190,7 @@ def escribir(fichas, activos, paginas, idiomas):
     manifiesto = piezas()
     con_visor = manifiesto.get('visor', {}).get('activa', False)
     con_esquema = manifiesto.get('esquema', {}).get('activa', False)
+    con_recorrido = manifiesto.get('recorrido', {}).get('activa', False)
     if con_visor:
         shutil.copytree(os.path.join(FUENTE, 'vendor'), os.path.join(SALIDA, 'vendor'))
         destino_activos = os.path.join(SALIDA, 'activos')
@@ -1150,6 +1211,7 @@ def escribir(fichas, activos, paginas, idiomas):
         'V_JS': version_de('js/sitio.js'),
         'V_VISOR': version_de('js/visor.js'),
         'V_ESQUEMA': version_de('js/esquema.js'),
+        'V_RECORRIDO': version_de('js/recorrido.js'),
     }
 
     def guion_visor(base):
@@ -1168,25 +1230,33 @@ def escribir(fichas, activos, paginas, idiomas):
             return ''
         return '<script src="%sjs/esquema.js?v=%s" defer></script>' % (base, versiones['V_ESQUEMA'])
 
+    def guion_recorrido(base):
+        if not con_recorrido:
+            return ''
+        return '<script src="%sjs/recorrido.js?v=%s" defer></script>' % (base, versiones['V_RECORRIDO'])
+
     def prefijo(idioma):
         return '' if idioma == IDIOMA_BASE else idioma + '/'
 
+    menu = sorted((p['menu'], idp) for idp, p in paginas.items() if 'menu' in p)
+
     def cabecera_idiomas(ruta, idioma, T, base):
-        """Inicio y Acerca de en este idioma, más la misma página en los demás idiomas.
+        """Inicio y las páginas sueltas con `menu` en este idioma, más la misma página en
+        los demás idiomas.
 
         Rutas relativas a la raíz del sitio, como todo lo demás: el sitio debe poder
         servirse desde cualquier carpeta.
         """
-        partes = []
+        partes = ['<a href="%s%s">%s</a>' % (base, prefijo(idioma), _esc(T['inicio']))]
+        for _orden, idp in menu:
+            partes.append('<a href="%s%s%s/">%s</a>'
+                          % (base, prefijo(idioma), idp, _esc(paginas[idp][idioma]['titulo_corto'])))
         for otro in codigos:
             if otro == idioma:
                 continue
             partes.append('<a href="%s%s%s" lang="%s" hreflang="%s">%s</a>'
                           % (base, prefijo(otro), ruta, otro, otro, _esc(idiomas[otro]['nombre'])))
-        return ('<nav class="sitio-nav" aria-label="%s"><a href="%s%s">%s</a>'
-                '<a href="%s%sacerca/">%s</a>%s</nav>'
-                % (_esc(T['idioma']), base, prefijo(idioma), _esc(T['inicio']),
-                   base, prefijo(idioma), _esc(T['acerca']), ''.join(partes)))
+        return '<nav class="sitio-nav" aria-label="%s">%s</nav>' % (_esc(T['idioma']), ''.join(partes))
 
     def alternas(ruta):
         etiquetas = ['<link rel="alternate" hreflang="%s" href="https://neuroteca.github.io/%s%s">'
@@ -1196,7 +1266,8 @@ def escribir(fichas, activos, paginas, idiomas):
         return '\n'.join(etiquetas)
 
     def pagina(ruta, idioma, titulo, descripcion, base, cuerpo, activo=None,
-               aviso=False, visor_js=False, base_enlaces=None, esquema_js=False, colores=None):
+               aviso=False, visor_js=False, base_enlaces=None, esquema_js=False, colores=None,
+               recorrido_js=False):
         T = idiomas[idioma]
         html = plantilla
         for k, v in versiones.items():
@@ -1217,7 +1288,8 @@ def escribir(fichas, activos, paginas, idiomas):
                 .replace('{{CUERPO}}', cuerpo)
                 .replace('{{PIE}}', T['pie'])
                 .replace('{{GUION_VISOR}}', (guion_visor(base) if visor_js else '')
-                         + (guion_esquema(base) if esquema_js else '')))
+                         + (guion_esquema(base) if esquema_js else '')
+                         + (guion_recorrido(base) if recorrido_js else '')))
         return html
 
     def guardar(ruta_relativa, html):
@@ -1243,11 +1315,12 @@ def escribir(fichas, activos, paginas, idiomas):
             activo_visor = activo if activo and activo.get('estado') == 'definitivo' else None
             es_estructura = ficha['tipo'] == 'estructura'
             es_sistema = ficha['tipo'] == 'sistema'
+            es_recorrido = ficha['tipo'] == 'recorrido'
             descripcion = (vista.get('definicion') or _parrafos(vista, 'anatomia' if es_estructura
-                                                                 else 'funcion')[0])
+                                                                 else ('resumen' if es_recorrido else 'funcion'))[0])
             # Sin modelo (fundacionales, regiones aún sin activo) la ficha ocupa una sola
             # columna legible en vez de dejar vacía la zona del visor.
-            clase = ' sistema' if es_sistema else ('' if activo_visor else ' sin-visor')
+            clase = ' sistema' if es_sistema else (' recorrido' if es_recorrido else ('' if activo_visor else ' sin-visor'))
             cuerpo = ['<main class="atlas%s" id="contenido">' % clase]
             if es_estructura and activo_visor:
                 cuerpo.append(_visor_html(ficha, vista, activo_visor, base, enlace, con_visor, T))
@@ -1263,9 +1336,14 @@ def escribir(fichas, activos, paginas, idiomas):
                 colores.update(lam['colores'])
             if activo:
                 colores.update(activo['colores'])
+            if es_recorrido:
+                # El recorrido es una lectura larga: cabecera, luego el caso entero, luego las fuentes.
+                cuerpo.append('<div class="cabecera-sistema">%s</div>' % cabecera)
             cuerpo.append('<section class="panel">')
             if es_sistema:
                 cuerpo.append(_sistema_nav(ficha, fichas, padres, mapa, enlace, T, idioma))
+            elif es_recorrido:
+                cuerpo.append(recorrido.cuerpo_html(ficha, vista, pendientes, fichas, padres, mapa, enlace, T, idioma))
             else:
                 cuerpo.append(cabecera)
                 cuerpo.append(_navegacion(ficha, fichas, padres, enlace, colores, T, idioma))
@@ -1281,7 +1359,8 @@ def escribir(fichas, activos, paginas, idiomas):
                                                         descripcion)),
                            base, ''.join(cuerpo), activo=activo, colores=colores,
                            aviso=bool(es_estructura and activo_visor),
-                           visor_js=bool(es_estructura and activo_visor), esquema_js=es_sistema))
+                           visor_js=bool(es_estructura and activo_visor), esquema_js=es_sistema,
+                           recorrido_js=es_recorrido))
             paginas_escritas += 1
 
         # Portada: /[idioma/]

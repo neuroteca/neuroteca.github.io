@@ -16,5 +16,9 @@
     "The primary cortices are maps: in the somatosensory and motor cortices the body is represented from medial to lateral, from the feet to the face, with the most sensitive or most skilled areas exaggerated, the so-called [[homunculo]]; in the primary visual cortex the fovea takes up a disproportionate area.[^6][^10]",
     "The [[corteza_de_asociacion|association areas]] occupy what is left between the primary ones and support perception, language, attention, [[memoria]] and planning.[^7][^1] Some functions are [[lateralizacion_hemisferica|lateralised]]: language is located in the left hemisphere in about 95 % of people.[^1][^8]",
     "Its descending projections gather in the [[capsula_interna|internal capsule]] and descend to the [[tronco_encefalico]] and the [[medula_espinal]].[^9] The motor cortex also sends copies of its command to the [[ganglios_basales|basal ganglia]] and, through the [[nucleos_pontinos]] and the [[oliva_inferior]], to the [[cerebelo]]; what the cerebellum and basal ganglia send back always arrives through the [[talamo]].[^4]"
-  ]
+  ],
+  "vistazo": {
+    "que_hace": "It supports the higher functions: it perceives, moves, speaks, remembers and reasons, in a hierarchy of primary, association and multimodal cortices.[^2][^6][^7]",
+    "conexiones": "It receives all sensation through the thalamus, except smell; it sends through the internal capsule to the brainstem and the spinal cord, and to the basal ganglia and the cerebellum, which always return through the thalamus.[^9][^4]"
+  }
 }

@@ -3,9 +3,9 @@
   "idioma": "en",
   "nombre": "Dopamine",
   "sinonimos": [],
-  "definicion": "A neurotransmitter released, among others, by the neurons of the substantia nigra and the ventral tegmental area.",
+  "definicion": "A neurotransmitter released, among others, by the neurons of the substantia nigra and the [[area_tegmental_ventral|ventral tegmental area]].",
   "explicacion": [
-    "The neurons of the pars compacta of the [[sustancia_negra]] release it in the striatum through the nigrostriatal pathway: it depolarises the neurons of the direct pathway, which carry D1 receptors, and hyperpolarises those of the indirect pathway, which carry D2 receptors, thereby favouring movement.[^1] The dopaminergic neurons of the substantia nigra and of the ventral tegmental area, which projects to the nucleus accumbens, respond to unexpected reward and fall silent when an expected reward fails to arrive, a signal tied to the reinforcement learning of motor habits.[^1]",
+    "The neurons of the pars compacta of the [[sustancia_negra]] release it in the striatum through the nigrostriatal pathway: it depolarises the neurons of the direct pathway, which carry D1 receptors, and hyperpolarises those of the indirect pathway, which carry D2 receptors, thereby favouring movement.[^1] The dopaminergic neurons of the substantia nigra and of the ventral tegmental area, which projects to the [[nucleo_accumbens]], respond to unexpected reward and fall silent when an expected reward fails to arrive, a signal tied to the reinforcement learning of motor habits.[^1]",
     "Its loss in the substantia nigra causes Parkinson's disease.[^1] It is the dominant [[neurotransmisor]] of the prefrontal cortex.[^2]"
   ]
 }

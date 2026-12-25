@@ -12,6 +12,11 @@
     "La circunvolución poscentral es la corteza somatosensitiva primaria ([[area_de_brodmann|áreas]] 1, 2 y 3): tacto, presión, dolor, picor, vibración, [[propiocepcion]] y cinestesia.[^1] Las vías somatosensitivas llegan a ella tras relevar en el [[talamo]], y el cuerpo se representa en ella como un [[homunculo|homúnculo]], de medial a lateral.[^3]",
     "La corteza parietal posterior integra la visión con el movimiento, por ejemplo al alcanzar un vaso; la circunvolución parietal superior se relaciona con la imagen corporal y la orientación espacial, y la inferior integra información de varios sentidos y forma parte del área de Wernicke.[^4][^2] La lesión parietal posterior derecha produce heminegligencia: el paciente ignora el lado izquierdo del espacio, de los objetos y de su propio cuerpo, y no suele darse cuenta.[^5]"
   ],
+  "vistazo": {
+    "que_hace": "Siente el cuerpo y lo sitúa en el espacio: la [[corteza_somatosensitiva_primaria]] recibe el tacto y la propiocepción, y la [[corteza_parietal_posterior]] los junta con la visión para guiar el movimiento.[^1][^4][^5]",
+    "si_falla": "Heminegligencia si la lesión es parietal posterior derecha: el paciente ignora el lado izquierdo del espacio y de su cuerpo.[^5]",
+    "conexiones": "Recibe las vías somatosensitivas tras su relevo en el tálamo y la corriente visual dorsal desde el occipital.[^3][^4]"
+  },
   "fuentes": [
     {
       "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
@@ -58,6 +63,16 @@
   ],
   "autoria": "agente",
   "estado": "borrador",
-  "divisiones": [],
+  "divisiones": [
+    {
+      "eje": "areas",
+      "nombre_visible": "Por áreas",
+      "principal": true,
+      "partes": [
+        "corteza_somatosensitiva_primaria",
+        "corteza_parietal_posterior"
+      ]
+    }
+  ],
   "activos": []
 }
