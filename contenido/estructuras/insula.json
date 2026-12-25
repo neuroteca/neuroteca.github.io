@@ -13,8 +13,13 @@
   ],
   "fisiologia": [
     "El gusto llega desde el núcleo ventral posteromedial del [[talamo]] a la corteza insular y a la zona cercana a la [[circunvolucion|circunvolución]] poscentral que representa la lengua.[^2] Hay indicios que la relacionan con la nocicepción y con la regulación autónoma.[^1]",
-    "Está junto a las áreas del lenguaje: la lesión de Broca suele extenderse a ella, los pacientes con apraxia del habla sin [[afasia]] tienen lesión insular, y el daño cercano a la ínsula se asocia a dificultad con los verbos.[^3][^4]"
+    "Está junto a las áreas del lenguaje: la lesión de Broca suele extenderse a ella, los pacientes con apraxia del habla sin [[afasia]] tienen lesión insular, y el daño cercano a la ínsula se asocia a dificultad con los verbos.[^3][^4]",
+    "Con la corteza cingulada, recibe de los núcleos intralaminares del [[talamo]] el componente emocional del dolor, e integra esa entrada sensorial con los componentes cognitivos; la parte sensorial, dónde y cuánto duele, va a la [[corteza_somatosensitiva_primaria]].[^6]"
   ],
+  "vistazo": {
+    "que_hace": "Recibe el gusto desde el tálamo y participa en la nocicepción, en el componente emocional del dolor y en la regulación autónoma.[^2][^1][^6]",
+    "conexiones": "Recibe del núcleo ventral posteromedial y de los núcleos intralaminares del tálamo; se relaciona con las áreas del lenguaje vecinas.[^2][^6][^3]"
+  },
   "fuentes": [
     {
       "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
@@ -45,6 +50,12 @@
       "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
       "paginas": "términos 5445 (lobus frontalis), 5467 (lobus parietalis), 5480 (lobus occipitalis), 5488 (lobus temporalis), 5502 (insula) y 5507 (lobus limbicus)",
       "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Dafny N. Pain Tracts and Sources. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 7",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§7.1 y 7.2",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter07.html"
     }
   ],
   "autoria": "agente",

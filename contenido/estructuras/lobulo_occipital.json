@@ -12,6 +12,11 @@
     "Alberga la corteza visual primaria ([[area_de_brodmann|áreas]] 17 y 18) y la visual de orden superior.[^2][^1] La primaria está sobre todo en la pared medial, dentro de la fisura longitudinal, y recibe del cuerpo geniculado lateral del [[talamo]] a través de la [[capsula_interna|cápsula interna]]; la fóvea se procesa en su centro y ocupa un área desproporcionada.[^3][^4]",
     "Las áreas visuales de asociación que la rodean, V2 y V3, añaden el color y el movimiento, y envían la información por dos corrientes: la ventral, hacia el [[lobulo_temporal|lóbulo temporal]], identifica los estímulos y su significado; la dorsal, hacia el parietal, los sitúa en el espacio y guía el movimiento.[^3] Su daño produce agnosias visuales: con lesión occipital el paciente no puede dibujar un objeto que sí sabe nombrar.[^5]"
   ],
+  "vistazo": {
+    "que_hace": "Ve: la [[corteza_visual_primaria]] recibe la imagen de la retina y las áreas que la rodean añaden color, movimiento y reconocimiento.[^2][^3][^4]",
+    "si_falla": "La lesión de la corteza primaria produce ceguera del campo opuesto; la de las áreas de asociación, agnosias visuales.[^4][^5]",
+    "conexiones": "Recibe del cuerpo geniculado lateral del tálamo por la cápsula interna; envía la corriente ventral al temporal y la dorsal al parietal.[^3][^4]"
+  },
   "fuentes": [
     {
       "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
@@ -52,6 +57,15 @@
   ],
   "autoria": "agente",
   "estado": "borrador",
-  "divisiones": [],
+  "divisiones": [
+    {
+      "eje": "areas",
+      "nombre_visible": "Por áreas",
+      "principal": true,
+      "partes": [
+        "corteza_visual_primaria"
+      ]
+    }
+  ],
   "activos": []
 }

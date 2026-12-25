@@ -1,0 +1,72 @@
+{
+  "id": "corteza_parietal_posterior",
+  "tipo": "estructura",
+  "nombre": "Corteza parietal posterior",
+  "termino_latin": "",
+  "sinonimos": [
+    "corteza de asociación parietal",
+    "corteza de asociación somatosensitiva",
+    "lobulillos parietales superior e inferior"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Es la corteza del [[lobulo_parietal]] situada detrás de la [[corteza_somatosensitiva_primaria]]: el lobulillo parietal superior y el inferior, con las [[circunvolucion|circunvoluciones]] supramarginal y angular, y en la cara medial la precuña.[^1][^7] Queda entre la corteza somatosensitiva y la visual.[^4]"
+  ],
+  "fisiologia": [
+    "Es donde más converge la información somatosensitiva: sus neuronas responden a estímulos táctiles y visuales a la vez, con campos receptivos grandes y según el contexto y el movimiento.[^1] Recibe la corriente visual dorsal, la del «dónde», que sitúa los objetos en el espacio y guía el movimiento.[^6] Construye una representación del espacio exterior independiente de la posición de los ojos y del cuerpo, con la que coordina la visión con el movimiento, por ejemplo al alcanzar un vaso.[^3][^4] El lobulillo parietal superior se relaciona con la imagen corporal y la orientación espacial; el inferior es [[corteza_de_asociacion|corteza de asociación]] multimodal y, a la izquierda, forma parte del [[area_de_wernicke|área de Wernicke]].[^5]",
+    "Su lesión derecha produce heminegligencia: el paciente ignora el lado izquierdo del espacio, de los objetos y de su propio cuerpo, hasta sentir que sus miembros son de otro.[^2][^1] En la plaza del Duomo imaginada, los pacientes solo recordaban los edificios de su derecha, y al imaginarse mirando al revés, los que antes habían omitido: es un fallo de procesamiento, no de [[memoria]].[^2] La lesión bilateral produce el síndrome de Balint, ver un solo objeto a la vez, y la unilateral puede producir agnosia asociativa, ver y dibujar un objeto sin poder nombrarlo, apraxia constructiva y astereognosia.[^2][^3][^1]"
+  ],
+  "vistazo": {
+    "que_hace": "Junta el tacto y la visión en un mapa del espacio y del propio cuerpo con el que se guía el movimiento.[^1][^3]",
+    "si_falla": "Heminegligencia: se ignora el lado opuesto del espacio y del cuerpo sin darse cuenta.[^2][^1]",
+    "conexiones": "Recibe de la corteza somatosensitiva primaria y de la corriente visual dorsal; envía a la corteza prefrontal dorsal.[^1][^6][^2]"
+  },
+  "fuentes": [
+    {
+      "obra": "Dougherty P. Somatosensory Processes. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 5",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§5.2 y 5.6 a 5.9",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter05.html"
+    },
+    {
+      "obra": "Wright A. Higher Cortical Functions: Association and Executive Processing. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 9",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§9.1 a 9.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html"
+    },
+    {
+      "obra": "Knierim J. Motor Cortex. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 3",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§3.2 a 3.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.2 The Mental Status Exam",
+      "paginas": "apartados The Cerebrum, Orientation and Memory, Language and Speech, Sensorium, Judgment and Abstract Reasoning",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam"
+    },
+    {
+      "obra": "Overview of the Nervous System. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 1",
+      "edicion": "consultado el 31 de octubre de 2026",
+      "paginas": "§1.1, 1.2 y 1.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter01.html"
+    },
+    {
+      "obra": "Dragoi V. Visual Processing: Cortical Pathways. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 15",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§15.1 a 15.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter15.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5471 (lobulus parietalis inferior), 5472 (gyrus angularis), 5473 (gyrus supramarginalis), 5476 (lobulus parietalis superior) y 5479 (precuneus)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}
