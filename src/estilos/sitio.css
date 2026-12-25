@@ -436,3 +436,209 @@ details.sistema-nav summary h2 { margin: 0; }
 details.sistema-nav summary:hover h2 { color: var(--acento); }
 details.sistema-nav nav { margin-top: 10px; }
 .sistema-nav .punto { border-radius: 50%; }
+
+/* ---------------------------------------------------------- recorridos: el tren */
+
+/* El recorrido es una lectura larga de una sola columna, como el sistema. Sin JavaScript
+   todas las paradas se leen una debajo de otra, con el diagrama fijo arriba; la pieza
+   `recorrido` (js) las muestra de una en una y añade el foco y los pulsos. */
+.atlas.recorrido { grid-template-columns: 1fr; }
+.atlas.recorrido .panel, .atlas.recorrido .cabecera-sistema { max-width: 1040px; width: 100%; margin: 0 auto; }
+.recorrido p { font-family: var(--serif); font-size: 17px; line-height: 1.6; margin: 0 0 12px; }
+.recorrido p.entradilla { font-size: 19.5px; line-height: 1.55; }
+.recorrido h2 { font-family: var(--display); font-size: clamp(24px, 3.2vw, 32px); font-weight: 600; line-height: 1.15;
+  letter-spacing: -0.01em; margin: 2px 0 14px; text-transform: none; color: var(--tinta); text-wrap: balance; }
+.recorrido h3 { font-family: var(--display); font-weight: 600; margin: 0 0 6px; }
+.rec-bloque { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--borde); }
+.rec-ojal { font-family: var(--sans) !important; font-size: 12px !important; text-transform: uppercase; letter-spacing: .09em;
+  color: var(--tinta-3); font-weight: 600; margin: 0 0 6px !important; }
+.rec-ojal b { color: var(--acento); font-weight: 600; }
+.rec-dos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 36px; align-items: start; }
+@media (max-width: 820px) { .rec-dos { grid-template-columns: 1fr; } }
+.rec-nota, .recorrido p.rec-nota { font-family: var(--sans) !important; font-size: 13.5px !important; color: var(--tinta-3); line-height: 1.5 !important; }
+.rec-escena-texto, .recorrido p.rec-escena-texto { font-family: var(--display); font-size: clamp(19px, 2.2vw, 23px); line-height: 1.35; }
+
+.rec-pregunta { border-left: 3px solid var(--acento); padding: 8px 14px; background: var(--tarjeta); border-radius: 0 6px 6px 0; margin: 12px 0; }
+.rec-pregunta .tag { font-family: var(--sans); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--acento); display: block; margin-bottom: 2px; font-weight: 600; }
+.rec-pregunta p { margin: 0; }
+
+/* Momentos de la escena y de la vuelta: la misma lista, numerada, con la pista en pequeño. */
+.rec-momentos { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; counter-reset: paso; }
+.rec-momentos li { display: grid; grid-template-columns: 2rem 1fr; gap: 8px; align-items: baseline; padding: 8px 12px;
+  border-radius: 6px; background: var(--tarjeta); border: 1px solid var(--borde); font-family: var(--serif); font-size: 16.5px; }
+.rec-momentos li::before { counter-increment: paso; content: counter(paso); font-family: var(--sans); font-size: 12px; color: var(--tinta-3); }
+.rec-momentos .quien { display: block; font-family: var(--sans); font-size: 12.5px; letter-spacing: .02em; margin-top: 2px; color: var(--tinta-3); font-weight: 600; }
+
+/* Fundamentos: los tres verbos y la regla. */
+.rec-verbos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 14px 0; }
+@media (max-width: 760px) { .rec-verbos { grid-template-columns: 1fr; } }
+.rec-verbo { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 12px 14px; }
+.rec-verbo .verbo { font-family: var(--sans); font-size: 11.5px; letter-spacing: .07em; text-transform: uppercase; font-weight: 700; }
+.rec-verbo-excita .verbo { color: var(--verbo-excita); } .rec-verbo-inhibe .verbo { color: var(--verbo-inhibe); } .rec-verbo-modula .verbo { color: var(--verbo-modula); }
+.rec-verbo h3 { font-size: 17px; margin: 2px 0 6px; }
+.recorrido .rec-verbo p { font-size: 15px; margin: 6px 0 0; }
+.rec-regla { background: var(--tarjeta); border: 1px solid var(--borde); border-left: 3px solid var(--verbo-inhibe); border-radius: 0 var(--radio) var(--radio) 0;
+  padding: 12px 16px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 16px; align-items: center; margin: 14px 0; }
+@media (max-width: 760px) { .rec-regla { grid-template-columns: 1fr; } }
+.recorrido .rec-regla p { margin: 0; font-size: 16px; }
+.rec-regla .t { font-family: var(--sans); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--verbo-inhibe); display: block; margin-bottom: 4px; font-weight: 700; }
+
+.rec-fuera { border-left: 3px solid var(--borde); padding: 6px 12px; font-family: var(--sans); font-size: 14px; color: var(--tinta-2); margin: 12px 0; line-height: 1.5; }
+.rec-fuera b { font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--tinta); display: block; margin-bottom: 2px; }
+.rec-llano, .recorrido p.rec-llano { border-top: 1px solid var(--borde); padding-top: 8px; font-family: var(--display); font-size: 17px; line-height: 1.4; margin: 12px 0; }
+.rec-llano b { font-family: var(--sans); font-weight: 600; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--acento); display: block; margin-bottom: 2px; }
+
+/* El tren: diagrama fijo (pegajoso en pantallas anchas) y las paradas. */
+.rec-tren-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 32px; align-items: start; }
+.rec-visual { position: sticky; top: 12px; }
+@media (max-width: 860px) { .rec-tren-grid { grid-template-columns: 1fr; } .rec-visual { position: static; } }
+.rec-figura { margin: 0; background: var(--mapa-fondo); border-radius: 12px; padding: 12px; }
+.rec-figura svg { display: block; width: 100%; height: auto; }
+.rec-pie { font-family: var(--sans); font-size: 12.5px; color: var(--tinta-3); text-align: center; margin: 8px 0 0; min-height: 1.4em; }
+.rec-leyenda { font-family: var(--sans) !important; font-size: 12px !important; color: var(--tinta-3); display: flex; gap: 6px 14px; flex-wrap: wrap; align-items: center; margin: 8px 2px 0 !important; }
+.rec-leyenda .glifo { width: 34px; height: 10px; }
+.rec-ayuda { font-family: var(--sans) !important; font-size: 12px !important; color: var(--tinta-3); margin: 6px 0 0 !important; }
+
+/* La línea del tren: un punto por parada; las vías son rombos. */
+.rec-linea { list-style: none; margin: 0 0 12px; padding: 0; display: flex; align-items: center; width: 100%; position: relative; }
+.rec-linea::before { content: ""; position: absolute; left: .6rem; right: .6rem; top: 50%; height: 2px; background: var(--borde); z-index: 0; }
+.rec-linea li { flex: 1; display: flex; justify-content: center; position: relative; z-index: 1; min-width: 0; }
+.rec-linea a { display: block; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--tinta-3); background: var(--papel); transition: transform .2s, background .2s, border-color .2s; }
+.rec-linea li.via a { width: 9px; height: 9px; border-radius: 2px; transform: rotate(45deg); }
+.rec-linea li.hecha a { background: currentColor; border-color: currentColor; }
+.rec-linea li.actual a { transform: scale(1.5); background: currentColor; border-color: currentColor; box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 22%, transparent); }
+.rec-linea li.via.actual a { transform: rotate(45deg) scale(1.5); }
+
+/* Diagrama fijo */
+.rec-diagrama .pieza rect { fill: var(--tarjeta); stroke: currentColor; stroke-width: 2; }
+.rec-diagrama .pieza.principal rect { stroke-width: 3; }
+.rec-diagrama .pieza text { font-family: var(--sans); font-size: 13px; font-weight: 600; fill: var(--tinta); }
+.rec-diagrama .pieza text.sub { font-size: 10px; font-weight: 400; fill: var(--tinta-2); }
+.rec-diagrama .pieza.con-ficha a { cursor: pointer; outline: none; }
+.rec-diagrama .pieza.con-ficha a:hover rect, .rec-diagrama .pieza.con-ficha a:focus-visible rect { stroke-width: 3.5; }
+.rec-diagrama .via path { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.rec-diagrama .via.via-inhibe path { stroke-dasharray: 6 5; }
+.rec-diagrama .via.via-modula path { stroke-dasharray: 2 4; }
+.rec-diagrama .via text { font-family: var(--sans); font-size: 10.5px; fill: currentColor; paint-order: stroke; stroke: var(--mapa-fondo); stroke-width: 3px; stroke-linejoin: round; }
+.rec-diagrama .pieza, .rec-diagrama .via { transition: opacity .35s; transform-box: fill-box; transform-origin: center; }
+.rec-diagrama .atenuada { opacity: var(--pieza-atenuada); }
+.rec-diagrama .pieza.encendida rect { fill: color-mix(in srgb, currentColor 16%, var(--tarjeta)); stroke-width: 3.5; }
+.rec-diagrama .pieza.encendida { animation: rec-pop .55s ease-out; }
+.rec-diagrama .pieza.frenada rect { stroke-dasharray: 5 4; fill: var(--mapa-fondo); }
+.rec-diagrama .pieza.frenada text { opacity: .45; }
+.rec-diagrama .pieza.apagada rect { stroke-dasharray: 3 4; opacity: .5; } .rec-diagrama .pieza.apagada text { opacity: .4; }
+.rec-diagrama .via.cortada { opacity: .12 !important; }
+.rec-diagrama .pulso { filter: drop-shadow(0 0 3px currentColor); }
+.rec-diagrama .letrero { opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; }
+.rec-diagrama .letrero.visible { opacity: 1; transform: none; }
+.rec-diagrama .letrero rect { fill: var(--tinta); } .rec-diagrama .letrero text { fill: var(--papel); font-family: var(--sans); font-size: 11.5px; font-weight: 600; }
+.rec-diagrama .letrero.corte rect { fill: var(--verbo-excita); }
+@keyframes rec-pop { 0% { transform: scale(1); } 45% { transform: scale(1.09); } 100% { transform: scale(1); } }
+
+/* Diagramas de mecanismo */
+.rec-mec { display: block; width: 100%; max-width: 36rem; height: auto; margin: 10px 0; overflow: visible; }
+.rec-mec .nodo rect { fill: var(--tarjeta); stroke: currentColor; stroke-width: 2; }
+.rec-mec .nodo text { font-family: var(--sans); font-size: 12.5px; font-weight: 600; fill: var(--tinta); }
+.rec-mec .nodo text.sub { font-size: 9.5px; font-weight: 400; fill: var(--tinta-2); }
+.rec-mec .arista path { fill: none; stroke-width: 2.2; stroke-linecap: round; }
+.rec-mec .arista-excita path { stroke: var(--verbo-excita); } .rec-mec .arista-inhibe path { stroke: var(--verbo-inhibe); } .rec-mec .arista-modula path { stroke: var(--verbo-modula); stroke-dasharray: 5 4; }
+.rec-mec .arista text { font-family: var(--sans); font-size: 9.5px; paint-order: stroke; stroke: var(--tarjeta); stroke-width: 3px; stroke-linejoin: round; }
+.rec-mec .arista-excita text { fill: var(--verbo-excita); } .rec-mec .arista-inhibe text { fill: var(--verbo-inhibe); } .rec-mec .arista-modula text { fill: var(--verbo-modula); }
+.rec-mec .arista.silenciosa path { opacity: .55; }
+.rec-mec .nodo { transform-box: fill-box; transform-origin: center; }
+.rec-mec .nodo.encendida rect { fill: color-mix(in srgb, currentColor 16%, var(--tarjeta)); stroke-width: 3.5; }
+.rec-mec .nodo.encendida { animation: rec-pop .55s ease-out; }
+.rec-mec .nodo.frenada rect { stroke-dasharray: 5 4; fill: var(--mapa-fondo); } .rec-mec .nodo.frenada text { opacity: .45; }
+.rec-mec .nodo.modulada rect { stroke-width: 3.5; filter: drop-shadow(0 0 4px var(--verbo-modula)); }
+.rec-mec .pulso { filter: drop-shadow(0 0 3px currentColor); }
+.rec-mec .letrero { opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; }
+.rec-mec .letrero.visible { opacity: 1; transform: none; }
+.rec-mec .letrero rect { fill: var(--tinta); } .rec-mec .letrero text { fill: var(--papel); font-family: var(--sans); font-size: 11px; font-weight: 600; }
+.rec-mec .letrero.corte rect { fill: var(--verbo-inhibe); }
+.rec-verbo .rec-mec { margin: 8px 0 0; }
+
+/* Paradas */
+.rec-paradas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 28px; }
+.rec-parada { --pc: var(--tinta); padding-top: 4px; }
+.rec-parada .tipo { font-family: var(--sans) !important; font-size: 11.5px !important; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-3); margin: 0 0 2px !important; }
+.rec-parada h3.st { font-size: clamp(24px, 3vw, 32px); line-height: 1.1; color: var(--pc); margin: 0; }
+.rec-via h3.st { color: var(--tinta); }
+.rec-parada .rol { font-family: var(--display) !important; font-size: 17px !important; color: var(--tinta-2); margin: 0 0 10px !important; }
+.rec-ficha { display: inline-flex; align-items: center; gap: 7px; font-family: var(--sans); font-size: 13px; text-decoration: none; color: var(--tinta-2);
+  background: var(--papel-2); border: 1px solid var(--borde); border-radius: 99px; padding: 5px 11px 5px 9px; margin: 0 0 12px; }
+.rec-ficha:hover { border-color: var(--acento); color: var(--tinta); }
+.rec-ficha .nv { font-size: 10px; color: var(--tinta-3); letter-spacing: .04em; }
+.rec-lineas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; color: var(--pc); }
+.rec-lineas li { position: relative; font-family: var(--serif); font-size: 16.5px; line-height: 1.45; padding: 8px 12px; background: var(--tarjeta); border: 1px solid var(--borde);
+  border-radius: 8px; border-left: 4px solid currentColor; color: var(--tinta); }
+.rec-lineas li > span { color: var(--tinta); }
+.rec-lineas.con-sinapsis { gap: 16px; }
+.rec-lineas li.via, .rec-lineas li.cambio { border-left: 1px solid var(--borde); padding-top: 16px; margin-top: 4px; overflow: visible; }
+.rec-lineas .franja { position: absolute; left: -1px; right: -1px; top: -1px; height: 6px; border-radius: 8px 8px 0 0; }
+.rec-lineas .tag, .rec-lineas .quien { position: absolute; top: -.75rem; left: 0; right: 0; margin-inline: auto; width: fit-content; max-width: calc(100% - 1rem); white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis; font-family: var(--sans); font-size: 11px; letter-spacing: .03em; background: var(--tarjeta); border: 1px solid var(--borde);
+  border-radius: 999px; padding: 1px 9px; display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.rec-lineas .tag .glifo { width: 34px; height: 10px; flex: none; }
+.rec-lineas .tag-excita { color: var(--verbo-excita); } .rec-lineas .tag-inhibe { color: var(--verbo-inhibe); } .rec-lineas .tag-modula { color: var(--verbo-modula); }
+.rec-lineas li.cambio s { color: var(--tinta-3); text-decoration-thickness: 1.5px; }
+.rec-lineas li.cambio .nuevo { display: inline-block; max-width: 100%; background: color-mix(in srgb, var(--acento) 14%, transparent); border-radius: 4px; padding: 1px 5px; }
+.rec-lineas li.cambio .nuevo::before { content: "→ "; color: var(--acento); }
+.rec-lineas li.cambio.add .nuevo::before { content: "+ "; color: var(--acento); font-weight: 700; }
+.rec-estado { margin-top: 14px; }
+.rec-estado .estado-h { font-family: var(--sans) !important; font-size: 11.5px !important; letter-spacing: .07em; text-transform: uppercase; color: var(--tinta-3); margin: 0 0 12px !important; }
+.rec-pie-parada, .recorrido p.rec-pie-parada { font-family: var(--sans) !important; font-size: 13px !important; color: var(--tinta-3); margin: 10px 0 0 !important; }
+.rec-controles { display: flex; gap: 8px; justify-content: space-between; margin-top: 18px; font-family: var(--sans); }
+.rec-controles button { font: inherit; font-size: 13.5px; color: var(--tinta-2); background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 99px; padding: 7px 14px; cursor: pointer; }
+.rec-controles button:hover { border-color: var(--acento); color: var(--acento); }
+.rec-controles .rec-otra-vez { color: var(--acento); }
+
+/* Con la pieza activa: una parada a la vez. */
+.rec-tren.con-tren .rec-parada:not(.actual) { display: none; }
+.rec-tren.con-tren .rec-parada.actual .rec-lineas li { animation: rec-aparece .45s ease-out both; }
+.rec-tren.con-tren .rec-lineas li:nth-child(2) { animation-delay: .2s; } .rec-tren.con-tren .rec-lineas li:nth-child(3) { animation-delay: .4s; }
+.rec-tren.con-tren .rec-lineas li:nth-child(4) { animation-delay: .6s; } .rec-tren.con-tren .rec-lineas li:nth-child(5) { animation-delay: .8s; }
+.rec-tren.con-tren .rec-parada .tipo { display: none; }
+@keyframes rec-aparece { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
+
+/* Caso, si falla, vuelta */
+.rec-giro { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 10px 14px; margin-bottom: 14px; }
+.rec-giro summary { cursor: pointer; font-family: var(--display); font-size: 18px; font-weight: 600; }
+.rec-giro[open] summary { margin-bottom: 8px; }
+.recorrido .rec-giro p { font-size: 16px; }
+.rec-apagado .pieza.apagada rect { stroke-dasharray: 3 4; opacity: .5; } .rec-apagado .pieza.apagada text { opacity: .4; }
+.rec-sintomas { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 10px 14px; }
+.rec-sintomas h3 { font-size: 17px; }
+.rec-sintomas .sintoma { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: start; padding: 7px 0; border-top: 1px solid var(--borde); font-family: var(--serif); font-size: 15.5px; }
+.rec-sintomas .sintoma:first-of-type { border-top: 0; }
+.rec-sintomas .pieza-et { font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .02em; text-align: right; max-width: 10rem; }
+
+/* Ejercicios: cada opción es un <details>; funciona sin JavaScript. */
+.rec-lista-ej { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; counter-reset: ej; }
+.rec-ej { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 14px 16px; }
+.rec-ej .pregunta { font-family: var(--serif); font-weight: 600; font-size: 17px; margin: 0 0 10px; }
+.rec-ej .pregunta::before { counter-increment: ej; content: counter(ej) ". "; color: var(--acento); }
+.rec-ej .opciones { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.rec-ej details { border: 1px solid var(--borde); border-radius: 6px; background: var(--papel); }
+.rec-ej summary { cursor: pointer; padding: 8px 12px; font-family: var(--serif); font-size: 16px; list-style: none; display: flex; gap: 10px; align-items: baseline; }
+.rec-ej summary::-webkit-details-marker { display: none; }
+.rec-ej summary::before { content: ""; flex: none; width: 12px; height: 12px; border: 2px solid var(--tinta-3); border-radius: 50%; transform: translateY(1px); }
+.rec-ej details.correcta[open] { border-color: var(--acento); } .rec-ej details.correcta[open] summary::before { background: var(--acento); border-color: var(--acento); }
+.rec-ej details.incorrecta[open] { border-color: var(--verbo-excita); } .rec-ej details.incorrecta[open] summary::before { background: var(--verbo-excita); border-color: var(--verbo-excita); }
+.recorrido .rec-ej details p { font-family: var(--sans); font-size: 14.5px; margin: 0; padding: 0 12px 10px 34px; color: var(--tinta-2); }
+.rec-ej details.correcta p b { color: var(--acento); } .rec-ej details.incorrecta p b { color: var(--verbo-excita); }
+.rec-ej.respondida details.correcta { border-color: var(--acento); }
+.rec-ej .respuesta summary::before { display: none; }
+.rec-volver { display: inline-block; margin-top: 10px; font-family: var(--sans); font-size: 12.5px; font-weight: 600; text-decoration: none; }
+.rec-volver:hover { text-decoration: underline; }
+.rec-marcador, .recorrido p.rec-marcador { font-family: var(--sans) !important; font-size: 14px !important; color: var(--acento); font-weight: 600; margin: 0 0 12px !important; }
+
+/* Portada: tarjetas de recorridos */
+.recorridos-lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); }
+.recorrido-tarjeta { display: block; height: 100%; text-decoration: none; color: inherit; font-family: var(--sans);
+  background: var(--tarjeta); border: 1px solid var(--borde); border-radius: var(--radio); padding: 14px 16px; border-top: 3px solid var(--acento); }
+.recorrido-tarjeta:hover { border-color: var(--acento); }
+.recorrido-tarjeta strong { font-family: var(--display); font-size: 19px; font-weight: 600; display: block; line-height: 1.2; }
+.piezas-mini { list-style: none; padding: 0; margin: 10px 0 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.piezas-mini li { font-size: 12px; line-height: 1.2; padding: 4px 9px; border-radius: 6px; border: 1.5px solid var(--pc); color: var(--tinta); background: color-mix(in srgb, var(--pc) 10%, var(--tarjeta)); }
+.recorrido-tarjeta .meta { display: block; color: var(--tinta-2); font-size: 13px; }
+.recorrido-tarjeta .meta .nv { font-size: 11px; letter-spacing: .04em; color: var(--tinta-3); }

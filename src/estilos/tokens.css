@@ -86,3 +86,31 @@
   --mapa-apagado: #353A41;
   color-scheme: dark;
 }
+
+/* Recorridos (2026-12-25). Dentro de un recorrido cada pieza del diagrama lleva su propio
+   color, porque varias piezas suelen ser de la misma región y hay que distinguirlas a
+   simple vista; el color de región sigue en el chip «Abrir la ficha». Los tres verbos
+   (excita / inhibe / modula) tienen color y glifo fijos en todo el sitio. */
+:root {
+  --pieza-carmin: #9A2A2A;  --pieza-ocre: #B5720F;   --pieza-azul: #2F6F9F;   --pieza-verde: #3F7F3A;
+  --pieza-violeta: #6B4B9E; --pieza-pizarra: #55607A; --pieza-teja: #8A5A2B;  --pieza-gris: #6B7280;
+  --pieza-turquesa: #1F7A6D; --pieza-oliva: #6F7A2A;
+  --verbo-excita: #B4452D;  --verbo-inhibe: #1F5FA8; --verbo-modula: #7A7A2A;
+  --pieza-atenuada: .22;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --pieza-carmin: #E0706A;  --pieza-ocre: #E2A63A;   --pieza-azul: #6AA6D8;   --pieza-verde: #7CC070;
+    --pieza-violeta: #A98BDC; --pieza-pizarra: #99A3BD; --pieza-teja: #CF9A63;  --pieza-gris: #9AA0AC;
+    --pieza-turquesa: #4FB8A7; --pieza-oliva: #B4BE5A;
+    --verbo-excita: #EF8A6A;  --verbo-inhibe: #7FB2EA; --verbo-modula: #CFCF6A;
+    --pieza-atenuada: .28;
+  }
+}
+:root[data-tema="oscuro"] {
+  --pieza-carmin: #E0706A;  --pieza-ocre: #E2A63A;   --pieza-azul: #6AA6D8;   --pieza-verde: #7CC070;
+  --pieza-violeta: #A98BDC; --pieza-pizarra: #99A3BD; --pieza-teja: #CF9A63;  --pieza-gris: #9AA0AC;
+  --pieza-turquesa: #4FB8A7; --pieza-oliva: #B4BE5A;
+  --verbo-excita: #EF8A6A;  --verbo-inhibe: #7FB2EA; --verbo-modula: #CFCF6A;
+  --pieza-atenuada: .28;
+}
