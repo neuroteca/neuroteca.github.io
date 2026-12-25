@@ -1,0 +1,75 @@
+{
+  "id": "corteza_somatosensitiva_primaria",
+  "tipo": "estructura",
+  "nombre": "Corteza somatosensitiva primaria",
+  "termino_latin": "Gyrus postcentralis",
+  "sinonimos": [
+    "S1",
+    "SI",
+    "áreas 1, 2 y 3 de Brodmann",
+    "circunvolución poscentral",
+    "corteza somatosensorial primaria"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Ocupa la [[circunvolucion|circunvolución]] poscentral, detrás del [[surco]] central, y la parte posterior del lobulillo paracentral en la cara medial.[^2][^3][^7] Corresponde a las [[area_de_brodmann|áreas]] 1, 2 y 3 de Brodmann.[^1] En ella terminan los axones de los núcleos ventral posterolateral y ventral posteromedial del [[talamo]], que llegan por el brazo posterior de la [[capsula_interna|cápsula interna]].[^2][^3]"
+  ],
+  "fisiologia": [
+    "Procesa el tacto, la presión, el dolor, el picor, la vibración, la [[propiocepcion|propiocepción]] y la cinestesia.[^1] El cuerpo está mapeado punto a punto: pie y pierna en el lobulillo paracentral, tronco, brazo y mano en la parte alta de la circunvolución y la cara en su mitad inferior; dedos y labios ocupan un espacio desproporcionado, el [[homunculo|homúnculo]].[^2][^4] Ese mapa permite localizar el estímulo y saber de qué tipo es.[^2]",
+    "Sus neuronas combinan el tacto discriminativo y la propiocepción de una misma zona; a medida que la información avanza, los campos receptivos crecen y las respuestas se hacen más complejas.[^3] Las que responden al dolor punzante sirven para localizarlo: es la parte sensorial del dolor, no la emocional, que depende de la corteza cingulada y la [[insula|ínsula]].[^3][^5] También da origen a parte de las fibras del [[tracto]] corticoespinal.[^6]",
+    "Su lesión produce, en el lado opuesto, pérdida de la localización del estímulo y del reconocimiento de objetos por forma, textura y tamaño, de la vibración, y torpeza motora fina.[^3][^2]"
+  ],
+  "vistazo": {
+    "que_hace": "Recibe la sensibilidad del cuerpo que releva el tálamo y la ordena en un mapa, el homúnculo: dónde y qué se toca.[^1][^2]",
+    "si_falla": "En el lado opuesto no se localiza el estímulo ni se reconoce un objeto al tacto.[^3]",
+    "conexiones": "Recibe de los núcleos ventral posterolateral y posteromedial del tálamo; su información converge en la corteza parietal posterior.[^2][^3]"
+  },
+  "fuentes": [
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §13.2 The Central Nervous System",
+      "paginas": "apartado The Cerebrum (Cerebral Cortex, Lobes of the Cerebral Cortex, Brodmann, Subcortical Structures); figuras 13.6 a 13.8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+    },
+    {
+      "obra": "Dougherty P. Somatosensory Pathways. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 4",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§4.4 y 4.6 a 4.10",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter04.html"
+    },
+    {
+      "obra": "Dougherty P. Somatosensory Processes. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 5",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§5.2 y 5.6 a 5.9",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter05.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §14.2 Central Processing",
+      "paginas": "apartado Cortical Processing; figuras 14.22 a 14.26",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+    },
+    {
+      "obra": "Dafny N. Pain Tracts and Sources. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 2, capítulo 7",
+      "edicion": "revisado el 7 de octubre de 2020",
+      "paginas": "§7.1 y 7.2",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s2/chapter07.html"
+    },
+    {
+      "obra": "Knierim J. Motor Cortex. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 3",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§3.2 a 3.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5469 (gyrus postcentralis), 5477 (gyrus paracentralis posterior) y 5466 (lobulus paracentralis)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

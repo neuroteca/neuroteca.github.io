@@ -1,0 +1,83 @@
+{
+  "id": "corteza_prefrontal",
+  "tipo": "estructura",
+  "nombre": "Corteza prefrontal",
+  "termino_latin": "",
+  "sinonimos": [
+    "área de asociación anterior",
+    "corteza prefrontal dorsolateral",
+    "corteza orbitofrontal",
+    "corteza prefrontal medial"
+  ],
+  "nivel_detalle": "N3",
+  "anatomia": [
+    "Es la parte del [[lobulo_frontal]] que queda delante de las áreas motoras: el área de asociación anterior.[^1] Se divide en una región dorsal o dorsolateral, una medial y una ventral u orbitofrontal, sobre las [[circunvolucion|circunvoluciones]] frontales superior, media e inferior, las orbitarias y la recta.[^1][^7] Su entrada talámica principal viene del núcleo dorsomedial del [[talamo]].[^1]",
+    "La lámina la pinta con esas circunvoluciones enteras: su tercio posterior corresponde en realidad a la [[corteza_premotora]], que la malla de Z-Anatomy no separa.[^8]"
+  ],
+  "fisiologia": [
+    "Selecciona la acción adecuada al contexto y evalúa sus consecuencias: aquí se localizan el juicio, el razonamiento abstracto, la planificación y la [[memoria]] de trabajo.[^3][^2][^1] La región dorsolateral (área 46) participa en la atención, la planificación, el aprendizaje de reglas y la memoria; se activa mientras se aprende una secuencia y se apaga cuando se automatiza.[^1] Sus neuronas dorsales guardan dónde está un objeto, con entrada de la [[corteza_parietal_posterior]]; las ventrales, qué es, con entrada del [[lobulo_temporal|temporal]] inferior; en el mono siguen disparando durante la espera, que es la memoria de trabajo en acción.[^1]",
+    "Las regiones orbitofrontal y medial conectan directamente con la [[amigdala|amígdala]] y la corteza cingulada y aportan el componente emocional a la conducta planeada.[^1] Cuando se estimula la corteza prefrontal medial, baja la respuesta de las neuronas de salida del núcleo central de la amígdala: es el freno cortical del miedo.[^6]",
+    "Su [[neurotransmisor]] dominante es la [[dopamina]], y su agotamiento reproduce síntomas de lesión; la hipofunción prefrontal se asocia a la esquizofrenia.[^1] Forma con los [[ganglios_basales|ganglios basales]] bucles iguales a los motores, que seleccionan programas cognitivos.[^4]",
+    "Su lesión cambia la personalidad: Phineas Gage, tras perder gran parte de la corteza prefrontal, se volvió impulsivo y sin consideración por las consecuencias; sus compañeros decían que «Gage ya no era Gage».[^1][^2] La lobotomía prefrontal quitaba la capacidad de relacionar hechos en el tiempo y el razonamiento abstracto, y dejaba un afecto aplanado al cortar la entrada prefrontal a la amígdala.[^1][^5]"
+  ],
+  "vistazo": {
+    "que_hace": "Planifica y decide: juicio, razonamiento abstracto, memoria de trabajo y control de la conducta dirigida a metas.[^2][^1]",
+    "si_falla": "Impulsividad y cambio de personalidad, como en Phineas Gage; sin su freno, la salida de la amígdala responde más.[^1][^6]",
+    "conexiones": "Recibe del núcleo dorsomedial del tálamo y de las cortezas de asociación; conecta con la amígdala y la corteza cingulada, y forma bucles con los ganglios basales.[^1][^4]",
+    "neurotransmisores": "La dopamina es su neurotransmisor dominante.[^1]"
+  },
+  "fuentes": [
+    {
+      "obra": "Wright A. Higher Cortical Functions: Association and Executive Processing. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 9",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§9.1 a 9.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter09.html"
+    },
+    {
+      "obra": "Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Houston: OpenStax",
+      "edicion": "2022, §16.2 The Mental Status Exam",
+      "paginas": "apartados The Cerebrum, Orientation and Memory, Language and Speech, Sensorium, Judgment and Abstract Reasoning",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/16-2-the-mental-status-exam"
+    },
+    {
+      "obra": "Knierim J. Motor Cortex. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 3",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§3.2 a 3.5",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter03.html"
+    },
+    {
+      "obra": "Knierim J. Basal Ganglia. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 3, capítulo 4",
+      "edicion": "revisado el 20 de octubre de 2020",
+      "paginas": "§4.2 a 4.7",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s3/chapter04.html"
+    },
+    {
+      "obra": "Wright A. Limbic System: Amygdala. En: Byrne JH (ed.). Neuroscience Online. Houston: UTHealth McGovern Medical School, sección 4, capítulo 6",
+      "edicion": "revisado el 10 de octubre de 2020",
+      "paginas": "§6.1 a 6.6",
+      "url": "https://nba.uth.tmc.edu/neuroscience/s4/chapter06.html"
+    },
+    {
+      "obra": "Quirk GJ, Likhtik E, Pelletier JG, Paré D. Stimulation of medial prefrontal cortex decreases the responsiveness of central amygdala output neurons. Journal of Neuroscience",
+      "edicion": "2003; 23(25)",
+      "paginas": "8800-8807",
+      "doi": "10.1523/JNEUROSCI.23-25-08800.2003"
+    },
+    {
+      "obra": "FIPAT. Terminologia Anatomica, 2.ª edición (TA2). Federative International Programme for Anatomical Terminology",
+      "edicion": "2019, parte V, capítulo 14 (sistema nervioso)",
+      "paginas": "términos 5447 (gyrus frontalis inferior), 5454 (gyrus frontalis medius), 5456 (gyrus frontalis superior), 5462 (gyrus rectus) y 5464 (gyri orbitales)",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-5.pdf"
+    },
+    {
+      "obra": "Z-Anatomy. Models of human anatomy (Startup.blend), derivado de BodyParts3D. Licencia CC BY-SA 4.0",
+      "edicion": "2023",
+      "paginas": "colecciones Telencephalon, Limbic lobe y Basal forebrain; nombres de los objetos citados en la ficha",
+      "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+    }
+  ],
+  "autoria": "agente",
+  "estado": "borrador",
+  "divisiones": [],
+  "activos": []
+}

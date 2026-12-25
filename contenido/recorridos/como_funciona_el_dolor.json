@@ -54,7 +54,7 @@
     "ancho": 580,
     "alto": 420,
     "piezas": [
-      { "id": "s1", "nombre": "Corteza S1", "rol": "dónde y cuánto", "ficha": "lobulo_parietal", "color": "violeta", "x": 170, "y": 60 },
+      { "id": "s1", "nombre": "Corteza S1", "rol": "dónde y cuánto", "ficha": "corteza_somatosensitiva_primaria", "color": "violeta", "x": 170, "y": 60 },
       { "id": "cingulo", "nombre": "Cíngulo e ínsula", "rol": "lo desagradable", "ficha": "insula", "color": "teja", "x": 400, "y": 60 },
       { "id": "tacto", "nombre": "Fibra del tacto", "rol": "frotarse", "color": "turquesa", "x": 100, "y": 210 },
       { "id": "talamo", "nombre": "Tálamo", "rol": "dos relevos", "ficha": "talamo", "color": "ocre", "x": 290, "y": 210 },
@@ -190,7 +190,7 @@
       "piezas": ["talamo"],
       "vias": ["talamo_s1", "talamo_cingulo"],
       "lineas": [
-        { "texto": "Del ventral posterolateral a la circunvolución poscentral, la corteza somatosensitiva primaria (S1).[^2][^5]", "sinapsis": { "de": ["talamo"], "a": ["s1"], "verbo": "excita", "etiqueta": "VPL → S1 · excita" } },
+        { "texto": "Del ventral posterolateral a la circunvolución poscentral, la [[corteza_somatosensitiva_primaria|corteza somatosensitiva primaria]] (S1).[^2][^5]", "sinapsis": { "de": ["talamo"], "a": ["s1"], "verbo": "excita", "etiqueta": "VPL → S1 · excita" } },
         { "texto": "De los intralaminares al cíngulo anterior y a la ínsula, además de a una segunda área somatosensitiva.[^2]", "sinapsis": { "de": ["talamo"], "a": ["cingulo"], "verbo": "excita", "etiqueta": "intralaminares → cíngulo, ínsula · excita" } }
       ],
       "fuera": "Las fuentes no nombran el [[neurotransmisor]] de estas conexiones; el dibujo las marca solo como excitadoras.[^2]",
@@ -269,7 +269,7 @@
       "piezas": ["cingulo", "tronco"],
       "vias": ["cingulo_tronco", "tronco_asta"],
       "lineas": [
-        { "texto": "La corteza (cíngulo, prefrontal), la amígdala y el hipotálamo proyectan a la **sustancia gris periacueductal** del mesencéfalo.[^12]", "sinapsis": { "de": ["cingulo"], "a": ["tronco"], "verbo": "excita", "etiqueta": "enciende el freno" } },
+        { "texto": "La corteza (cíngulo, [[corteza_prefrontal|prefrontal]]), la amígdala y el hipotálamo proyectan a la **sustancia gris periacueductal** del mesencéfalo.[^12]", "sinapsis": { "de": ["cingulo"], "a": ["tronco"], "verbo": "excita", "etiqueta": "enciende el freno" } },
         { "texto": "La sustancia gris periacueductal actúa a través del **bulbo rostral ventromedial**, en el [[bulbo_raquideo|bulbo]], cuyas neuronas bajan por el cordón dorsolateral hasta el asta posterior y frenan allí la transmisión del dolor.[^12]", "sinapsis": { "de": ["tronco"], "a": ["asta"], "verbo": "inhibe", "etiqueta": "bulbo → asta · frena" } },
         "El circuito usa opioides propios del cerebro en sus tres pisos, mesencéfalo, bulbo y médula, y es donde actúa la morfina.[^12][^13]"
       ],
